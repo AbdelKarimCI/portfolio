@@ -1,0 +1,113 @@
+# Index des depots
+
+Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant leur historique recent.
+
+## android
+- Lien : [android](https://github.com/AbdelKarimCI/android)
+- Commits : 4 (2014-2015)
+- Dernier commit : *2015-06-09 - Passer a Android 5.0 Lollipop* (minSdk 21, Retrofit, CRUD complet, authentification Bearer).
+- Points cles : cache local Room, traduction fr/en/ar, commandes REST `/api/clients`.
+- Historique recent :
+  - 2015-06-09 | Passer a Android 5.0 Lollipop
+  - 2014-10-28 | Authentification
+  - 2014-08-28 | Creation/edition d'entites + cache hors-ligne + traduction
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+## angular
+- Lien : [angular](https://github.com/AbdelKarimCI/angular)
+- Commits : 3 (2014-2017)
+- Dernier commit : *2017-04-05 - Migration vers Angular 4 + Angular CLI* (Webpack, TypeScript 2.2, RxJS 5.2).
+- Points cles : formulaires template-driven, services REST `@angular/http`, routeur 2.x, CLI hot reload.
+- Historique recent :
+  - 2017-04-05 | Migration vers Angular 4 et utilisation du Angular CLI
+  - 2016-09-30 | Migration Angular 2
+  - 2014-01-23 | AngularJs
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+## azure
+- Lien : [azure](https://github.com/AbdelKarimCI/azure)
+- Commits : 1 (2016)
+- Dernier commit : *2016-12-01 - Facturation Azure* (solution multi-projets EF Core + App Service + WebJobs).
+- Points cles : couches Domain/Data/Infrastructure/Api/Worker, configuration appsettings pour ressources Azure.
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+## dotnet core
+- Lien : [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
+- Commits : 3 (2016-2017)
+- Dernier commit : *2017-08-30 - Migration vers .NET Core 2.0* (API ASP.NET Core, AdoNet/LibraryNet partagees, console de validation).
+- Historique recent :
+  - 2017-08-30 | Migration vers .Net Core 2.0
+  - 2016-12-01 | Migration vers .Net Core 1.1
+  - 2016-08-02 | Facturation .Net Core 1.0
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+## dotnet framework
+- Lien : [dotnet framework](https://github.com/AbdelKarimCI/dotnet-framework)
+- Commits : 25 (2005-2017)
+- Dernier commit : *2017-08-14 - Migration vers .NET Framework 4.7* (AdoNet EF6 code-first, CLI async, frontends MVC/WebForms/WinForms).
+- Points cles : historique complet de la suite facturation (Console, Desktop, Web, API), montees de version .NET 1.0 -> 4.7, integration ADFS/WCF/WebApi.
+- Historique recent :
+  - 2017-08-14 | Migration vers .Net Framework 4.7
+  - 2016-08-23 | Passer a .Net Framework 4.6.2
+  - 2015-12-22 | Passer a .Net Framework 4.6.1
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+## java
+- Lien : [java](https://github.com/AbdelKarimCI/java)
+- Commits : 1 (2014)
+- Dernier commit : *2014-05-13 - Suite Java 8* (reecriture multi-modules Maven : domain, persistence, REST, SOAP, clients desktop/web).
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+## kotlin
+- Lien : [kotlin](https://github.com/AbdelKarimCI/kotlin)
+- Commits : 2 (2016-2017)
+- Dernier commit : *2017-03-24 - Migration Kotlin 1.1.1* (coroutines experimentales, `kotlinx-coroutines-android`, CRUD mobile pour WebApiApp).
+- Historique recent :
+  - 2017-03-24 | Migration vers Kotlin 1.1
+  - 2016-04-07 | Client Kotlin pour WebApiApp
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+## objective-c
+- Lien : [objective-c](https://github.com/AbdelKarimCI/objective-c)
+- Commits : 1 (2015)
+- Dernier commit : *2015-02-04 - Application iOS 8.3* (client Objective-C WebApiApp avec stockage local JSON et config API).
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/objective-c#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+## php
+- Lien : [php](https://github.com/AbdelKarimCI/php)
+- Commits : 6 (2015-2017)
+- Dernier commit : *2017-09-19 - Migration Laravel 5.5 LTS* (HTTP Basic, API REST `api/*`, seeds MySQL, Laravel Mix).
+- Historique recent :
+  - 2017-09-19 | Migration vers Laravel 5.5 (LTS)
+  - 2017-03-01 | Migration Laravel 5.4
+  - 2016-09-13 | Passer a Laravel 5.3
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+## react
+- Lien : [react](https://github.com/AbdelKarimCI/react)
+- Commits : 3 (2015-2016)
+- Dernier commit : *2016-06-27 - Passage a React 15.0* (React Router 2.5, Babel 6, webpack-dev-server HMR, services ConfigStore/ApiClient).
+- Historique recent :
+  - 2016-06-27 | Passer a React 15.0
+  - 2015-11-30 | Passer a React 0.14
+  - 2015-04-08 | Client React 0.13 pour WebApiApp avec CRUD complet
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+## swift
+- Lien : [swift](https://github.com/AbdelKarimCI/swift)
+- Commits : 3 (2015-2016)
+- Dernier commit : *2016-09-14 - Passage a Swift 3.0* (URLSession, DateFormatter POSIX, configuration Bearer dans `Configuration.plist`).
+- Historique recent :
+  - 2016-09-14 | Passer a Swift 3.0
+  - 2015-10-27 | Passer a Swift 2.0
+  - 2015-07-29 | WebApiAppClient en Swift 1.2
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+## vue
+- Lien : [vue](https://github.com/AbdelKarimCI/vue)
+- Commits : 2 (2015-2016)
+- Dernier commit : *2016-11-15 - Migration vers Vue 2.0* (router 2.x, vue-resource 1.x, composants CRUD, gabarits `<script>`).
+- Historique recent :
+  - 2016-11-15 | Migration vers Vue 2
+  - 2015-12-03 | Application Vue.js pour WebApiApp
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
