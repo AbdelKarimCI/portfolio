@@ -95,11 +95,12 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## swift
 - Lien : [swift](https://github.com/AbdelKarimCI/swift)
-- Commits : 3 (2015-2016)
-- Dernier commit : *2016-09-14 - Passage a Swift 3.0* (URLSession, DateFormatter POSIX, configuration Bearer dans `Configuration.plist`).
+- Commits : 4 (2015-2017)
+- Dernier commit : *2017-09-21 - Passage a Swift 4.0* (`Codable`, `JSONDecoder`, client `URLSession` generique, mises a jour UIKit).
 - Historique recent :
-  - 2016-09-14 | Passer a Swift 3.0
-  - 2015-10-27 | Passer a Swift 2.0
+  - 2017-09-21 | Passage a Swift 4.0 (`Codable`, `JSONDecoder`)
+  - 2016-09-14 | Passage a Swift 3.0
+  - 2015-10-27 | Passage a Swift 2.0
   - 2015-07-29 | WebApiAppClient en Swift 1.2
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 

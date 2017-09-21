@@ -74,9 +74,9 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## swift
 - Link: [swift](https://github.com/AbdelKarimCI/swift)
-- Commits: 3 (2015-2016)
-- Latest commit: *2016-09-14 — Passer a Swift 3.0* (`URLSession`, POSIX `DateFormatter`, Bearer settings).
-- Recent history: 2016-09-14 | 2015-10-27 | 2015-07-29.
+- Commits: 4 (2015-2017)
+- Latest commit: *2017-09-21 - Upgrade to Swift 4.0* (`Codable` models, `JSONDecoder` networking, UIKit refresh).
+- Recent history: 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## vue
