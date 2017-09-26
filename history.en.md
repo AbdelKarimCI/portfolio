@@ -41,8 +41,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## java
 - Link: [java](https://github.com/AbdelKarimCI/java)
-- Commits: 1 (2014)
-- Latest commit: *2014-05-13 — Suite Java 8* (multi-module Maven rewrite covering domain/persistence/REST/SOAP/UI).
+- Commits: 2 (2014-2017)
+- Latest commit: *2017-09-26 - Upgrade to Java 9* (List.of, Optional.ifPresentOrElse, improved JPA try-with-resources, 2017 dependency set).
+- Recent history:
+  - 2017-09-26 | Upgrade to Java 9 (JDK 9, List.of, Optional.ifPresentOrElse)
+  - 2014-05-13 | Java 8 suite (multi-module rewrite)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## kotlin
