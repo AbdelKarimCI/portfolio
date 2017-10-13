@@ -70,9 +70,9 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## react
 - Link: [react](https://github.com/AbdelKarimCI/react)
-- Commits: 3 (2015-2016)
-- Latest commit: *2016-06-27 — Passer a React 15.0* (React Router 2.5, Babel 6, webpack-dev-server HMR, ConfigStore/ApiClient).
-- Recent history: 2016-06-27 | 2015-11-30 | 2015-04-08.
+- Commits: 4 (2015-2017)
+- Latest commit: *2017-10-13 - React 16.0 upgrade* (React Router DOM 4.2, Webpack 3, Babel 6.26, standalone prop-types).
+- Recent history: 2017-10-13 | 2016-06-27 | 2015-11-30 | 2015-04-08.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## swift

@@ -88,9 +88,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## react
 - Lien : [react](https://github.com/AbdelKarimCI/react)
-- Commits : 3 (2015-2016)
-- Dernier commit : *2016-06-27 - Passage a React 15.0* (React Router 2.5, Babel 6, webpack-dev-server HMR, services ConfigStore/ApiClient).
+- Commits : 4 (2015-2017)
+- Dernier commit : *2017-10-13 - Passage a React 16.0* (React Router DOM 4.2, Webpack 3, Babel 6.26, prop-types dedie).
 - Historique recent :
+  - 2017-10-13 | Passage a React 16.0
   - 2016-06-27 | Passer a React 15.0
   - 2015-11-30 | Passer a React 0.14
   - 2015-04-08 | Client React 0.13 pour WebApiApp avec CRUD complet

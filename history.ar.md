@@ -70,9 +70,9 @@
 
 ## react
 - الرابط: [react](https://github.com/AbdelKarimCI/react)
-- عدد الالتزامات: 3 (2015-2016)
-- آخر التزامات: *2016-06-27 - الترقية إلى React 15.0* (React Router 2.5، Babel 6، webpack-dev-server مع HMR، خدمات ConfigStore/ApiClient).
-- السجل الحديث: 2016-06-27 | 2015-11-30 | 2015-04-08.
+- عدد الالتزامات: 4 (2015-2017)
+- احدث التغييرات: *2017-10-13 - ترقية React 16.0* (React Router DOM 4.2، Webpack 3، Babel 6.26، حزمة prop-types).
+- السجل الحديث: 2017-10-13 | 2016-06-27 | 2015-11-30 | 2015-04-08.
 - التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## swift
@@ -88,3 +88,4 @@
 - آخر التزامات: *2016-11-15 - الهجرة إلى Vue 2.0* (الموجه 2.x، vue-resource 1.x، مكونات CRUD، قوالب <script>).
 - السجل الحديث: 2016-11-15 | 2015-12-03.
 - التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
