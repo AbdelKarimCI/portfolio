@@ -84,8 +84,8 @@
 
 ## vue
 - الرابط: [vue](https://github.com/AbdelKarimCI/vue)
-- عدد الالتزامات: 2 (2015-2016)
-- آخر التزامات: *2016-11-15 - الهجرة إلى Vue 2.0* (الموجه 2.x، vue-resource 1.x، مكونات CRUD، قوالب <script>).
-- السجل الحديث: 2016-11-15 | 2015-12-03.
-- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- عدد الالتزامات: 3 (2015-2017)
+- أحدث تغيير: *2017-10-17 - ترقية Vue 2.5* (Vue Router 3، Axios، scrollBehavior).
+- السجل الحديث: 2017-10-17 | 2016-11-15 | 2015-12-03.
+- الوثائق / الواجهات: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) � [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 

@@ -110,9 +110,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## vue
 - Lien : [vue](https://github.com/AbdelKarimCI/vue)
-- Commits : 2 (2015-2016)
-- Dernier commit : *2016-11-15 - Migration vers Vue 2.0* (router 2.x, vue-resource 1.x, composants CRUD, gabarits `<script>`).
+- Commits : 3 (2015-2017)
+- Dernier commit : *2017-10-17 - Passage a Vue 2.5* (Vue Router 3, Axios, scrollBehavior).
 - Historique recent :
+  - 2017-10-17 | Passage a Vue 2.5
   - 2016-11-15 | Migration vers Vue 2
   - 2015-12-03 | Application Vue.js pour WebApiApp
-- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) � [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)

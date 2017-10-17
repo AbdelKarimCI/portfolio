@@ -12,7 +12,7 @@
 - **php** : stack Laravel 5.x (REST, Basic Auth, migrations, Mix) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme)
 - **react** : client React 0.13 -> 16.0 (Router DOM 4.2, superagent, webpack 3) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
 - **swift** : client iOS Swift 1.2 -> 4.0 (Codable, JSONDecoder, URLSession, Bearer) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme)
-- **vue** : front Vue 1.x -> 2.0 (vue-router, vue-resource, CRUD) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
+- **vue** : front Vue 1.x -> 2.5 (Vue Router 3, Axios, CRUD) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 
 ## English
 - **android**: Android 5.0 client (Retrofit, CRUD, Bearer, Room cache) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme)
@@ -26,7 +26,7 @@
 - **php**: Laravel 5.x REST stack [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme)
 - **react**: React SPA 0.13 -> 16.0 (Router DOM 4.2, webpack 3, superagent) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
 - **swift**: iOS Swift client 1.2 -> 4.0 (Codable, JSONDecoder, Bearer) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme)
-- **vue**: Vue 1.x -> 2.0 front-end [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
+- **vue**: Vue 1.x -> 2.5 front-end (Vue Router 3, Axios, CRUD)
 
 ## العربية
 - **android**: تطبيق Android 5.0 باستخدام Retrofit وعمليات CRUD كاملة مع تخزين Room [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme)
@@ -40,4 +40,4 @@
 - **php**: منصة Laravel 5.x REST [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme)
 - **react**: ترقية React 0.13 -> 16.0 (Router DOM 4.2، webpack 3، superagent) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
 - **swift**: عميل iOS Swift 1.2 -> 4.0 (Codable, JSONDecoder, Bearer) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme)
-- **vue**: واجهة Vue 1.x -> 2.0 [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
+- **vue**: ????? Vue 1.x -> 2.5 (Vue Router 3, Axios, CRUD)
