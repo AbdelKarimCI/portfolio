@@ -43,13 +43,13 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## dotnet framework
 - Lien : [dotnet framework](https://github.com/AbdelKarimCI/dotnet-framework)
-- Commits : 25 (2005-2017)
-- Dernier commit : *2017-08-14 - Migration vers .NET Framework 4.7* (AdoNet EF6 code-first, CLI async, frontends MVC/WebForms/WinForms).
-- Points cles : historique complet de la suite facturation (Console, Desktop, Web, API), montees de version .NET 1.0 -> 4.7, integration ADFS/WCF/WebApi.
-- Historique recent :
+- Commits : 26 (2005-2017)
+- Dernier commit : *2017-11-01 - Migration vers .NET Framework 4.7.1* (config builders pour les variables d’environnement, pile TLS durcie, docs/tests mis à jour).
+- Points clés : historique complet de la suite facturation (Console, Desktop, Web, API), montées de version .NET 1.0 -> 4.7.1, configuration sensible via préfixe `DOTNET_`.
+- Historique récent :
+  - 2017-11-01 | Migration vers .Net Framework 4.7.1
   - 2017-08-14 | Migration vers .Net Framework 4.7
   - 2016-08-23 | Passer a .Net Framework 4.6.2
-  - 2015-12-22 | Passer a .Net Framework 4.6.1
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## java

@@ -33,10 +33,10 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## dotnet framework
 - Link: [dotnet framework](https://github.com/AbdelKarimCI/dotnet-framework)
-- Commits: 25 (2005-2017)
-- Latest commit: *2017-08-14 — Migration vers .Net Framework 4.7* (EF6 code-first, async CLI, MVC/WebForms/WinForms frontends).
-- Highlights: full billing history (.NET 1.0 -> 4.7), ADFS/WCF/WebApi integration.
-- Recent history: 2017-08-14 | 2016-08-23 | 2015-12-22.
+- Commits: 26 (2005-2017)
+- Latest commit: *2017-11-01 - Migrated to .NET Framework 4.7.1* (config builders for env overrides, TLS-hardened security stack, refreshed docs/tests).
+- Highlights: full billing history (.NET 1.0 -> 4.7.1), ADFS/WCF/WebApi integration, environment-aware configuration via `DOTNET_` variables.
+- Recent history: 2017-11-01 | 2017-08-14 | 2016-08-23.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## java

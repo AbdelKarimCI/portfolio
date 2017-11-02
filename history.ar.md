@@ -33,11 +33,11 @@
 
 ## dotnet framework
 - الرابط: [dotnet-framework](https://github.com/AbdelKarimCI/dotnet-framework)
-- عدد الالتزامات: 25 (2005-2017)
-- آخر التزامات: *2017-08-14 - الترقية إلى .NET Framework 4.7* (EF6 code-first، واجهة CLI غير متزامنة، واجهات MVC/WebForms/WinForms).
-- أبرز المزايا: تاريخ كامل لمنصة الفوترة (.NET 1.0 -> 4.7) مع تكامل ADFS/WCF/WebApi.
-- السجل الحديث: 2017-08-14 | 2016-08-23 | 2015-12-22.
-- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- عدد الالتزامات: 26 (2005-2017)
+- آخر التغييرات: *2017-11-01 - الترقية إلى ‎.NET Framework‎ 4.7.1* (مُهيئات تكوين للبيئة، طبقة TLS أكثر صلابة، تحديثات للمستندات والاختبارات).
+- أبرز الميزات: تاريخ كامل لمنصة الفوترة (.NET 1.0 -> 4.7.1) مع تكامل ADFS/WCF/WebApi ودعم تهيئة حساسة عبر المتغيرات `DOTNET_`.
+- السجل الحديث: 2017-11-01 | 2017-08-14 | 2016-08-23.
+- المستندات / الواجهة البرمجية: [Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## java
 - الرابط: [java](https://github.com/AbdelKarimCI/java)
@@ -88,4 +88,5 @@
 - أحدث تغيير: *2017-10-17 - ترقية Vue 2.5* (Vue Router 3، Axios، scrollBehavior).
 - السجل الحديث: 2017-10-17 | 2016-11-15 | 2015-12-03.
 - الوثائق / الواجهات: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) � [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
 
