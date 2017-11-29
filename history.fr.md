@@ -4,25 +4,26 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## android
 - Lien : [android](https://github.com/AbdelKarimCI/android)
-- Commits : 4 (2014-2015)
+- Commits : 4 (2014-2017)
 - Dernier commit : *2015-06-09 - Passer a Android 5.0 Lollipop* (minSdk 21, Retrofit, CRUD complet, authentification Bearer).
-- Points cles : cache local Room, traduction fr/en/ar, commandes REST `/api/clients`.
+- Points cles : cache local Room, traduction fr/en/ar, commandes REST  `/api/clients`. 
 - Historique recent :
   - 2015-06-09 | Passer a Android 5.0 Lollipop
   - 2014-10-28 | Authentification
   - 2014-08-28 | Creation/edition d'entites + cache hors-ligne + traduction
-- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- Docs/API : [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) � [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp) 
 
 ## angular
 - Lien : [angular](https://github.com/AbdelKarimCI/angular)
-- Commits : 3 (2014-2017)
-- Dernier commit : *2017-04-05 - Migration vers Angular 4 + Angular CLI* (Webpack, TypeScript 2.2, RxJS 5.2).
-- Points cles : formulaires template-driven, services REST `@angular/http`, routeur 2.x, CLI hot reload.
+- Commits : 4 (2014-2017)
+- Dernier commit : *2017-11-28 - Migration vers Angular 5 + HttpClient* (Angular 5.0.2, CLI 1.5.5, TypeScript 2.4.2, RxJS 5.5).
+- Points cles : services  `HttpClient` avec RxJS 5.5, formulaires template-driven, script `npm run build:prod`, build optimizer. 
 - Historique recent :
+  - 2017-11-28 | Migration vers Angular 5 (HttpClient, CLI 1.5, RxJS 5.5)
   - 2017-04-05 | Migration vers Angular 4 et utilisation du Angular CLI
   - 2016-09-30 | Migration Angular 2
   - 2014-01-23 | AngularJs
-- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- Docs/API : [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) � [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp) 
 
 ## azure
 - Lien : [azure](https://github.com/AbdelKarimCI/azure)
@@ -117,3 +118,4 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2016-11-15 | Migration vers Vue 2
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) � [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+

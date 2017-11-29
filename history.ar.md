@@ -1,4 +1,5 @@
 # فهرس المستودعات
+ - أبرز المزايا: خدمات HttpClient مع RxJS 5.5، نماذج template-driven، أمر npm run build:prod، build optimizer.
 
 يعرض هذا الملف المخازن النشطة ويبرز أحدث الأنشطة الخاصة بها.
 
@@ -13,9 +14,9 @@
 ## angular
 - الرابط: [angular](https://github.com/AbdelKarimCI/angular)
 - عدد الالتزامات: 3 (2014-2017)
-- آخر التزامات: *2017-04-05 - الهجرة إلى Angular 4 و Angular CLI* (Webpack، TypeScript 2.2، RxJS 5.2).
-- أبرز المزايا: نماذج موجهة بالقالب، خدمات REST عبر @angular/http، الموجه 2.x، إعادة التحميل الساخن عبر CLI.
-- السجل الحديث: 2017-04-05 | 2016-09-30 | 2014-01-23.
+- ?? ????????: *2017-11-28 - ترقية Angular 5 وHttpClient* (Angular 5.0.2، CLI 1.5.5، TypeScript 2.4.2، RxJS 5.5).
+- أبرز المزايا: خدمات HttpClient مع RxJS 5.5، نماذج template-driven، أمر  `npm run build:prod`، build optimizer. 
+- السجل الحديث: 2017-11-28 | 2017-04-05 | 2016-09-30 | 2014-01-23.
 - التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## azure
@@ -88,5 +89,6 @@
 - أحدث تغيير: *2017-10-17 - ترقية Vue 2.5* (Vue Router 3، Axios، scrollBehavior).
 - السجل الحديث: 2017-10-17 | 2016-11-15 | 2015-12-03.
 - الوثائق / الواجهات: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) � [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
 
 
