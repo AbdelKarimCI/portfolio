@@ -7,7 +7,7 @@
 - **dotnet core** : API .NET Core + bibliotheques partagees + console (1.0 -> 2.0) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) – [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **dotnet framework** : historique complet (.NET 1.0 -> 4.7.1, WinForms, MVC, WebForms, WebApi, WCF, ADFS) + configuration `DOTNET_` via config builders [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) – [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **java** : reecriture Java 9 multi-modules (REST, SOAP, Swing, JavaFX, Console) avec List.of et Optional.ifPresentOrElse [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme)
-- **kotlin** : application Android Kotlin (1.0 -> 1.1.1) avec coroutines [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme) – [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- **kotlin** : application Android Kotlin (1.0 -> 1.2.0) avec coroutines et Dispatchers [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme) – [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **objective-c** : client iOS Objective-C (cache JSON, configuration API) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/objective-c#readme) – [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **php** : stack Laravel 5.x (REST, Basic Auth, migrations, Mix) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme)
 - **react** : client React 0.13 -> 16.0 (Router DOM 4.2, superagent, webpack 3) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
@@ -21,7 +21,7 @@
 - **dotnet core**: .NET Core API + shared libraries + console [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme)
 - **dotnet framework**: full billing history (.NET 1.0 -> 4.7.1, WinForms/MVC/WebForms/WebApi/WCF/ADFS) + config builders for `DOTNET_` overrides [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme)
 - **java**: Java 9 multi-module rewrite (Java 9 collections + Optional.ifPresentOrElse) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme)
-- **kotlin**: Android Kotlin app with coroutines [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme)
+- **kotlin**: Android Kotlin app (1.0 -> 1.2.0) with coroutines and Dispatchers [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme)
 - **objective-c**: iOS Objective-C client [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/objective-c#readme)
 - **php**: Laravel 5.x REST stack [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme)
 - **react**: React SPA 0.13 -> 16.0 (Router DOM 4.2, webpack 3, superagent) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
@@ -41,3 +41,4 @@
 - **react**: تطبيق React واحد الصفحة 0.13 -> 16.0 (Router DOM 4.2، webpack 3، superagent) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
 - **swift**: عميل iOS Swift 1.2 -> 4.0 (Codable، JSONDecoder، Bearer) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme)
 - **vue**: واجهة Vue 1.x -> 2.5 (Vue Router 3، Axios، CRUD) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
+

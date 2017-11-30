@@ -64,9 +64,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## kotlin
 - Lien : [kotlin](https://github.com/AbdelKarimCI/kotlin)
-- Commits : 2 (2016-2017)
-- Dernier commit : *2017-03-24 - Migration Kotlin 1.1.1* (coroutines experimentales, `kotlinx-coroutines-android`, CRUD mobile pour WebApiApp).
+- Commits : 3 (2016-2017)
+- Dernier commit : *2017-11-30 - Migration Kotlin 1.2.0* (AGP 3.0.0, Dispatchers coroutines, dependances implementation).
 - Historique recent :
+  - 2017-11-30 | Migration vers Kotlin 1.2
   - 2017-03-24 | Migration vers Kotlin 1.1
   - 2016-04-07 | Client Kotlin pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
@@ -118,4 +119,7 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2016-11-15 | Migration vers Vue 2
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) � [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+
+
 

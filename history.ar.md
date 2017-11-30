@@ -51,10 +51,10 @@
 
 ## kotlin
 - الرابط: [kotlin](https://github.com/AbdelKarimCI/kotlin)
-- عدد الالتزامات: 2 (2016-2017)
-- آخر التزامات: *2017-03-24 - الترقية إلى Kotlin 1.1* (coroutines تجريبية، kotlinx-coroutines-android، CRUD للهاتف المحمول).
-- السجل الحديث: 2017-03-24 | 2016-04-07.
-- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- عدد الالتزامات: 3 (2016-2017)
+- أحدث التزام: *2017-11-30 - ترقية Kotlin 1.2.0* (إصدار Android Gradle Plugin 3.0.0، دعم Dispatchers، اعتماد تبعيات implementation).
+- السجل الحديث: 2017-11-30 | 2017-03-24 | 2016-04-07.
+- الوثائق / الواجهة البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## objective-c
 - الرابط: [objective-c](https://github.com/AbdelKarimCI/objective-c)
@@ -89,6 +89,9 @@
 - أحدث تغيير: *2017-10-17 - ترقية Vue 2.5* (Vue Router 3، Axios، scrollBehavior).
 - السجل الحديث: 2017-10-17 | 2016-11-15 | 2015-12-03.
 - الوثائق / الواجهات: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) � [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+
+
 
 
 
