@@ -63,9 +63,9 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## php
 - Link: [php](https://github.com/AbdelKarimCI/php)
-- Commits: 6 (2015-2017)
-- Latest commit: *2017-11-30 - Kotlin 1.2.0 upgrade* (Android Gradle Plugin 3.0.0, Dispatchers, implementation deps).
-- Recent history: 2017-09-19 | 2017-03-01 | 2016-09-13.
+- Commits: 7 (2015-2018)
+- Latest commit: *2018-03-20 - Laravel 5.5 LTS + PHP 7.2* (API Resources, TrustProxies, Composer PHP 7.2 platform, Mix 1.x toolchain).
+- Recent history: 2018-03-20 | 2017-09-19 | 2017-03-01 | 2016-09-13.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## react

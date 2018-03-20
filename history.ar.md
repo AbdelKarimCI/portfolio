@@ -64,9 +64,9 @@
 
 ## php
 - الرابط: [php](https://github.com/AbdelKarimCI/php)
-- عدد الالتزامات: 6 (2015-2017)
-- آخر التزامات: *2017-09-19 - الترقية إلى Laravel 5.5 (LTS)* (مصادقة HTTP Basic، REST pi/*، بيانات أولية MySQL، Laravel Mix).
-- السجل الحديث: 2017-09-19 | 2017-03-01 | 2016-09-13.
+- عدد الالتزامات: 7 (2015-2018)
+- آخر التزامات: *2018-03-20 - Laravel 5.5 LTS + PHP 7.2* (API Resources? TrustProxies? ???????? PHP 7.2? Mix 1.x).
+- السجل الحديث: 2018-03-20 | 2017-09-19 | 2017-03-01 | 2016-09-13.
 - التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## react
@@ -89,6 +89,9 @@
 - أحدث تغيير: *2017-10-17 - ترقية Vue 2.5* (Vue Router 3، Axios، scrollBehavior).
 - السجل الحديث: 2017-10-17 | 2016-11-15 | 2015-12-03.
 - الوثائق / الواجهات: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) � [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+
+
 
 
 
