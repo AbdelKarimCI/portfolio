@@ -41,9 +41,10 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## java
 - Link: [java](https://github.com/AbdelKarimCI/java)
-- Commits: 2 (2014-2017)
-- Latest commit: *2017-11-30 - Kotlin 1.2.0 upgrade* (Android Gradle Plugin 3.0.0, Dispatchers, implementation deps).
+- Commits: 3 (2014-2018)
+- Latest commit: *2018-04-30 - Upgrade to Java 10* (var, List.copyOf, Collectors.toUnmodifiableList, 2018 dependency set).
 - Recent history:
+  - 2018-04-30 | Upgrade to Java 10 (var, List.copyOf, Collectors.toUnmodifiableList)
   - 2017-09-26 | Upgrade to Java 9 (JDK 9, List.of, Optional.ifPresentOrElse)
   - 2014-05-13 | Java 8 suite (multi-module rewrite)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)

@@ -42,9 +42,10 @@
 
 ## java
 - الرابط: [java](https://github.com/AbdelKarimCI/java)
-- عدد الالتزامات: 2 (2014-2017)
-- آخر التزامات: *2017-09-26 - الترقية إلى جافا 9* (List.of، Optional.ifPresentOrElse، تحسين try-with-resources في JPA، إصدارات 2017).
+- عدد الالتزامات: 3 (2014-2018)
+- آخر التزامات: *2018-04-30 - الترقية إلى جافا 10* (var، List.copyOf، Collectors.toUnmodifiableList، تحديث الاعتمادات 2018).
 - السجل الحديث:
+  - 2018-04-30 | الترقية إلى جافا 10 (var، List.copyOf، Collectors.toUnmodifiableList)
   - 2017-09-26 | الترقية إلى جافا 9 (JDK 9، List.of، Optional.ifPresentOrElse)
   - 2014-05-13 | جناح جافا 8 (إعادة كتابة متعددة الوحدات)
 - التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)

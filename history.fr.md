@@ -55,9 +55,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## java
 - Lien : [java](https://github.com/AbdelKarimCI/java)
-- Commits : 2 (2014-2017)
-- Dernier commit : *2017-09-26 - Passage a Java 9* (List.of, Optional.ifPresentOrElse, try-with-resources JPA, dependances 2017).
+- Commits : 3 (2014-2018)
+- Dernier commit : *2018-04-30 - Passage a Java 10* (var, List.copyOf, Collectors.toUnmodifiableList, dependances 2018).
 - Historique recent :
+  - 2018-04-30 | Passage a Java 10 (var, List.copyOf, Collectors.toUnmodifiableList)
   - 2017-09-26 | Passage a Java 9 (JDK 9, List.of, Optional.ifPresentOrElse)
   - 2014-05-13 | Suite Java 8 (reecriture multi-modules Maven)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
