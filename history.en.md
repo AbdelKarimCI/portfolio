@@ -33,10 +33,10 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## dotnet framework
 - Link: [dotnet framework](https://github.com/AbdelKarimCI/dotnet-framework)
-- Commits: 26 (2005-2017)
-- Latest commit: *2017-11-30 - Kotlin 1.2.0 upgrade* (Android Gradle Plugin 3.0.0, Dispatchers, implementation deps).
-- Highlights: HttpClient services with RxJS 5.5, template-driven forms, npm run build:prod script, build optimizer.
-- Recent history: 2017-11-01 | 2017-08-14 | 2016-08-23.
+- Commits: 27 (2005-2018)
+- Latest commit: *2018-05-03 - Migrated to .NET Framework 4.7.2* (env config builders, TLS hardened security, docs/tests refreshed).
+- Highlights: full billing history (.NET 1.0 -> 4.7.2), ADFS/WCF/WebApi integration, environment-aware secrets via `DOTNET_` variables.
+- Recent history: 2018-05-03 | 2017-11-01 | 2017-08-14.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## java

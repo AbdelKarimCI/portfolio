@@ -34,10 +34,10 @@
 
 ## dotnet framework
 - الرابط: [dotnet-framework](https://github.com/AbdelKarimCI/dotnet-framework)
-- عدد الالتزامات: 26 (2005-2017)
-- آخر التغييرات: *2017-11-01 - الترقية إلى ‎.NET Framework‎ 4.7.1* (مُهيئات تكوين للبيئة، طبقة TLS أكثر صلابة، تحديثات للمستندات والاختبارات).
-- أبرز الميزات: تاريخ كامل لمنصة الفوترة (.NET 1.0 -> 4.7.1) مع تكامل ADFS/WCF/WebApi ودعم تهيئة حساسة عبر المتغيرات `DOTNET_`.
-- السجل الحديث: 2017-11-01 | 2017-08-14 | 2016-08-23.
+- عدد الالتزامات: 27 (2005-2018)
+- آخر التغييرات: *2018-05-03 - الترقية إلى ‎.NET Framework‎ 4.7.2* (تهيئة بيئية للأسرار، تعزيز TLS، تحديث الوثائق والاختبارات).
+- أبرز الميزات: مسار كامل للتطبيقات (.NET 1.0 -> 4.7.2)، تكامل ADFS/WCF/WebApi، دعم متغيرات `DOTNET_` للتهيئة.
+- السجل الحديث: 2018-05-03 | 2017-11-01 | 2017-08-14.
 - المستندات / الواجهة البرمجية: [Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## java
