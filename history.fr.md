@@ -15,10 +15,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## angular
 - Lien : [angular](https://github.com/AbdelKarimCI/angular)
-- Commits : 4 (2014-2017)
-- Dernier commit : *2017-11-28 - Migration vers Angular 5 + HttpClient* (Angular 5.0.2, CLI 1.5.5, TypeScript 2.4.2, RxJS 5.5).
-- Points cles : services  `HttpClient` avec RxJS 5.5, formulaires template-driven, script `npm run build:prod`, build optimizer. 
+- Commits : 5 (2014-2018)
+- Dernier commit : *2018-05-30 - Migration vers Angular 6* (CLI 6.0.8، TypeScript 2.7.2، RxJS 6.2، angular.json).
+- Points cles : services  `HttpClient` avec RxJS 6, formulaires template-driven, script `npm run build:prod`, build optimizer. 
 - Historique recent :
+  - 2018-05-30 | Migration vers Angular 6 (CLI 6.0.8, RxJS 6.2)
   - 2017-11-28 | Migration vers Angular 5 (HttpClient, CLI 1.5, RxJS 5.5)
   - 2017-04-05 | Migration vers Angular 4 et utilisation du Angular CLI
   - 2016-09-30 | Migration Angular 2

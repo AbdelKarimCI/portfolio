@@ -1,93 +1,125 @@
 # Repository Index
 
-This portfolio lists every active repository and highlights recent activity.
+This portfolio lists every active repository (at least one commit) and highlights recent activity.
 
 ## android
 - Link: [android](https://github.com/AbdelKarimCI/android)
-- Commits: 4 (2014-2015)
-- Latest commit: *2015-06-09 - Passer a Android 5.0 Lollipop* (minSdk 21, Retrofit client, full CRUD, Bearer auth).
-- Highlights: Room offline cache, multilingual UI, REST calls to  `/api/clients`. 
-- Recent history: 2015-06-09 | 2014-10-28 | 2014-08-28.
+- Commits: 4 (2014-2017)
+- Latest commit: *2015-06-09 – Upgrade to Android 5.0 Lollipop* (minSdk 21, Retrofit client, full CRUD, Bearer authentication).
+- Highlights: offline cache with Room, French/English/Arabic localisation, REST calls to `/api/clients`.
+- Recent history:
+  - 2015-06-09 | Upgrade to Android 5.0 Lollipop
+  - 2014-10-28 | Authentication
+  - 2014-08-28 | Add entity create/edit, offline cache, full localisation
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## angular
 - Link: [angular](https://github.com/AbdelKarimCI/angular)
-- Commits: 4 (2014-2017)
-- Latest commit: *2017-11-30 - Kotlin 1.2.0 upgrade* (Android Gradle Plugin 3.0.0, Dispatchers, implementation deps).
-- Highlights: HttpClient services with RxJS 5.5, template-driven forms, npm run build:prod script, build optimizer.
-- Recent history: 2017-11-28 | 2017-04-05 | 2016-09-30 | 2014-01-23.
+- Commits: 5 (2014-2018)
+- Latest commit: *2018-05-30 – Upgrade to Angular 6* (CLI 6.0.8, TypeScript 2.7.2, RxJS 6.2, `angular.json`).
+- Highlights: `HttpClient` services with RxJS 6, template-driven forms, `npm run build:prod` with build optimizer and AOT.
+- Recent history:
+  - 2018-05-30 | Upgrade to Angular 6 (CLI 6.0.8, RxJS 6.2)
+  - 2017-11-28 | Upgrade to Angular 5 (HttpClient, CLI 1.5, RxJS 5.5)
+  - 2017-04-05 | Upgrade to Angular 4 with Angular CLI
+  - 2016-09-30 | Upgrade to Angular 2
+  - 2014-01-23 | AngularJS client
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## azure
 - Link: [azure](https://github.com/AbdelKarimCI/azure)
 - Commits: 1 (2016)
-- Latest commit: *2017-11-30 - Kotlin 1.2.0 upgrade* (Android Gradle Plugin 3.0.0, Dispatchers, implementation deps).
+- Latest commit: *2016-12-01 – Azure billing solution* (multi-project EF Core stack with App Service and WebJobs).
+- Highlights: Domain/Data/Infrastructure/Api/Worker layers, Azure settings stored in `appsettings.json`.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## dotnet core
 - Link: [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
 - Commits: 3 (2016-2017)
-- Latest commit: *2017-11-30 - Kotlin 1.2.0 upgrade* (Android Gradle Plugin 3.0.0, Dispatchers, implementation deps).
-- Recent history: 2017-08-30 | 2016-12-01 | 2016-08-02.
+- Latest commit: *2017-08-30 – Upgrade to .NET Core 2.0* (ASP.NET Core API, shared AdoNet/LibraryNet libraries, console validator).
+- Recent history:
+  - 2017-08-30 | Upgrade to .NET Core 2.0
+  - 2016-12-01 | Upgrade to .NET Core 1.1
+  - 2016-08-02 | .NET Core 1.0 billing solution
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## dotnet framework
 - Link: [dotnet framework](https://github.com/AbdelKarimCI/dotnet-framework)
 - Commits: 27 (2005-2018)
-- Latest commit: *2018-05-03 - Migrated to .NET Framework 4.7.2* (env config builders, TLS hardened security, docs/tests refreshed).
-- Highlights: full billing history (.NET 1.0 -> 4.7.2), ADFS/WCF/WebApi integration, environment-aware secrets via `DOTNET_` variables.
-- Recent history: 2018-05-03 | 2017-11-01 | 2017-08-14.
+- Latest commit: *2018-05-03 – Upgrade to .NET Framework 4.7.2* (environment config builders, hardened TLS, refreshed docs/tests).
+- Highlights: full billing suite history (.NET 1.0 → 4.7.2) with ADFS, WCF, WebApi, secrets via `DOTNET_` variables.
+- Recent history:
+  - 2018-05-03 | Upgrade to .NET Framework 4.7.2
+  - 2017-11-01 | Upgrade to .NET Framework 4.7.1
+  - 2017-08-14 | Upgrade to .NET Framework 4.7
+  - 2016-08-23 | Upgrade to .NET Framework 4.6.2
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## java
 - Link: [java](https://github.com/AbdelKarimCI/java)
 - Commits: 3 (2014-2018)
-- Latest commit: *2018-04-30 - Upgrade to Java 10* (var, List.copyOf, Collectors.toUnmodifiableList, 2018 dependency set).
+- Latest commit: *2018-04-30 – Move to Java 10* (`var`, `List.copyOf`, `Collectors.toUnmodifiableList`, 2018 dependency refresh).
 - Recent history:
-  - 2018-04-30 | Upgrade to Java 10 (var, List.copyOf, Collectors.toUnmodifiableList)
-  - 2017-09-26 | Upgrade to Java 9 (JDK 9, List.of, Optional.ifPresentOrElse)
-  - 2014-05-13 | Java 8 suite (multi-module rewrite)
+  - 2018-04-30 | Migration to Java 10 (var, immutable collections)
+  - 2017-09-26 | Migration to Java 9 (List.of, Optional.ifPresentOrElse)
+  - 2014-05-13 | Java 8 suite (multi-module Maven rewrite)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## kotlin
 - Link: [kotlin](https://github.com/AbdelKarimCI/kotlin)
 - Commits: 3 (2016-2017)
-- Latest commit: *2017-11-30 - Kotlin 1.2.0 upgrade* (Android Gradle Plugin 3.0.0, Dispatchers, implementation deps).
-- Recent history: 2017-11-30 | 2017-03-24 | 2016-04-07.
+- Latest commit: *2017-11-30 – Upgrade to Kotlin 1.2.0* (Android Gradle Plugin 3.0.0, coroutine dispatchers, `implementation` dependencies).
+- Recent history:
+  - 2017-11-30 | Upgrade to Kotlin 1.2
+  - 2017-03-24 | Upgrade to Kotlin 1.1
+  - 2016-04-07 | Kotlin client for WebApiApp
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## objective-c
 - Link: [objective-c](https://github.com/AbdelKarimCI/objective-c)
 - Commits: 1 (2015)
-- Latest commit: *2017-11-30 - Kotlin 1.2.0 upgrade* (Android Gradle Plugin 3.0.0, Dispatchers, implementation deps).
+- Latest commit: *2015-02-04 – iOS 8.3 client* (Objective-C WebApi client with local JSON cache and configurable API URL).
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/objective-c#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## php
 - Link: [php](https://github.com/AbdelKarimCI/php)
 - Commits: 7 (2015-2018)
-- Latest commit: *2018-03-20 - Laravel 5.5 LTS + PHP 7.2* (API Resources, TrustProxies, Composer PHP 7.2 platform, Mix 1.x toolchain).
-- Recent history: 2018-03-20 | 2017-09-19 | 2017-03-01 | 2016-09-13.
+- Latest commit: *2018-03-20 – Laravel 5.5 LTS + PHP 7.2* (API Resources, TrustProxies, PHP 7.2 compatibility, dependency refresh).
+- Recent history:
+  - 2018-03-20 | Laravel 5.5 LTS + PHP 7.2
+  - 2017-09-19 | Migration to Laravel 5.5 (LTS)
+  - 2017-03-01 | Migration to Laravel 5.4
+  - 2016-09-13 | Upgrade to Laravel 5.3
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## react
 - Link: [react](https://github.com/AbdelKarimCI/react)
 - Commits: 4 (2015-2017)
-- Latest commit: *2017-11-30 - Kotlin 1.2.0 upgrade* (Android Gradle Plugin 3.0.0, Dispatchers, implementation deps).
-- Recent history: 2017-10-13 | 2016-06-27 | 2015-11-30 | 2015-04-08.
-- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- Latest commit: *2017-10-13 – Upgrade to React 16.0* (React Router DOM 4.2, Webpack 3, Babel 6.26, dedicated `prop-types`).
+- Recent history:
+  - 2017-10-13 | Upgrade to React 16.0
+  - 2016-06-27 | Upgrade to React 15.0
+  - 2015-11-30 | Upgrade to React 0.14
+  - 2015-04-08 | React 0.13 client with full CRUD
+- Docs/API: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## swift
 - Link: [swift](https://github.com/AbdelKarimCI/swift)
 - Commits: 4 (2015-2017)
-- Latest commit: *2017-11-30 - Kotlin 1.2.0 upgrade* (Android Gradle Plugin 3.0.0, Dispatchers, implementation deps).
-- Recent history: 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
-- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- Latest commit: *2017-09-21 – Upgrade to Swift 4.0* (`Codable`, `JSONDecoder`, generic `URLSession` client, UIKit updates).
+- Recent history:
+  - 2017-09-21 | Upgrade to Swift 4.0 (`Codable`, `JSONDecoder`)
+  - 2016-09-14 | Upgrade to Swift 3.0
+  - 2015-10-27 | Upgrade to Swift 2.0
+  - 2015-07-29 | Swift 1.2 client for WebApiApp
+- Docs/API: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## vue
 - Link: [vue](https://github.com/AbdelKarimCI/vue)
 - Commits: 3 (2015-2017)
-- Latest commit: *2017-11-30 - Kotlin 1.2.0 upgrade* (Android Gradle Plugin 3.0.0, Dispatchers, implementation deps).
-- Recent history: 2017-10-17 | 2016-11-15 | 2015-12-03.
+- Latest commit: *2017-10-17 – Upgrade to Vue 2.5* (Vue Router 3, Axios, `scrollBehavior`).
+- Recent history:
+  - 2017-10-17 | Upgrade to Vue 2.5
+  - 2016-11-15 | Migration to Vue 2
+  - 2015-12-03 | Vue.js client for WebApiApp
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-
