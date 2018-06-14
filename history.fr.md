@@ -35,14 +35,14 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## dotnet core
 - Lien : [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
-- Commits : 3 (2016-2017)
-- Dernier commit : *2017-08-30 - Migration vers .NET Core 2.0* (API ASP.NET Core, AdoNet/LibraryNet partagees, console de validation).
+- Commits : 4 (2016-2018)
+- Dernier commit : *2018-06-13 - Migration vers .NET Core 2.1* (API ASP.NET Core 2.1 avec HTTPS/HSTS, AdoNet EF Core 2.1, console enrichie).
 - Historique recent :
+  - 2018-06-13 | Migration vers .Net Core 2.1
   - 2017-08-30 | Migration vers .Net Core 2.0
   - 2016-12-01 | Migration vers .Net Core 1.1
   - 2016-08-02 | Facturation .Net Core 1.0
-- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 ## dotnet framework
 - Lien : [dotnet framework](https://github.com/AbdelKarimCI/dotnet-framework)
 - Commits : 27 (2005-2018)

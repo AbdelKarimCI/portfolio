@@ -34,15 +34,15 @@
 - الوثائق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## dotnet core
-- الرابط: [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
-- عدد الالتزامات: 3 (2016–2017)
-- آخر التزام: *2017-08-30 – الترقية إلى ‎.NET Core‎ 2.0* (واجهة REST بـ ASP.NET Core، مكتبتا AdoNet وLibraryNet، عميل كونسول للتحقق).
-- السجل الحديث:
-  - 2017-08-30 | الترقية إلى ‎.NET Core‎ 2.0
-  - 2016-12-01 | الترقية إلى ‎.NET Core‎ 1.1
-  - 2016-08-02 | إطلاق نسخة ‎.NET Core‎ 1.0 من حل الفوترة
-- الوثائق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
+- الرابط : [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
+- عدد الالتزامات : 4 (2016-2018)
+- آخر التحديث : *2018-06-13 - الترقية إلى ‎.NET Core 2.1* (واجهة ASP.NET Core 2.1 مع HTTPS/HSTS، مستودعات EF Core 2.1، وتطبيق سطر أوامر محسن).
+- الأحداث الأخيرة :
+  - 2018-06-13 | الترقية إلى ‎.NET Core 2.1
+  - 2017-08-30 | الترقية إلى ‎.NET Core 2.0
+  - 2016-12-01 | الترقية إلى ‎.NET Core 1.1
+  - 2016-08-02 | إطلاق حل ‎.NET Core 1.0 للفوترة
+- التوثيق / الواجهة : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 ## dotnet framework
 - الرابط: [dotnet framework](https://github.com/AbdelKarimCI/dotnet-framework)
 - عدد الالتزامات: 27 (2005–2018)
