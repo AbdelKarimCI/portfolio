@@ -28,9 +28,12 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## azure
 - Lien : [azure](https://github.com/AbdelKarimCI/azure)
-- Commits : 1 (2016)
-- Dernier commit : *2016-12-01 - Facturation Azure* (solution multi-projets EF Core + App Service + WebJobs).
+- Commits : 2 (2016-2018)
+- Dernier commit : *2018-09-04 - Facturation Azure* (.NET Core 2.1, Service Bus, Event Grid, Search, etc...).
 - Points cles : couches Domain/Data/Infrastructure/Api/Worker, configuration appsettings pour ressources Azure.
+- Historique recent :
+  - 2018-09-04 | Passage .NET Core 2.1, SDK Azure mis a jour (Service Bus, Event Grid, Search), audit Cosmos DB, Worker Generic Host, Key Vault avec Managed Identity, health checks et compression, documentation multi-langue.
+  - 2016-12-01 | Premiere migration .NET Core 1.1 avec Web API classique, stockage SQL/Blob/Queue, Service Bus REST.
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## dotnet core
@@ -122,7 +125,3 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2016-11-15 | Migration vers Vue 2
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) � [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-
-
-

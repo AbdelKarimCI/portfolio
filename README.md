@@ -3,7 +3,7 @@
 ## Francais
 - **android** : client Android 5.0 (Retrofit, CRUD complet, Bearer, Room) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **angular** : demo Angular 6 (CLI 6.0, TypeScript 2.7, RxJS 6.2, HttpClient) [ ![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp) 
-- **azure** : solution ASP.NET Core 1.1 + Azure (Domain/Data/Infrastructure/Api/Worker) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme)
+- **azure** : solution ASP.NET Core 2.1 + Azure (Event Grid, Cosmos audit, Service Bus SDK, Worker BackgroundService) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme)
 - **dotnet core** : API .NET Core + bibliotheques partagees + console (1.0 -> 2.1, HTTPS/HSTS, ResponseCaching) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **dotnet framework** : historique complet (\.NET 1.0 -> 4.7.2, WinForms, MVC, WebForms, WebApi, WCF, ADFS) [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **java** : reecriture Java 10 multi-modules (REST, SOAP, Swing, JavaFX, Console) avec var, List.copyOf et Collectors.toUnmodifiableList [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme)
@@ -17,7 +17,7 @@
 ## English
 - **android**: Android 5.0 client (Retrofit, CRUD, Bearer, Room cache) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme)
 - **angular**: Angular 6 demo (CLI 6.0, TypeScript 2.7, RxJS 6.2, HttpClient) [ ![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) 
-- **azure**: ASP.NET Core 1.1 billing solution with Azure services [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme)
+- **azure**: ASP.NET Core 2.1 billing platform with Azure (Event Grid, Cosmos audit, Service Bus SDK, BackgroundService worker) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme)
 - **dotnet core**: .NET Core API + shared libraries + console (1.0 -> 2.1, HTTPS/HSTS, response caching) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme)
 - **dotnet framework**: full billing history (\.NET 1.0 -> 4.7.2, WinForms/MVC/WebForms/WebApi/WCF/ADFS) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme)
 - **java**: Java 10 multi-module rewrite (var, List.copyOf, Collectors.toUnmodifiableList) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme)
@@ -31,7 +31,7 @@
 ## العربية
 - **android**: تطبيق Android 5.0 باستخدام Retrofit وعمليات CRUD ومصادقة Bearer وذاكرة Room [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme)
 - **angular**: عرض Angular 6 (CLI 6.0، TypeScript 2.7، RxJS 6.2، HttpClient) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) 
-- **azure**: حل فوترة ASP.NET Core 1.1 على Azure [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme)
+- **azure**: منصة ASP.NET Core 2.1 مع تكامل Azure (Event Grid، Cosmos، Service Bus SDK، BackgroundService) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme)
 - **dotnet core**: منصة ‎.NET Core‎ مع واجهة برمجية، مكتبات مشتركة وتطبيق سطر أوامر (1.0 -> 2.1، دعم HTTPS/HSTS والتخزين المؤقت للاستجابات) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme)
 - **dotnet framework**: التاريخ الكامل للفوترة (\.NET 1.0 -> 4.7.2) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme)
 - **java**: إعادة كتابة جافا 10 متعددة الوحدات مع var و List.copyOf و Collectors.toUnmodifiableList [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme)
