@@ -86,9 +86,10 @@ This portfolio lists every active repository (at least one commit) and highlight
 
 ## php
 - Link: [php](https://github.com/AbdelKarimCI/php)
-- Commits: 7 (2015-2018)
-- Latest commit: *2018-03-20 – Laravel 5.5 LTS + PHP 7.2* (API Resources, TrustProxies, PHP 7.2 compatibility, dependency refresh).
+- Commits: 8 (2015-2018)
+- Latest commit: *2018-09-19 - Laravel 5.7 + email verification* (Mix 2.1.x, signed routes, fideloper/proxy 4.x, email_verified_at migration).
 - Recent history:
+  - 2018-09-19 | Laravel 5.7 + email verification
   - 2018-03-20 | Laravel 5.5 LTS + PHP 7.2
   - 2017-09-19 | Migration to Laravel 5.5 (LTS)
   - 2017-03-01 | Migration to Laravel 5.4

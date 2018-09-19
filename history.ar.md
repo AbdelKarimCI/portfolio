@@ -86,15 +86,16 @@
 - الوثائق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/objective-c#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## php
-- الرابط: [php](https://github.com/AbdelKarimCI/php)
-- عدد الالتزامات: 7 (2015–2018)
-- آخر التزام: *2018-03-20 – Laravel 5.5 LTS + PHP 7.2* (موارد API، وسيط TrustProxies، توافق PHP 7.2، تحديث التبعيات).
+- رابط: [php](https://github.com/AbdelKarimCI/php)
+- عدد الالتزامات: 8 (2015-2018)
+- آخر تحديث: *2018-09-19 - Laravel 5.7 مع التحقق من البريد الإلكتروني* (Mix 2.1.x، روابط موقعة، `fideloper/proxy` 4.x، ترحيل email_verified_at).
 - السجل الحديث:
+  - 2018-09-19 | Laravel 5.7 مع التحقق من البريد الإلكتروني
   - 2018-03-20 | Laravel 5.5 LTS + PHP 7.2
   - 2017-09-19 | الترقية إلى Laravel 5.5 (LTS)
   - 2017-03-01 | الترقية إلى Laravel 5.4
   - 2016-09-13 | الترقية إلى Laravel 5.3
-- الوثائق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- التوثيق / الواجهة البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## react
 - الرابط: [react](https://github.com/AbdelKarimCI/react)
