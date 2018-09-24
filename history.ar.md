@@ -110,9 +110,10 @@
 
 ## swift
 - الرابط: [swift](https://github.com/AbdelKarimCI/swift)
-- عدد الالتزامات: 4 (2015–2017)
-- آخر التزام: *2017-09-21 – الترقية إلى Swift 4.0* (`Codable`, `JSONDecoder`, عميل `URLSession` عام، تحديثات UIKit).
+- عدد الالتزامات: 5 (2015–2018)
+- آخر التزام: *2018-09-24 – الترقية إلى Swift 4.2* (`JSONDecoder` ISO 8601، `CaseIterable`، Xcode 10).
 - السجل الحديث:
+  - 2018-09-24 | الترقية إلى Swift 4.2 ( `JSONDecoder` ISO 8601، `CaseIterable`)
   - 2017-09-21 | الترقية إلى Swift 4.0 (`Codable`, `JSONDecoder`)
   - 2016-09-14 | الترقية إلى Swift 3.0
   - 2015-10-27 | الترقية إلى Swift 2.0

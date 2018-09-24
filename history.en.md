@@ -98,7 +98,7 @@ This portfolio lists every active repository (at least one commit) and highlight
 
 ## react
 - Link: [react](https://github.com/AbdelKarimCI/react)
-- Commits: 4 (2015-2017)
+- Commits: 5 (2015-2018)
 - Latest commit: *2017-10-13 – Upgrade to React 16.0* (React Router DOM 4.2, Webpack 3, Babel 6.26, dedicated `prop-types`).
 - Recent history:
   - 2017-10-13 | Upgrade to React 16.0
@@ -109,9 +109,10 @@ This portfolio lists every active repository (at least one commit) and highlight
 
 ## swift
 - Link: [swift](https://github.com/AbdelKarimCI/swift)
-- Commits: 4 (2015-2017)
-- Latest commit: *2017-09-21 – Upgrade to Swift 4.0* (`Codable`, `JSONDecoder`, generic `URLSession` client, UIKit updates).
+- Commits: 5 (2015-2018)
+- Latest commit: *2018-09-24 - Upgrade to Swift 4.2* ( `JSONDecoder` ISO 8601 strategy, `CaseIterable` sections, Xcode 10 migration). 
 - Recent history:
+  - 2018-09-24 | Upgrade to Swift 4.2 ( `JSONDecoder` ISO 8601, `CaseIterable`) 
   - 2017-09-21 | Upgrade to Swift 4.0 (`Codable`, `JSONDecoder`)
   - 2016-09-14 | Upgrade to Swift 3.0
   - 2015-10-27 | Upgrade to Swift 2.0
@@ -127,3 +128,4 @@ This portfolio lists every active repository (at least one commit) and highlight
   - 2016-11-15 | Migration to Vue 2
   - 2015-12-03 | Vue.js client for WebApiApp
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+

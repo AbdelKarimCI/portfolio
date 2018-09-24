@@ -108,10 +108,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## swift
 - Lien : [swift](https://github.com/AbdelKarimCI/swift)
-- Commits : 4 (2015-2017)
-- Dernier commit : *2017-09-21 - Passage a Swift 4.0* (`Codable`, `JSONDecoder`, client `URLSession` generique, mises a jour UIKit).
+- Commits : 5 (2015-2018)
+- Dernier commit : *2018-09-24 - Passage a Swift 4.2* ( `JSONDecoder` ISO 8601, `CaseIterable`, migration Xcode 10). 
 - Historique recent :
-  - 2017-09-21 | Passage a Swift 4.0 (`Codable`, `JSONDecoder`)
+  - 2018-09-24 | Passage a Swift 4.2 ( `JSONDecoder` ISO 8601, `CaseIterable`) 
+  - 2017-09-21 | Passage a Swift 4.0 ( `Codable`, `JSONDecoder`) 
   - 2016-09-14 | Passage a Swift 3.0
   - 2015-10-27 | Passage a Swift 2.0
   - 2015-07-29 | WebApiAppClient en Swift 1.2
@@ -126,3 +127,5 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2016-11-15 | Migration vers Vue 2
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) � [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+
