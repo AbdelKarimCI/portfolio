@@ -12,10 +12,10 @@
 
 ## angular
 - الرابط: [angular](https://github.com/AbdelKarimCI/angular)
-- عدد الالتزامات: 4 (2014-2018)
-- آخر التزامات: *2018-09-01 - الترقية إلى Angular 6* (CLI 6.1، RxJS 6، HttpClient، TypeScript 2.7).
-- أبرز المزايا: HttpClient، مشغلات RxJS 6، التحسين عبر CLI 6.
-- السجل الحديث: 2018-09-01 | 2017-11-28 | 2017-04-05 | 2016-09-30.
+- عدد الالتزامات: 6 (2014-2018)
+- آخر التزامات: *2018-10-25 - الترقية إلى Angular 7* (CLI 7.0.3, TypeScript 3.1.6, RxJS 6.3, HttpClient).
+- أبرز المزايا: HttpClient، مشغلات RxJS 6.3، التحسين عبر CLI 7.
+- السجل الحديث: 2018-10-26 | 2018-09-01 | 2017-11-28 | 2017-04-05 | 2016-09-30.
 - التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## azure
@@ -86,3 +86,4 @@
 - آخر التزامات: *2017-10-17 - الترقية إلى Vue 2.5* (Vue Router 3، Axios، scrollBehavior).
 - السجل الحديث: 2017-10-17 | 2016-11-15 | 2015-12-03.
 - التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+

@@ -2,7 +2,7 @@
 
 ## Francais
 - **android** : client Android 5.0 (Retrofit, CRUD complet, Bearer, Room) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-- **angular** : demo Angular 6 (CLI 6.0, TypeScript 2.7, RxJS 6.2, HttpClient) [ ![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp) 
+- **angular** : démo Angular 7 (CLI 7.0.3, TypeScript 3.1.6, RxJS 6.3, budgets CLI 7, HttpClient) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp) 
 - **azure** : plateforme ASP.NET Core 2.1 + Azure DevOps (Event Grid, audit Cosmos, Service Bus SDK, Docker/Helm, AKS, pipeline YAML) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme)
 - **dotnet core** : API .NET Core + bibliotheques partagees + console (1.0 -> 2.1, HTTPS/HSTS, ResponseCaching) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **dotnet framework** : historique complet (\.NET 1.0 -> 4.7.2, WinForms, MVC, WebForms, WebApi, WCF, ADFS) [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
@@ -16,7 +16,7 @@
 
 ## English
 - **android**: Android 5.0 client (Retrofit, CRUD, Bearer, Room cache) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme)
-- **angular**: Angular 6 demo (CLI 6.0, TypeScript 2.7, RxJS 6.2, HttpClient) [ ![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) 
+- **angular**: Angular 7 demo (CLI 7.0.3, TypeScript 3.1.6, RxJS 6.3, CLI budgets, HttpClient) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) 
 - **azure**: ASP.NET Core 2.1 billing platform with Azure DevOps (Event Grid, Cosmos audit, Service Bus SDK, Docker/Helm, AKS, YAML pipeline) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme)
 - **dotnet core**: .NET Core API + shared libraries + console (1.0 -> 2.1, HTTPS/HSTS, response caching) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme)
 - **dotnet framework**: full billing history (\.NET 1.0 -> 4.7.2, WinForms/MVC/WebForms/WebApi/WCF/ADFS) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme)
@@ -30,7 +30,7 @@
 
 ## العربية
 - **android**: تطبيق Android 5.0 باستخدام Retrofit وعمليات CRUD ومصادقة Bearer وذاكرة Room [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme)
-- **angular**: عرض Angular 6 (CLI 6.0، TypeScript 2.7، RxJS 6.2، HttpClient) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) 
+- **angular**: واجهة Angular 7 (CLI 7.0.3، TypeScript 3.1.6، RxJS 6.3، ميزانيات CLI، HttpClient) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) 
 - **azure**: منصة ASP.NET Core 2.1 مع تكامل Azure (Event Grid، Cosmos، Service Bus SDK، BackgroundService) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme)
 - **dotnet core**: منصة ‎.NET Core‎ مع واجهة برمجية، مكتبات مشتركة وتطبيق سطر أوامر (1.0 -> 2.1، دعم HTTPS/HSTS والتخزين المؤقت للاستجابات) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme)
 - **dotnet framework**: التاريخ الكامل للفوترة (\.NET 1.0 -> 4.7.2) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme)

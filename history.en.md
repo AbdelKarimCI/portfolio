@@ -10,13 +10,14 @@ This portfolio lists every active repository and highlights recent activity.
 - Recent history: 2015-06-09 | 2014-10-28 | 2014-08-28.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+
 ## angular
 - Link: [angular](https://github.com/AbdelKarimCI/angular)
-- Commits: 4 (2014-2018)
-- Latest commit: *2018-09-01 - Upgrade to Angular 6* (CLI 6.1, RxJS 6, HttpClient, TypeScript 2.7).
-- Highlights: HttpClient, RxJS 6 pipeable operators, CLI 6 build optimizer.
-- Recent history: 2018-09-01 | 2017-11-28 | 2017-04-05 | 2016-09-30.
-- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- Commits: 6 (2014-2018)
+- Latest commit: *2018-10-25 - Upgrade to Angular 7* (CLI 7.0.3, TypeScript 3.1.6, RxJS 6.3, HttpClient).
+- Highlights: HttpClient services, RxJS 6 pipeable operators, CLI 7 budgets, build optimizer/AOT.
+- Recent history: 2018-10-25 | 2018-05-30 | 2017-11-28 | 2017-04-05 | 2016-09-30.
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## azure
 - Link: [azure](https://github.com/AbdelKarimCI/azure)
@@ -86,3 +87,5 @@ This portfolio lists every active repository and highlights recent activity.
 - Latest commit: *2017-10-17 - Upgrade to Vue 2.5* (Vue Router 3, Axios, scrollBehavior).
 - Recent history: 2017-10-17 | 2016-11-15 | 2015-12-03.
 - Docs/API: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+

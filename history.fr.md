@@ -15,16 +15,16 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## angular
 - Lien : [angular](https://github.com/AbdelKarimCI/angular)
-- Commits : 4 (2014-2018)
-- Dernier commit : *2018-09-01 - Migration vers Angular 6* (CLI 6.1, RxJS 6, HttpClient, TypeScript 2.7).
-- Points cles : services HttpClient, RxJS 6 pipeable operators, CLI 6, build optimizer.
-- Historique recent :
-  - 2018-09-01 | Migration vers Angular 6
+- Commits : 6 (2014-2018)
+- Dernier commit : *2018-10-25 - Migration vers Angular 7* (CLI 7.0.3, TypeScript 3.1.6, RxJS 6.3, HttpClient).
+- Points clés : services HttpClient, RxJS 6 pipeable operators, budgets CLI 7, build optimizer/AOT.
+- Historique récent :
+  - 2018-10-25 | Migration vers Angular 7
+  - 2018-05-30 | Migration vers Angular 6
   - 2017-11-28 | Migration vers Angular 5 (HttpClient, CLI 1.5, RxJS 5.5)
   - 2017-04-05 | Migration vers Angular 4 et utilisation du Angular CLI
   - 2016-09-30 | Migration Angular 2
-- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 ## azure
 - Lien : [azure](https://github.com/AbdelKarimCI/azure)
 - Commits : 1 (2016)
@@ -120,3 +120,5 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2016-11-15 | Migration vers Vue 2
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+
