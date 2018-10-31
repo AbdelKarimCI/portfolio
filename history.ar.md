@@ -18,6 +18,13 @@
 - السجل الحديث: 2018-10-26 | 2018-09-01 | 2017-11-28 | 2017-04-05 | 2016-09-30.
 - التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## aws
+- الرابط: [aws](https://github.com/AbdelKarimCI/aws)
+- عدد الالتزامات: 1 (2018)
+- احدث التزامات: *2018-10-31 - Facturation AWS* (S3، SQS، SNS، تدقيق DynamoDB، CloudSearch، Secrets Manager، Docker/Helm، EKS، CodePipeline/CodeBuild).
+- ملامح اساسية: طبقات Domain/Data/Infrastructure/Api/Worker مع تهيئة AWS (Secrets Manager، Cognito، ElastiCache، CloudSearch) ونشر عبر CodePipeline + Helm.
+- التوثيق: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aws#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp) 
+
 ## azure
 - الرابط: [azure](https://github.com/AbdelKarimCI/azure)
 - عدد الالتزامات: 1 (2016)

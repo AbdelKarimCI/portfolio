@@ -19,6 +19,13 @@ This portfolio lists every active repository and highlights recent activity.
 - Recent history: 2018-10-25 | 2018-05-30 | 2017-11-28 | 2017-04-05 | 2016-09-30.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## aws
+- Link: [aws](https://github.com/AbdelKarimCI/aws)
+- Commits: 1 (2018)
+- Latest commit: *2018-10-31 - Facturation AWS* (S3/SQS/SNS, DynamoDB audit, CloudSearch, Secrets Manager, Docker/Helm, EKS, CodePipeline/CodeBuild).
+- Highlights: Domain/Data/Infrastructure/Api/Worker projects, AWS configuration (Secrets Manager, Cognito, ElastiCache, CloudSearch), CodePipeline + Helm deployment.
+- Docs/API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aws#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp) 
+
 ## azure
 - Link: [azure](https://github.com/AbdelKarimCI/azure)
 - Commits: 1 (2016)

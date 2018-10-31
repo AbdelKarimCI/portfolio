@@ -25,6 +25,14 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2017-04-05 | Migration vers Angular 4 et utilisation du Angular CLI
   - 2016-09-30 | Migration Angular 2
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+## aws
+- Lien : [aws](https://github.com/AbdelKarimCI/aws)
+- Commits : 1 (2018)
+- Dernier commit : *2018-10-31 - Facturation AWS* (S3/SQS/SNS, audit DynamoDB, CloudSearch, Secrets Manager, Docker/Helm, EKS, CodePipeline/CodeBuild).
+- Points cles : couches Domain/Data/Infrastructure/Api/Worker, configuration AWS (Secrets Manager, Cognito, ElastiCache, CloudSearch) et pipeline CodePipeline + Helm.
+- Docs/API : [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aws#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp) 
+
 ## azure
 - Lien : [azure](https://github.com/AbdelKarimCI/azure)
 - Commits : 1 (2016)
