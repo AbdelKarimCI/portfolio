@@ -39,6 +39,15 @@ This portfolio lists every active repository and highlights recent activity.
 - Recent history: 2018-05-12 | 2017-08-30 | 2016-12-01 | 2016-08-02.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## clean architecture
+- Link : [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
+- Commits : 1 (2018)
+- Last commit : *2018-11-11 - Hexagonal architecture on .NET Core 2.1* (Ports & Adapters, ASP.NET Core `[ApiController]`, EF Core InMemory/SQL Server, backlog seed).
+- Highlights : Domain/Application/Infrastructure/WebApi split, explicit inbound/outbound ports, `Backlog` options, logging adapter.
+- Recent timeline :
+  - 2018-11-11 | Hexagonal architecture .NET Core 2.1 (Ports & Adapters, EF Core InMemory/SQL Server, ASP.NET Core `[ApiController]` API)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme)
+
 ## dotnet framework
 - Link: [dotnet framework](https://github.com/AbdelKarimCI/dotnet-framework)
 - Commits: 27 (2005-2018)

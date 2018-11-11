@@ -38,6 +38,15 @@
 - السجل الحديث: 2018-05-12 | 2017-08-30 | 2016-12-01 | 2016-08-02.
 - التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## clean architecture
+- الرابط: [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
+- عدد الإيداعات: 1 (2018)
+- آخر إيداع: *2018-11-11 - معمارية سداسية على ‎.NET Core 2.1‎* (Ports & Adapters، ASP.NET Core `[ApiController]`، EF Core InMemory/SQL Server، بيانات أولية للـ backlog).
+- النقاط البارزة: فصل Domain/Application/Infrastructure/WebApi، منافذ دخول/خروج صريحة، خيارات `Backlog`، محول تسجيل عبر `ILogger`.
+- التسلسل الحديث:
+  - 2018-11-11 | معمارية سداسية ‎.NET Core 2.1‎ (Ports & Adapters، EF Core InMemory/SQL Server، واجهة ASP.NET Core `[ApiController]`)
+- الوثائق/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme)
+
 ## dotnet framework
 - الرابط: [dotnet-framework](https://github.com/AbdelKarimCI/dotnet-framework)
 - عدد الالتزامات: 27 (2005-2018)

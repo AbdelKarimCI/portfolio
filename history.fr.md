@@ -51,6 +51,15 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2016-08-02 | Facturation .Net Core 1.0
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## clean architecture
+- Lien : [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
+- Commits : 1 (2018)
+- Dernier commit : *2018-11-11 - Architecture hexagonale .NET Core 2.1* (Ports & Adapters, ASP.NET Core `[ApiController]`, EF Core InMemory/SQL Server, seed backlog).
+- Points cles : separation Domain/Application/Infrastructure/WebApi, ports entrants/sortants explicites, options `Backlog`, notifications `ILogger`.
+- Historique recent :
+  - 2018-11-11 | Architecture hexagonale .NET Core 2.1 (Ports & Adapters, EF Core InMemory/SQL Server, API ASP.NET Core `[ApiController]`)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme)
+
 ## dotnet framework
 - Lien : [dotnet framework](https://github.com/AbdelKarimCI/dotnet-framework)
 - Commits : 27 (2005-2018)
