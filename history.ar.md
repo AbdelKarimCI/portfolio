@@ -40,12 +40,12 @@
 
 ## clean architecture
 - الرابط: [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
-- عدد الإيداعات: 1 (2018)
-- آخر إيداع: *2018-11-11 - معمارية سداسية على ‎.NET Core 2.1‎* (Ports & Adapters، ASP.NET Core `[ApiController]`، EF Core InMemory/SQL Server، بيانات أولية للـ backlog).
-- النقاط البارزة: فصل Domain/Application/Infrastructure/WebApi، منافذ دخول/خروج صريحة، خيارات `Backlog`، محول تسجيل عبر `ILogger`.
-- التسلسل الحديث:
-  - 2018-11-11 | معمارية سداسية ‎.NET Core 2.1‎ (Ports & Adapters، EF Core InMemory/SQL Server، واجهة ASP.NET Core `[ApiController]`)
-- الوثائق/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme)
+- عدد الالتزامات: 2 (2018)
+- آخر التزام: *2018-11-28 – هيكلية Onion على ‎.NET Core‎ 2.1* (إعادة تسمية `CleanArchitecture.Onion.*`، عقود المستودعات داخل الطبقة الدومينية، CRUD كامل للعملاء/المنتجات/الفواتير، حزم 2.1.4، وثائق محدّثة).
+- أبرز المزايا: طبقة الدومين في المركز (كيانات + عقود)، تطبيق مبني حول سيناريوهات الاستخدام، محولات EF Core / ILogger، تهيئة `Backlog`.
+- السجل الحديث:
+  - 2018-11-28 | هيكلية Onion على ‎.NET Core‎ 2.1 (إعادة تسمية `CleanArchitecture.Onion.*`، EF Core 2.1.4، وثائق محدثة، CRUD كامل)
+  - 2018-11-11 | هيكلية سداسية على ‎.NET Core‎ 2.1 (Ports & Adapters، EF Core InMemory/SQL Server، واجهات ASP.NET Core `[ApiController]`)
 
 ## dotnet framework
 - الرابط: [dotnet-framework](https://github.com/AbdelKarimCI/dotnet-framework)

@@ -41,12 +41,12 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## clean architecture
 - Link : [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
-- Commits : 1 (2018)
-- Last commit : *2018-11-11 - Hexagonal architecture on .NET Core 2.1* (Ports & Adapters, ASP.NET Core `[ApiController]`, EF Core InMemory/SQL Server, backlog seed).
-- Highlights : Domain/Application/Infrastructure/WebApi split, explicit inbound/outbound ports, `Backlog` options, logging adapter.
+- Commits : 2 (2018)
+- Last commit : *2018-11-28 - Onion architecture on .NET Core 2.1* (renamed `CleanArchitecture.Onion.*`, repository interfaces moved to the domain, full CRUD for clients/products/invoices, packages 2.1.4, refreshed docs).
+- Highlights : domain-centric contracts, application use cases, EF Core/Logger adapters, `Backlog` configuration.
 - Recent timeline :
+  - 2018-11-28 | Onion architecture .NET Core 2.1 (renamed `CleanArchitecture.Onion.*`, EF Core 2.1.4, updated documentation, CRUD coverage)
   - 2018-11-11 | Hexagonal architecture .NET Core 2.1 (Ports & Adapters, EF Core InMemory/SQL Server, ASP.NET Core `[ApiController]` API)
-- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme)
 
 ## dotnet framework
 - Link: [dotnet framework](https://github.com/AbdelKarimCI/dotnet-framework)
