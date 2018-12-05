@@ -41,11 +41,12 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## clean architecture
 - Link : [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
-- Commits : 2 (2018)
-- Last commit : *2018-11-27 - Clean Architecture on .NET Core 2.1* (solution `CleanArchitecture.Billing.*`, gateways moved to use cases, refreshed README/history and HTTP samples).
-- Highlights : enterprise entities, use cases wired through ports, EF Core + system clock adapters, ASP.NET Core `[ApiController]`, HTTP script `CleanArchitecture.Billing.Frameworks.http`.
+- Commits : 3 (2018)
+- Last commit : *2018-12-04 - Ardalis Clean Architecture on .NET Core 2.1* (Core/Infrastructure/Web rename, centralized DI, refreshed documentation and portfolio).
+- Highlights : core with entities/ports, infrastructure EF Core 2.1 adapters, ASP.NET Core `[ApiController]` host, HTTP file `CleanArchitecture.Web.http`.
 - Recent timeline :
-  - 2018-11-27 | Clean Architecture .NET Core 2.1 (solution `CleanArchitecture.Billing.sln`, Entities/UseCases/InterfaceAdapters/Frameworks split, documentation updates)
+  - 2018-12-04 | Ardalis Clean Architecture (merged domain + use cases into Core, renamed adapters to Infrastructure/Web, updated docs)
+  - 2018-11-27 | Clean Architecture .NET Core 2.1 (solution `CleanArchitecture.sln`, Entities/UseCases/InterfaceAdapters/Frameworks split, documentation updates)
   - 2018-11-28 | Onion architecture .NET Core 2.1 (renamed `CleanArchitecture.Onion.*`, EF Core 2.1.4, updated documentation, CRUD coverage)
   - 2018-11-11 | Hexagonal architecture .NET Core 2.1 (Ports & Adapters, EF Core InMemory/SQL Server, ASP.NET Core `[ApiController]` API)
 
@@ -104,5 +105,7 @@ This portfolio lists every active repository and highlights recent activity.
 - Latest commit: *2017-10-17 - Upgrade to Vue 2.5* (Vue Router 3, Axios, scrollBehavior).
 - Recent history: 2017-10-17 | 2016-11-15 | 2015-12-03.
 - Docs/API: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+
 
 

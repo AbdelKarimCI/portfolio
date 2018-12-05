@@ -8,7 +8,7 @@
 - آخر التزامات: *2015-06-09 - الترقية إلى Android 5.0 Lollipop* (minSdk 21، عميل Retrofit، عمليات CRUD كاملة، مصادقة Bearer).
 - أبرز المزايا: التخزين دون اتصال عبر Room، واجهة بثلاث لغات، استدعاءات REST إلى /api/clients.
 - السجل الحديث: 2015-06-09 | 2014-10-28 | 2014-08-28.
-- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## angular
 - الرابط: [angular](https://github.com/AbdelKarimCI/angular)
@@ -16,7 +16,7 @@
 - آخر التزامات: *2018-10-25 - الترقية إلى Angular 7* (CLI 7.0.3, TypeScript 3.1.6, RxJS 6.3, HttpClient).
 - أبرز المزايا: HttpClient، مشغلات RxJS 6.3، التحسين عبر CLI 7.
 - السجل الحديث: 2018-10-26 | 2018-09-01 | 2017-11-28 | 2017-04-05 | 2016-09-30.
-- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## aws
 - الرابط: [aws](https://github.com/AbdelKarimCI/aws)
@@ -29,78 +29,80 @@
 - الرابط: [azure](https://github.com/AbdelKarimCI/azure)
 - عدد الالتزامات: 1 (2016)
 - آخر التزامات: *2016-12-01 - حلول فوترة Azure* (حل متعدد المشروعات مع EF Core و App Service و WebJobs).
-- التوثيق / الواجهة: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- التوثيق / الواجهة: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## dotnet core
 - الرابط: [dotnet-core](https://github.com/AbdelKarimCI/dotnet-core)
 - عدد الالتزامات: 4 (2016-2018)
 - آخر التزامات: *2018-05-12 - الترقية إلى .NET Core 2.1* (ASP.NET Core 2.1، HttpClientFactory، تحديثات التكوين).
 - السجل الحديث: 2018-05-12 | 2017-08-30 | 2016-12-01 | 2016-08-02.
-- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## clean architecture
 - الرابط: [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
-- عدد الالتزامات: 2 (2018)
-- آخر تحديث: *2018-11-27 - Clean Architecture على ‎.NET Core 2.1* (حل `CleanArchitecture.Billing.*`، نقل بوابات المستودعات إلى طبقة حالات الاستخدام، تحديث README وملفات التاريخ وملف الطلبات HTTP).
-- أهم النقاط: كيانات مستقلة، حالات استخدام عبر المنافذ، محولات EF Core والساعة، واجهة ASP.NET Core `[ApiController]`, ملف HTTP `CleanArchitecture.Billing.Frameworks.http`.
-- التسلسل الزمني الحديث:
-  - 2018-11-27 | Clean Architecture على ‎.NET Core 2.1 (حل `CleanArchitecture.Billing.sln`، فصل Entities/UseCases/InterfaceAdapters/Frameworks، تحديث الوثائق)
-  - 2018-11-28 | هندسة Onion على ‎.NET Core 2.1 (إعادة تسمية `CleanArchitecture.Onion.*`, EF Core 2.1.4، تحديث الوثائق وعمليات CRUD)
-  - 2018-11-11 | هندسة سداسية على ‎.NET Core 2.1 (Ports & Adapters، EF Core InMemory/SQL Server، واجهة ASP.NET Core `[ApiController]`)
-
+- عدد الالتزامات: 3 (2018)
+- آخر الالتزام: *2018-12-04 – بنية Ardalis Clean Architecture على ‎.NET Core‎ 2.1* (CleanArchitecture.Core/Infrastructure/Web، حقن تبعيات مركزي، تحديث الوثائق والملف التعريفي).
+- أبرز المزايا: نواة مستقلة (كيانات + منافذ)، بنية تحتية تعتمد EF Core 2.1، طبقة ويب ASP.NET Core [ApiController]، ملف HTTP تجريبي CleanArchitecture.Web.http.
+- السجل الحديث:
+  - 2018-12-04 | بنية Ardalis Clean Architecture (دمج في CleanArchitecture.Core، إعادة تسمية CleanArchitecture.Infrastructure/Web، توحيد حقن التبعيات)
+  - 2018-11-27 | بنية Clean Architecture على ‎.NET Core‎ 2.1 (حل CleanArchitecture.sln، فصل الطبقات Entities/UseCases/InterfaceAdapters/Frameworks، تحديث README/History)
+  - 2018-11-28 | بنية Onion على ‎.NET Core‎ 2.1 (إعادة تسمية CleanArchitecture.Onion.*، EF Core 2.1.4، توثيق محدث، CRUD كامل)
+  - 2018-11-11 | بنية سداسية على ‎.NET Core‎ 2.1 (Ports & Adapters، EF Core InMemory/SQL Server، واجهات ASP.NET Core [ApiController])
 ## dotnet framework
 - الرابط: [dotnet-framework](https://github.com/AbdelKarimCI/dotnet-framework)
 - عدد الالتزامات: 27 (2005-2018)
 - آخر التزامات: *2018-06-18 - الترقية إلى .NET Framework 4.7.2* (فرض TLS 1.2، config builders، تحديث الوثائق/الاختبارات).
 - أبرز المزايا: التاريخ الكامل لمنصة الفوترة (.NET 1.0 -> 4.7.2) مع تكامل ADFS/WCF/WebApi.
 - السجل الحديث: 2018-06-18 | 2017-11-01 | 2017-08-14.
-- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## java
 - الرابط: [java](https://github.com/AbdelKarimCI/java)
 - عدد الالتزامات: 3 (2014-2018)
 - آخر التزامات: *2018-10-18 - الترقية إلى جافا 11* (var في lambdas، List.copyOf، Collectors.toUnmodifiableList، تحديث الاعتمادات 2018).
 - السجل الحديث: 2018-10-18 | 2018-04-30 | 2017-09-26.
-- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## kotlin
 - الرابط: [kotlin](https://github.com/AbdelKarimCI/kotlin)
 - عدد الالتزامات: 3 (2016-2018)
 - آخر التزامات: *2018-09-05 - الترقية إلى Kotlin 1.2.70* (مكون Android 3.2، coroutines، تحديث الاعتمادات).
 - السجل الحديث: 2018-09-05 | 2017-11-30 | 2017-03-24.
-- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## objective-c
 - الرابط: [objective-c](https://github.com/AbdelKarimCI/objective-c)
 - عدد الالتزامات: 1 (2015)
 - آخر التزامات: *2015-02-04 - تطبيق iOS 8.3* (عميل Objective-C مع تخزين JSON محلي وإعدادات API).
-- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/objective-c#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/objective-c#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## php
 - الرابط: [php](https://github.com/AbdelKarimCI/php)
 - عدد الالتزامات: 8 (2015-2018)
 - آخر التزامات: *2018-09-10 - Laravel 5.6 / PHP 7.2* (API Resources، Passport اختياري، Mix 2.x، تحديث الاختبارات).
 - السجل الحديث: 2018-09-10 | 2018-03-20 | 2017-09-19.
-- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## react
 - الرابط: [react](https://github.com/AbdelKarimCI/react)
 - عدد الالتزامات: 4 (2015-2018)
 - آخر التزامات: *2018-08-22 - الترقية إلى React 16.5* (React Router DOM 4، webpack 4، Babel 7، hooks preview).
 - السجل الحديث: 2018-08-22 | 2017-10-13 | 2016-06-27.
-- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## swift
 - الرابط: [swift](https://github.com/AbdelKarimCI/swift)
 - عدد الالتزامات: 4 (2015-2017)
 - آخر التزامات: *2017-09-21 - الترقية إلى Swift 4.0* (Codable, JSONDecoder, عميل URLSession عام، تحديثات UIKit).
 - السجل الحديث: 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
-- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## vue
 - الرابط: [vue](https://github.com/AbdelKarimCI/vue)
 - عدد الالتزامات: 3 (2015-2017)
 - آخر التزامات: *2017-10-17 - الترقية إلى Vue 2.5* (Vue Router 3، Axios، scrollBehavior).
 - السجل الحديث: 2017-10-17 | 2016-11-15 | 2015-12-03.
-- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+
 
