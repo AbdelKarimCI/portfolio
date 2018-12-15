@@ -31,6 +31,14 @@
 - آخر التزامات: *2016-12-01 - حلول فوترة Azure* (حل متعدد المشروعات مع EF Core و App Service و WebJobs).
 - التوثيق / الواجهة: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## aspnetboilerplate
+- الرابط: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
+- عدد الالتزامات: 1 (2018)
+- آخر التزام: *2018-12-15 - حل الفوترة المعتمد على ASP.NET Boilerplate* (.NET Core 2.1، ‎ASP.NET MVC + Angular 7، ‎EF Core 2.1، تعريب fr/en/ar).
+- النقاط الرئيسية: بنية ABP (Core/Application/EF/Web)، واجهة MVC (Bootstrap 4 + jQuery)، عميل Angular 7، ترحيلات SQL Server وتهيئة البيانات.
+- السجل الحديث:
+  - 2018-12-15 | نشر حل الفوترة (ABP 4.3، ‎MVC + Angular 7، ‎EF Core 2.1، تعريب fr/en/ar).
+- المستندات/الواجهة البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
 ## dotnet core
 - الرابط: [dotnet-core](https://github.com/AbdelKarimCI/dotnet-core)
 - عدد الالتزامات: 4 (2016-2018)
@@ -103,6 +111,7 @@
 - آخر التزامات: *2017-10-17 - الترقية إلى Vue 2.5* (Vue Router 3، Axios، scrollBehavior).
 - السجل الحديث: 2017-10-17 | 2016-11-15 | 2015-12-03.
 - التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
 
 
 

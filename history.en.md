@@ -32,6 +32,14 @@ This portfolio lists every active repository and highlights recent activity.
 - Latest commit: *2016-12-01 - Facturation Azure* (multi-project EF Core solution with App Service + WebJobs).
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## aspnetboilerplate
+- Link: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
+- Commits: 1 (2018)
+- Last commit: *2018-12-15 - ASP.NET Boilerplate billing solution* (.NET Core 2.1, ASP.NET MVC + Angular 7, EF Core 2.1, fr/en/ar localization).
+- Highlights: layered ABP architecture (Core/Application/EF/Web), Bootstrap 4 + jQuery MVC UI, Angular 7 client, SQL Server migrations with seeded data.
+- Recent history:
+  - 2018-12-15 | Initial Facturation solution (ABP 4.3, MVC + Angular 7, EF Core 2.1, multilingual resources)
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
 ## dotnet core
 - Link: [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
 - Commits: 4 (2016-2018)
@@ -105,6 +113,7 @@ This portfolio lists every active repository and highlights recent activity.
 - Latest commit: *2017-10-17 - Upgrade to Vue 2.5* (Vue Router 3, Axios, scrollBehavior).
 - Recent history: 2017-10-17 | 2016-11-15 | 2015-12-03.
 - Docs/API: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
 
 
 

@@ -40,6 +40,14 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 - Points cles : couches Domain/Data/Infrastructure/Api/Worker, configuration appsettings pour ressources Azure.
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## aspnetboilerplate
+- Lien : [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
+- Commits : 1 (2018)
+- Dernier commit : *2018-12-15 - Solution Facturation ASP.NET Boilerplate* (.NET Core 2.1, ASP.NET MVC + Angular 7, EF Core 2.1, localisation fr/en/ar).
+- Points cles : architecture ABP (Core/Application/EF/Web), interface MVC (Bootstrap 4 + jQuery), client Angular 7, migrations SQL Server et seed de donnees.
+- Historique recent :
+  - 2018-12-15 | Publication de la solution Facturation (ABP 4.3, MVC + Angular 7, EF Core 2.1, localisation fr/en/ar)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
 ## dotnet core
 - Lien : [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
 - Commits : 4 (2016-2018)
@@ -139,6 +147,7 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2016-11-15 | Migration vers Vue 2
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
 
 
 
