@@ -50,14 +50,15 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
 ## dotnet core
 - Lien : [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
-- Commits : 4 (2016-2018)
-- Dernier commit : *2018-05-12 - Migration vers .NET Core 2.1* (API ASP.NET Core 2.1, HttpClientFactory, configuration).
+- Commits : 5 (2016-2018)
+- Dernier commit : *2018-12-21 - Migration vers .NET Core 2.2* (API ASP.NET Core 2.2 avec HTTPS/HSTS, health checks, EF Core 2.2, console alignée).
 - Historique recent :
-  - 2018-05-12 | Migration vers .Net Core 2.1
+  - 2018-12-21 | Migration vers .Net Core 2.2
+  - 2018-06-13 | Migration vers .Net Core 2.1
   - 2017-08-30 | Migration vers .Net Core 2.0
   - 2016-12-01 | Migration vers .Net Core 1.1
   - 2016-08-02 | Facturation .Net Core 1.0
-- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## clean architecture
 - Lien : [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)

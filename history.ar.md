@@ -39,12 +39,18 @@
 - السجل الحديث:
   - 2018-12-15 | نشر حل الفوترة (ABP 4.3، ‎MVC + Angular 7، ‎EF Core 2.1، تعريب fr/en/ar).
 - المستندات/الواجهة البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
+
 ## dotnet core
-- الرابط: [dotnet-core](https://github.com/AbdelKarimCI/dotnet-core)
-- عدد الالتزامات: 4 (2016-2018)
-- آخر التزامات: *2018-05-12 - الترقية إلى .NET Core 2.1* (ASP.NET Core 2.1، HttpClientFactory، تحديثات التكوين).
-- السجل الحديث: 2018-05-12 | 2017-08-30 | 2016-12-01 | 2016-08-02.
-- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- الرابط : [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
+- عدد الالتزامات : 5 (2016-2018)
+- آخر التحديث : *2018-12-21 - الترقية إلى ‎.NET Core 2.2* (واجهة ASP.NET Core 2.2 مع HTTPS/HSTS، فحص صحة، EF Core 2.2 وتطبيق سطر أوامر محدَّث).
+- الأحداث الأخيرة :
+  - 2018-12-21 | الترقية إلى ‎.NET Core 2.2
+  - 2018-06-13 | الترقية إلى ‎.NET Core 2.1
+  - 2017-08-30 | الترقية إلى ‎.NET Core 2.0
+  - 2016-12-01 | الترقية إلى ‎.NET Core 1.1
+  - 2016-08-02 | إطلاق حل ‎.NET Core 1.0 للفوترة
+- التوثيق / الواجهة : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## clean architecture
 - الرابط: [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)

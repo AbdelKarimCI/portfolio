@@ -42,10 +42,15 @@ This portfolio lists every active repository and highlights recent activity.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
 ## dotnet core
 - Link: [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
-- Commits: 4 (2016-2018)
-- Latest commit: *2018-05-12 - Upgrade to .Net Core 2.1* (ASP.NET Core 2.1 API, HttpClientFactory, configuration updates).
-- Recent history: 2018-05-12 | 2017-08-30 | 2016-12-01 | 2016-08-02.
-- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- Commits: 5 (2016-2018)
+- Last commit: *2018-12-21 - Upgrade to .NET Core 2.2* (ASP.NET Core 2.2 with HTTPS/HSTS, health checks, EF Core 2.2, refreshed console).
+- Recent history:
+  - 2018-12-21 | Upgrade to .NET Core 2.2
+  - 2018-06-13 | Upgrade to .NET Core 2.1
+  - 2017-08-30 | Upgrade to .NET Core 2.0
+  - 2016-12-01 | Migration to .NET Core 1.1
+  - 2016-08-02 | Initial .NET Core 1.0 billing stack
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## clean architecture
 - Link : [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
