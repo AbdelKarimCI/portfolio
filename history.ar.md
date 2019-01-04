@@ -70,6 +70,15 @@
 - السجل الحديث: 2018-06-18 | 2017-11-01 | 2017-08-14.
 - التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## flutter
+- الرابط: [flutter](https://github.com/AbdelKarimCI/flutter)
+- عدد الإيداعات: 1 (2019)
+- آخر إيداع: *2019-01-04 - إطلاق حل الفوترة Flutter* (عملاء، منتجات، فواتير، تفاصيل، بيانات تجريبية fr/en/ar).
+- النقاط البارزة: Flutter 1.0 (يناير 2019)، ChangeNotifier + InheritedNotifier، واجهة Material متعددة الألسنة، حساب الضرائب، بيانات محلية.
+- السجل الحديث:
+  - 2019-01-04 | إطلاق النسخة الأولى من تطبيق Flutter للفوترة (منصات الهواتف)
+- المستندات/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
+
 ## java
 - الرابط: [java](https://github.com/AbdelKarimCI/java)
 - عدد الالتزامات: 3 (2014-2018)

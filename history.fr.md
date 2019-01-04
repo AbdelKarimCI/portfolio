@@ -82,6 +82,15 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2017-08-14 | Migration vers .Net Framework 4.7
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## flutter
+- Lien : [flutter](https://github.com/AbdelKarimCI/flutter)
+- Commits : 1 (2019)
+- Dernier commit : *2019-01-04 - Solution de facturation Flutter multi-onglets* (clients, produits, factures, détails, données d'exemple fr/en/ar).
+- Points cles : Flutter 1.0 (janvier 2019), ChangeNotifier + InheritedNotifier, formulaires dynamiques, calcul TVA et données locales.
+- Historique recent :
+  - 2019-01-04 | Initialisation de la solution de facturation Flutter (multi-onglets mobile)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
+
 ## java
 - Lien : [java](https://github.com/AbdelKarimCI/java)
 - Commits : 3 (2014-2018)
@@ -148,6 +157,7 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2016-11-15 | Migration vers Vue 2
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
 
 
 

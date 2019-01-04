@@ -71,6 +71,15 @@ This portfolio lists every active repository and highlights recent activity.
 - Recent history: 2018-06-18 | 2017-11-01 | 2017-08-14.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## flutter
+- Link: [flutter](https://github.com/AbdelKarimCI/flutter)
+- Commits: 1 (2019)
+- Latest commit: *2019-01-04 - Flutter billing solution bootstrap* (clients, products, invoices, details, sample data fr/en/ar).
+- Highlights: Flutter 1.0 (Jan 2019), ChangeNotifier + InheritedNotifier, multi-tab Material UI, tax computation, offline sample set.
+- Recent history:
+  - 2019-01-04 | Initial release of the cross-platform Flutter billing app
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
+
 ## java
 - Link: [java](https://github.com/AbdelKarimCI/java)
 - Commits: 3 (2014-2018)
