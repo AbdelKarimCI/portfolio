@@ -123,9 +123,9 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## vue
 - Link: [vue](https://github.com/AbdelKarimCI/vue)
-- Commits: 3 (2015-2017)
-- Latest commit: *2017-10-17 - Upgrade to Vue 2.5* (Vue Router 3, Axios, scrollBehavior).
-- Recent history: 2017-10-17 | 2016-11-15 | 2015-12-03.
+- Commits: 4 (2015-2019)
+- Latest commit: *2019-02-07 - Upgrade to Vue 2.6* (Vue Router 3.0.2, Axios 0.18, shared Vue.observable store).
+- Recent history: 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
 - Docs/API: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 

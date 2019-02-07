@@ -16,7 +16,7 @@
 - **php** : stack Laravel 5.7 / PHP 7.2 (REST, email verification, API Resources, Mix 2.1.x) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme)
 - **react** : client React 0.13 -> 16.0 (Router DOM 4.2, superagent, webpack 3) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
 - **swift** : client iOS Swift 1.2 -> 4.2 (Codable, JSONDecoder, URLSession, Bearer) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme)
-- **vue** : front Vue 1.x -> 2.5 (Vue Router 3, Axios, CRUD) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
+- **vue** : front Vue 1.x -> 2.6 (Vue Router 3.0.2, Axios 0.18, store Vue.observable) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 
 ## English
 - **android**: Android 5.0 client (Retrofit, CRUD, Bearer, Room cache) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme)
@@ -34,7 +34,7 @@
 - **php**: Laravel 5.7 stack (PHP 7.2, email verification, API Resources, Mix 2.1.x) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme)
 - **react**: React SPA 0.13 -> 16.0 (Router DOM 4.2, webpack 3, superagent) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
 - **swift**: iOS Swift client 1.2 -> 4.2 (Codable, JSONDecoder, Bearer) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme)
-- **vue**: Vue 1.x -> 2.5 front-end (Vue Router 3, Axios, CRUD) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
+- **vue**: Vue 1.x -> 2.6 front-end (Vue Router 3.0.2, Axios 0.18, shared Vue.observable store) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 
 ## العربية
 - **android**: تطبيق Android 5.0 باستخدام Retrofit وعمليات CRUD ومصادقة Bearer وذاكرة Room [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme)
@@ -52,4 +52,4 @@
 - **php**: منصة Laravel 5.5 LTS (PHP 7.2، API Resources، Basic Auth، Mix 1.x) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme)
 - **react**: تطبيق React 0.13 -> 16.0 (Router DOM 4.2، webpack 3، superagent) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
 - **swift**: عميل iOS Swift 1.2 -> 4.2 (Codable، JSONDecoder، Bearer) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme)
-- **vue**: واجهة Vue 1.x -> 2.5 (Vue Router 3، Axios، CRUD) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
+- **vue**: واجهة Vue 1.x -> 2.6 (Vue Router 3.0.2، Axios 0.18، Vue.observable store) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)

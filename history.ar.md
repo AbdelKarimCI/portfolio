@@ -122,9 +122,9 @@
 
 ## vue
 - الرابط: [vue](https://github.com/AbdelKarimCI/vue)
-- عدد الالتزامات: 3 (2015-2017)
-- آخر التزامات: *2017-10-17 - الترقية إلى Vue 2.5* (Vue Router 3، Axios، scrollBehavior).
-- السجل الحديث: 2017-10-17 | 2016-11-15 | 2015-12-03.
+- عدد الالتزامات: 4 (2015-2019)
+- آخر تحديث: *2019-02-07 - الترقية إلى Vue 2.6* (Vue Router 3.0.2، Axios 0.18، مخزن Vue.observable مشترك).
+- السجل الحديث: 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
 - التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 

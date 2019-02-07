@@ -150,9 +150,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## vue
 - Lien : [vue](https://github.com/AbdelKarimCI/vue)
-- Commits : 3 (2015-2017)
-- Dernier commit : *2017-10-17 - Passage a Vue 2.5* (Vue Router 3, Axios, scrollBehavior).
+- Commits : 4 (2015-2019)
+- Dernier commit : *2019-02-07 - Passage a Vue 2.6* (Vue Router 3.0.2, Axios 0.18, store Vue.observable).
 - Historique recent :
+  - 2019-02-07 | Passage a Vue 2.6
   - 2017-10-17 | Passage a Vue 2.5
   - 2016-11-15 | Migration vers Vue 2
   - 2015-12-03 | Application Vue.js pour WebApiApp
