@@ -14,7 +14,7 @@
 - **kotlin** : application Android Kotlin (1.0 -> 1.2.0) avec coroutines et Dispatchers [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **objective-c** : client iOS Objective-C (cache JSON, configuration API) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/objective-c#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **php** : stack Laravel 5.7 / PHP 7.2 (REST, email verification, API Resources, Mix 2.1.x) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme)
-- **react** : client React 0.13 -> 16.0 (Router DOM 4.2, superagent, webpack 3) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
+- **react** : client React 0.13 -> 16.8 (Router DOM 4.3, superagent, webpack 4) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
 - **swift** : client iOS Swift 1.2 -> 4.2 (Codable, JSONDecoder, URLSession, Bearer) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme)
 - **vue** : front Vue 1.x -> 2.6 (Vue Router 3.0.2, Axios 0.18, store Vue.observable) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 
@@ -32,7 +32,7 @@
 - **kotlin**: Android Kotlin app (1.0 -> 1.2.0) with coroutines and Dispatchers [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme)
 - **objective-c**: iOS Objective-C client [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/objective-c#readme)
 - **php**: Laravel 5.7 stack (PHP 7.2, email verification, API Resources, Mix 2.1.x) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme)
-- **react**: React SPA 0.13 -> 16.0 (Router DOM 4.2, webpack 3, superagent) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
+- **react**: React SPA 0.13 -> 16.8 (Router DOM 4.3, webpack 4, superagent) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
 - **swift**: iOS Swift client 1.2 -> 4.2 (Codable, JSONDecoder, Bearer) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme)
 - **vue**: Vue 1.x -> 2.6 front-end (Vue Router 3.0.2, Axios 0.18, shared Vue.observable store) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 
