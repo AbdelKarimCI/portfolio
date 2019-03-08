@@ -119,14 +119,14 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## php
 - Lien : [php](https://github.com/AbdelKarimCI/php)
-- Commits : 8 (2015-2018)
-- Dernier commit : *2018-09-10 - Laravel 5.6 / PHP 7.2* (API Resources, Passport optionnel, Mix 2.x, tests mis a jour).
+- Commits : 8 (2015-2019)
+- Dernier commit : *2019-03-07 - Laravel 5.8 / PHP 7.3* (logging stack, confirmation mot de passe, Mix 4.x, env modernises).
 - Historique recent :
-  - 2018-09-10 | Migration vers Laravel 5.6 (PHP 7.2)
+  - 2019-03-07 | Laravel 5.8 + PHP 7.3
+  - 2018-09-19 | Laravel 5.7 + verification e-mail
   - 2018-03-20 | Laravel 5.5 LTS + PHP 7.2
   - 2017-09-19 | Migration vers Laravel 5.5 (LTS)
-- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme) � [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 ## react
 - Lien : [react](https://github.com/AbdelKarimCI/react)
 - Commits : 4 (2015-2018)
@@ -158,9 +158,3 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2015-12-03 | Application Vue.js pour WebApiApp
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-
-
-
-
-

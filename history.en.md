@@ -102,10 +102,14 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## php
 - Link: [php](https://github.com/AbdelKarimCI/php)
-- Commits: 8 (2015-2018)
-- Latest commit: *2018-09-10 - Laravel 5.6 / PHP 7.2* (API Resources, optional Passport, Mix 2.x, refreshed tests).
-- Recent history: 2018-09-10 | 2018-03-20 | 2017-09-19.
-- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- Commits: 8 (2015-2019)
+- Latest commit: *2019-03-07 - Laravel 5.8 / PHP 7.3* (logging stack, password confirmation, Mix 4.x, refreshed env).
+- Recent history:
+  - 2019-03-07 | Laravel 5.8 + PHP 7.3
+  - 2018-09-19 | Laravel 5.7 (email verification)
+  - 2018-03-20 | Laravel 5.5 LTS + PHP 7.2
+  - 2017-09-19 | Migration to Laravel 5.5 (LTS)
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## react
 - Link: [react](https://github.com/AbdelKarimCI/react)
