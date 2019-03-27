@@ -93,11 +93,12 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## java
 - Lien : [java](https://github.com/AbdelKarimCI/java)
-- Commits : 3 (2014-2018)
-- Dernier commit : *2018-10-18 - Passage a Java 11* (var dans les lambdas, List.copyOf, Collectors.toUnmodifiableList, dependances 2018).
+- Commits : 4 (2014-2019)
+- Dernier commit : *2019-03-26 - Passage a Java 12* (var etendus, List.copyOf, Collectors.toUnmodifiableList, dependances 2019).
 - Historique recent :
-  - 2018-10-18 | Passage a Java 11 (var en lambda, List.copyOf, Collectors.toUnmodifiableList)
-  - 2018-04-30 | Passage a Java 10 (var, List.copyOf, Collectors.toUnmodifiableList)
+  - 2019-03-26 | Passage a Java 12 (var en lambda, Collectors.toUnmodifiableList)
+  - 2018-10-18 | Passage a Java 11 (var, List.copyOf)
+  - 2018-04-30 | Passage a Java 10 (var, List.copyOf)
   - 2017-09-26 | Passage a Java 9 (List.of, Optional.ifPresentOrElse)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 

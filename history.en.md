@@ -82,9 +82,13 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## java
 - Link: [java](https://github.com/AbdelKarimCI/java)
-- Commits: 3 (2014-2018)
-- Latest commit: *2018-10-18 - Upgrade to Java 11* (var in lambdas, List.copyOf, Collectors.toUnmodifiableList, 2018 dependency set).
-- Recent history: 2018-10-18 | 2018-04-30 | 2017-09-26.
+- Commits: 4 (2014-2019)
+- Latest commit: *2019-03-26 - Upgrade to Java 12* (var in lambdas, List.copyOf, Collectors.toUnmodifiableList, 2019 dependency set).
+- Recent history:
+  - 2019-03-26 | Upgrade to Java 12 (var, Collectors.toUnmodifiableList)
+  - 2018-10-18 | Upgrade to Java 11 (var, List.copyOf)
+  - 2018-04-30 | Upgrade to Java 10 (var, List.copyOf)
+  - 2017-09-26 | Java 9 suite (List.of, Optional.ifPresentOrElse)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## kotlin

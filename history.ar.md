@@ -81,10 +81,14 @@
 
 ## java
 - الرابط: [java](https://github.com/AbdelKarimCI/java)
-- عدد الالتزامات: 3 (2014-2018)
-- آخر التزامات: *2018-10-18 - الترقية إلى جافا 11* (var في lambdas، List.copyOf، Collectors.toUnmodifiableList، تحديث الاعتمادات 2018).
-- السجل الحديث: 2018-10-18 | 2018-04-30 | 2017-09-26.
-- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- عدد الالتزامات: 4 (2014-2019)
+- آخر التزامات: *2019-03-26 - الترقية إلى جافا 12* (var في lambdas، List.copyOf، Collectors.toUnmodifiableList، تحديث الاعتمادات 2019).
+- السجل الحديث:
+  - 2019-03-26 | الترقية إلى جافا 12 (var، Collectors.toUnmodifiableList)
+  - 2018-10-18 | الترقية إلى جافا 11 (var، List.copyOf)
+  - 2018-04-30 | الترقية إلى جافا 10 (var، List.copyOf)
+  - 2017-09-26 | جناح جافا 9 (List.of، Optional.ifPresentOrElse)
+- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## kotlin
 - الرابط: [kotlin](https://github.com/AbdelKarimCI/kotlin)
