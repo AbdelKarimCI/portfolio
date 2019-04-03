@@ -15,7 +15,7 @@
 - **objective-c** : client iOS Objective-C (cache JSON, configuration API) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/objective-c#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **php** : stack Laravel 5.8 / PHP 7.3 (REST, verification e-mail, confirmation mot de passe, logging stack, Mix 4.x) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme)
 - **react** : client React 0.13 -> 16.8 (Router DOM 4.3, superagent, webpack 4) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
-- **swift** : client iOS Swift 1.2 -> 4.2 (Codable, JSONDecoder, URLSession, Bearer) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme)
+- **swift** : client iOS Swift 1.2 -> 5.0 ( `Codable`, `JSONDecoder`, `Result`, `URLSession`, Bearer) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) 
 - **vue** : front Vue 1.x -> 2.6 (Vue Router 3.0.2, Axios 0.18, store Vue.observable) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 
 ## English
@@ -33,7 +33,7 @@
 - **objective-c**: iOS Objective-C client [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/objective-c#readme)
 - **php**: Laravel 5.8 stack (PHP 7.3, email verification, password confirm, logging stack, Mix 4.x) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme)
 - **react**: React SPA 0.13 -> 16.8 (Router DOM 4.3, webpack 4, superagent) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
-- **swift**: iOS Swift client 1.2 -> 4.2 (Codable, JSONDecoder, Bearer) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme)
+- **swift**: iOS Swift client 1.2 -> 5.0 ( `Codable`, `JSONDecoder`, `Result`, Bearer) [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) 
 - **vue**: Vue 1.x -> 2.6 front-end (Vue Router 3.0.2, Axios 0.18, shared Vue.observable store) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 
 ## العربية
@@ -51,5 +51,7 @@
 - **objective-c**: عميل iOS بلغة Objective-C مع تخزين JSON [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/objective-c#readme)
 - **php**: منصة Laravel 5.8 / PHP 7.3 (REST، تحقق بريد، تأكيد كلمة مرور، نظام logging stack، Mix 4.x) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme)
 - **react**: تطبيق React 0.13 -> 16.0 (Router DOM 4.2، webpack 3، superagent) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
-- **swift**: عميل iOS Swift 1.2 -> 4.2 (Codable، JSONDecoder، Bearer) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme)
+- **swift**: ???? iOS Swift 1.2 -> 5.0 (Codable, JSONDecoder, Result, Bearer) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) 
 - **vue**: واجهة Vue 1.x -> 2.6 (Vue Router 3.0.2، Axios 0.18، Vue.observable store) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
+
+

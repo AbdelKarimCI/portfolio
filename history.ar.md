@@ -123,9 +123,10 @@
 
 ## swift
 - الرابط: [swift](https://github.com/AbdelKarimCI/swift)
-- عدد الالتزامات: 4 (2015-2017)
-- آخر التزامات: *2017-09-21 - الترقية إلى Swift 4.0* (Codable, JSONDecoder, عميل URLSession عام، تحديثات UIKit).
-- السجل الحديث: 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
+- عدد الالتزامات: 6 (2015-2019)
+- آخر التزام: *2019-04-02 - الترقية إلى Swift 5.0* (`Result`، محلل ‎ISO 8601، ترحيل Xcode 10.2).
+- السجل الحديث: 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
+- المستندات / الواجهة البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp) 
 - التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## vue
@@ -134,7 +135,3 @@
 - آخر تحديث: *2019-02-07 - الترقية إلى Vue 2.6* (Vue Router 3.0.2، Axios 0.18، مخزن Vue.observable مشترك).
 - السجل الحديث: 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
 - التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-
-
-
