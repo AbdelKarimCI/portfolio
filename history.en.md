@@ -65,9 +65,9 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## dotnet framework
 - Link: [dotnet framework](https://github.com/AbdelKarimCI/dotnet-framework)
-- Commits: 27 (2005-2018)
-- Latest commit: *2018-06-18 - Upgrade to .Net Framework 4.7.2* (TLS 1.2 enforced, config builders, updated docs/tests).
-- Highlights: full billing history (.NET 1.0 -> 4.7.2), ADFS/WCF/WebApi integration, DOTNET_ config overrides.
+- Commits: 28 (2005-2019)
+- Latest commit: *2019-04-24 - Migrated to .NET Framework 4.8* (net48 alignment, WebApi 5.2.6, ADAL 3.19.1, refreshed docs/tests).
+- Highlights: full billing history (.NET 1.0 -> 4.8), OWIN Bearer + ADAL 3.19.1, WebApi 5.2.6, DOTNET_ config overrides.
 - Recent history: 2018-06-18 | 2017-11-01 | 2017-08-14.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 

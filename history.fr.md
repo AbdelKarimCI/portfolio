@@ -73,9 +73,9 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## dotnet framework
 - Lien : [dotnet framework](https://github.com/AbdelKarimCI/dotnet-framework)
-- Commits : 27 (2005-2018)
-- Dernier commit : *2018-06-18 - Migration vers .NET Framework 4.7.2* (TLS 1.2 impose, config builders, docs/tests mis a jour).
-- Points cles : historique complet de la suite facturation (Console, Desktop, Web, API), montees de version .NET 1.0 -> 4.7.2, configuration sensible via prefixe DOTNET_.
+- Commits : 28 (2005-2019)
+- Dernier commit : *2019-04-24 - Migration vers .NET Framework 4.8* (net48, WebApi 5.2.6, ADAL 3.19.1, docs/tests mis à jour).
+- Points cles : historique complet de la suite facturation (Console, Desktop, Web, API), montées de version .NET 1.0 -> 4.8, OWIN Bearer + ADAL 3.19.1, configuration sensible via préfixe DOTNET_.
 - Historique recent :
   - 2018-06-18 | Migration vers .Net Framework 4.7.2
   - 2017-11-01 | Migration vers .Net Framework 4.7.1

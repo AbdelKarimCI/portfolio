@@ -34,41 +34,41 @@
 ## aspnetboilerplate
 - الرابط: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
 - عدد الالتزامات: 1 (2018)
-- آخر التزام: *2018-12-15 - حل الفوترة المعتمد على ASP.NET Boilerplate* (.NET Core 2.1، ‎ASP.NET MVC + Angular 7، ‎EF Core 2.1، تعريب fr/en/ar).
+- آخر التزام: *2018-12-15 - حل الفوترة المعتمد على ASP.NET Boilerplate* (.NET Core 2.1، ASP.NET MVC + Angular 7، EF Core 2.1، تعريب fr/en/ar).
 - النقاط الرئيسية: بنية ABP (Core/Application/EF/Web)، واجهة MVC (Bootstrap 4 + jQuery)، عميل Angular 7، ترحيلات SQL Server وتهيئة البيانات.
 - السجل الحديث:
-  - 2018-12-15 | نشر حل الفوترة (ABP 4.3، ‎MVC + Angular 7، ‎EF Core 2.1، تعريب fr/en/ar).
+  - 2018-12-15 | نشر حل الفوترة (ABP 4.3، MVC + Angular 7، EF Core 2.1، تعريب fr/en/ar).
 - المستندات/الواجهة البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
 
 ## dotnet core
 - الرابط : [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
 - عدد الالتزامات : 5 (2016-2018)
-- آخر التحديث : *2018-12-21 - الترقية إلى ‎.NET Core 2.2* (واجهة ASP.NET Core 2.2 مع HTTPS/HSTS، فحص صحة، EF Core 2.2 وتطبيق سطر أوامر محدَّث).
+- آخر التحديث : *2018-12-21 - الترقية إلى .NET Core 2.2* (واجهة ASP.NET Core 2.2 مع HTTPS/HSTS، فحص صحة، EF Core 2.2 وتطبيق سطر أوامر محدَّث).
 - الأحداث الأخيرة :
-  - 2018-12-21 | الترقية إلى ‎.NET Core 2.2
-  - 2018-06-13 | الترقية إلى ‎.NET Core 2.1
-  - 2017-08-30 | الترقية إلى ‎.NET Core 2.0
-  - 2016-12-01 | الترقية إلى ‎.NET Core 1.1
-  - 2016-08-02 | إطلاق حل ‎.NET Core 1.0 للفوترة
+  - 2018-12-21 | الترقية إلى .NET Core 2.2
+  - 2018-06-13 | الترقية إلى .NET Core 2.1
+  - 2017-08-30 | الترقية إلى .NET Core 2.0
+  - 2016-12-01 | الترقية إلى .NET Core 1.1
+  - 2016-08-02 | إطلاق حل .NET Core 1.0 للفوترة
 - التوثيق / الواجهة : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## clean architecture
 - الرابط: [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
 - عدد الالتزامات: 3 (2018)
-- آخر الالتزام: *2018-12-04 – بنية Ardalis Clean Architecture على ‎.NET Core‎ 2.1* (CleanArchitecture.Core/Infrastructure/Web، حقن تبعيات مركزي، تحديث الوثائق والملف التعريفي).
+- آخر الالتزام: *2018-12-04 – بنية Ardalis Clean Architecture على .NET Core 2.1* (CleanArchitecture.Core/Infrastructure/Web، حقن تبعيات مركزي، تحديث الوثائق والملف التعريفي).
 - أبرز المزايا: نواة مستقلة (كيانات + منافذ)، بنية تحتية تعتمد EF Core 2.1، طبقة ويب ASP.NET Core [ApiController]، ملف HTTP تجريبي CleanArchitecture.Web.http.
 - السجل الحديث:
   - 2018-12-04 | بنية Ardalis Clean Architecture (دمج في CleanArchitecture.Core، إعادة تسمية CleanArchitecture.Infrastructure/Web، توحيد حقن التبعيات)
-  - 2018-11-27 | بنية Clean Architecture على ‎.NET Core‎ 2.1 (حل CleanArchitecture.sln، فصل الطبقات Entities/UseCases/InterfaceAdapters/Frameworks، تحديث README/History)
-  - 2018-11-28 | بنية Onion على ‎.NET Core‎ 2.1 (إعادة تسمية CleanArchitecture.Onion.*، EF Core 2.1.4، توثيق محدث، CRUD كامل)
-  - 2018-11-11 | بنية سداسية على ‎.NET Core‎ 2.1 (Ports & Adapters، EF Core InMemory/SQL Server، واجهات ASP.NET Core [ApiController])
+  - 2018-11-27 | بنية Clean Architecture على .NET Core 2.1 (حل CleanArchitecture.sln، فصل الطبقات Entities/UseCases/InterfaceAdapters/Frameworks، تحديث README/History)
+  - 2018-11-28 | بنية Onion على .NET Core 2.1 (إعادة تسمية CleanArchitecture.Onion.*، EF Core 2.1.4، توثيق محدث، CRUD كامل)
+  - 2018-11-11 | بنية سداسية على .NET Core 2.1 (Ports & Adapters، EF Core InMemory/SQL Server، واجهات ASP.NET Core [ApiController])
 ## dotnet framework
 - الرابط: [dotnet-framework](https://github.com/AbdelKarimCI/dotnet-framework)
-- عدد الالتزامات: 27 (2005-2018)
-- آخر التزامات: *2018-06-18 - الترقية إلى .NET Framework 4.7.2* (فرض TLS 1.2، config builders، تحديث الوثائق/الاختبارات).
-- أبرز المزايا: التاريخ الكامل لمنصة الفوترة (.NET 1.0 -> 4.7.2) مع تكامل ADFS/WCF/WebApi.
+- عدد الالتزامات: 28 (2005-2019)
+- آخر التزام: *2019-04-24 - الترقية إلى .NET Framework 4.8* (استهداف net48، WebApi 5.2.6، ADAL 3.19.1، تحديث الوثائق/الاختبارات).
+- النقاط الرئيسية: تاريخ كامل لمنصة الفوترة (.NET 1.0 -> 4.8، تطبيقات Console/Desktop/Web/API)، مصادقة OWIN Bearer مع ADAL 3.19.1، WebApi 5.2.6، تهيئة حساسة عبر البادئة DOTNET_.
 - السجل الحديث: 2018-06-18 | 2017-11-01 | 2017-08-14.
-- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- المستندات / الواجهة البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## flutter
 - الرابط: [flutter](https://github.com/AbdelKarimCI/flutter)
@@ -106,7 +106,7 @@
 ## php
 - الرابط: [php](https://github.com/AbdelKarimCI/php)
 - عدد الالتزامات: 8 (2015-2019)
-- آخر التزام: *2019-03-07 - Laravel 5.8 / PHP 7.3* (منظومة تسجيل السجلات، تأكيد كلمة المرور، ‎Mix 4.x، متغيرات ‎env محدّثة).
+- آخر التزام: *2019-03-07 - Laravel 5.8 / PHP 7.3* (منظومة تسجيل السجلات، تأكيد كلمة المرور، Mix 4.x، متغيرات env محدّثة).
 - السجل الحديث:
   - 2019-03-07 | Laravel 5.8 + PHP 7.3
   - 2018-09-19 | Laravel 5.7 (تفعيل تأكيد البريد الإلكتروني)
@@ -124,7 +124,7 @@
 ## swift
 - الرابط: [swift](https://github.com/AbdelKarimCI/swift)
 - عدد الالتزامات: 6 (2015-2019)
-- آخر التزام: *2019-04-02 - الترقية إلى Swift 5.0* (`Result`، محلل ‎ISO 8601، ترحيل Xcode 10.2).
+- آخر التزام: *2019-04-02 - الترقية إلى Swift 5.0* (`Result`، محلل ISO 8601، ترحيل Xcode 10.2).
 - السجل الحديث: 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
 - المستندات / الواجهة البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp) 
 - التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
