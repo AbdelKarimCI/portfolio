@@ -40,6 +40,15 @@
   - 2018-12-15 | نشر حل الفوترة (ABP 4.3، MVC + Angular 7، EF Core 2.1، تعريب fr/en/ar).
 - المستندات/الواجهة البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
 
+## blazor
+- الرابط: [blazor](https://github.com/AbdelKarimCI/blazor)
+- عدد الإيداعات: 1 (2019)
+- آخر تحديث: *2019-05-13 - حل الفوترة Blazor Server و WebAssembly* (.NET Core 3.0 Preview، Blazor 0.7.0، واجهات Bootstrap 4).
+- أبرز الملامح: نماذج مشتركة NET Standard 2.0 (Client، Produit، Facture، DetailFacture)، مستودع داخل الذاكرة، عروض Blazor Server و WebAssembly المتزامنة، جداول ونماذج Bootstrap 4.
+- السجل الحديث:
+  - 2019-05-13 | تهيئة الحل (نماذج مشتركة، صفحات Server و WebAssembly، وثائق متعددة اللغات)
+- الوثائق / الواجهات: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
+
 ## dotnet core
 - الرابط : [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
 - عدد الالتزامات : 5 (2016-2018)

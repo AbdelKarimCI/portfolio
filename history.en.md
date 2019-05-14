@@ -40,6 +40,17 @@ This portfolio lists every active repository and highlights recent activity.
 - Recent history:
   - 2018-12-15 | Initial Facturation solution (ABP 4.3, MVC + Angular 7, EF Core 2.1, multilingual resources)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
+
+## blazor
+- Link: [blazor](https://github.com/AbdelKarimCI/blazor)
+- Commits: 1 (2019)
+- Latest commit: *2019-05-13 - Blazor Server & WebAssembly invoicing solution* (.NET Core 3.0 Preview, Blazor 0.7.0, Bootstrap 4 dashboards).
+- Highlights: shared .NET Standard 2.0 models (Client, Product, Invoice, InvoiceLine), in-memory repository, paired Blazor Server/WebAssembly demos, Bootstrap 4 tables and forms.
+- Recent history:
+  - 2019-05-13 | Bootstrapped the billing solution (shared models, server + WebAssembly demos, multilingual documentation)
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
+
 ## dotnet core
 - Link: [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
 - Commits: 5 (2016-2018)

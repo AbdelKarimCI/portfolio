@@ -48,6 +48,16 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 - Historique recent :
   - 2018-12-15 | Publication de la solution Facturation (ABP 4.3, MVC + Angular 7, EF Core 2.1, localisation fr/en/ar)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
+
+## blazor
+- Lien : [blazor](https://github.com/AbdelKarimCI/blazor)
+- Commits : 1 (2019)
+- Dernier commit : *2019-05-13 - Solution Facturation Blazor Server & WebAssembly* (.NET Core 3.0 Preview, Blazor 0.7.0, Bootstrap 4).
+- Points cles : modèles partagés .NET Standard 2.0 (Client, Produit, Facture, DetailFacture), repository en mémoire commun, démonstrations Blazor Server et WebAssembly, formulaires et tableaux Bootstrap 4.
+- Historique recent :
+  - 2019-05-13 | Initialisation de la solution (modèles partagés, pages Server/WebAssembly, documentation fr/en/ar)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
+
 ## dotnet core
 - Lien : [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
 - Commits : 5 (2016-2018)
