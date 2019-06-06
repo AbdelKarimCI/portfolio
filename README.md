@@ -2,7 +2,7 @@
 
 ## Francais
 - **android** : client Android 5.0 (Retrofit, CRUD complet, Bearer, Room) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-- **angular** : démo Angular 7 (CLI 7.0.3, TypeScript 3.1.6, RxJS 6.3, budgets CLI 7, HttpClient) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- **angular** : Démo Angular 8 (CLI 8.0.2, TypeScript 3.4.5, RxJS 6.5, chargement differentiel, HttpClient) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme)
 - **aws** : Facturation AWS* (S3/SQS/SNS, DynamoDB audit, CloudSearch, Secrets Manager, Docker/Helm, EKS, CodePipeline/CodeBuild) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aws#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **azure** : plateforme ASP.NET Core 2.1 + Azure DevOps (Event Grid, audit Cosmos, Service Bus SDK, Docker/Helm, AKS, pipeline YAML) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme)
 - **aspnetboilerplate** : solution Facturation (ASP.NET Boilerplate 4.3, .NET Core 2.1, MVC + Angular 7, EF Core 2.1, localisation fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
@@ -21,7 +21,7 @@
 
 ## English
 - **android**: Android 5.0 client (Retrofit, CRUD, Bearer, Room cache) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme)
-- **angular**: Angular 7 demo (CLI 7.0.3, TypeScript 3.1.6, RxJS 6.3, CLI budgets, HttpClient) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme)
+- **angular**: Angular 8 demo (CLI 8.0.2, TypeScript 3.4.5, RxJS 6.5, differential loading, HttpClient) [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme)
 - **aws**: AWS billing platform (S3/SQS/SNS, DynamoDB auditing, CloudSearch, Secrets Manager, Docker/Helm, EKS, CodePipeline/CodeBuild) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aws#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **azure**: ASP.NET Core 2.1 billing platform with Azure DevOps (Event Grid, Cosmos audit, Service Bus SDK, Docker/Helm, AKS, YAML pipeline) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme)
 - **aspnetboilerplate**: Facturation stack (ASP.NET Boilerplate 4.3, .NET Core 2.1, MVC + Angular 7, EF Core 2.1, fr/en/ar localization) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
@@ -40,7 +40,7 @@
 
 ## العربية
 - **android**: تطبيق Android 5.0 باستخدام Retrofit وعمليات CRUD ومصادقة Bearer وذاكرة Room [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme)
-- **angular**: واجهة Angular 7 (CLI 7.0.3، TypeScript 3.1.6، RxJS 6.3، ميزانيات CLI، HttpClient) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) 
+- **angular** : interface Angular 8 (CLI 8.0.2, TypeScript 3.4.5, RxJS 6.5, chargement differentiel, HttpClient) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme)
 - **aws**: منصة فوترة على AWS (خدمات S3/SQS/SNS، تدقيق DynamoDB، CloudSearch، Secrets Manager، Docker/Helm، EKS، CodePipeline/CodeBuild) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aws#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **azure**: منصة ASP.NET Core 2.1 مع تكامل Azure (Event Grid، Cosmos، Service Bus SDK، BackgroundService) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme)
 - **aspnetboilerplate**: حل الفوترة (ASP.NET Boilerplate 4.3، .NET Core 2.1، MVC + Angular 7، EF Core 2.1، تعريب fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)

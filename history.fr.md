@@ -1,4 +1,4 @@
-# Index des depots
+﻿# Index des depots
 
 Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant leur historique recent.
 
@@ -15,10 +15,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## angular
 - Lien : [angular](https://github.com/AbdelKarimCI/angular)
-- Commits : 6 (2014-2018)
-- Dernier commit : *2018-10-25 - Migration vers Angular 7* (CLI 7.0.3, TypeScript 3.1.6, RxJS 6.3, HttpClient).
-- Points clés : services HttpClient, RxJS 6 pipeable operators, budgets CLI 7, build optimizer/AOT.
+- Commits : 7 (2014-2019)
+- Dernier commit : *2019-06-06 - Migration vers Angular 8* (CLI 8.0.2, TypeScript 3.4.5, RxJS 6.5, differential loading).
+- Points cles : services HttpClient, RxJS 6.5 pipeable operators, differential loading ES2015/ES5, budgets CLI 8, build optimizer/AOT.
 - Historique récent :
+  - 2019-06-06 | Migration vers Angular 8
   - 2018-10-25 | Migration vers Angular 7
   - 2018-05-30 | Migration vers Angular 6
   - 2017-11-28 | Migration vers Angular 5 (HttpClient, CLI 1.5, RxJS 5.5)

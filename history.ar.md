@@ -1,4 +1,4 @@
-# فهرس المستودعات
+﻿# فهرس المستودعات
 
 يعرض هذا الملف المخازن النشطة ويبرز أحدث الأنشطة الخاصة بها.
 
@@ -12,19 +12,17 @@
 
 ## angular
 - الرابط: [angular](https://github.com/AbdelKarimCI/angular)
-- عدد الالتزامات: 6 (2014-2018)
-- آخر التزامات: *2018-10-25 - الترقية إلى Angular 7* (CLI 7.0.3, TypeScript 3.1.6, RxJS 6.3, HttpClient).
-- أبرز المزايا: HttpClient، مشغلات RxJS 6.3، التحسين عبر CLI 7.
-- السجل الحديث: 2018-10-26 | 2018-09-01 | 2017-11-28 | 2017-04-05 | 2016-09-30.
-- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
+- عدد الالتزامات: 7 (2014-2019)
+- أحدث التزامات: *2019-06-06 - الترقية إلى Angular 8* (CLI 8.0.2، TypeScript 3.4.5، RxJS 6.5، differential loading).
+- أهم المزايا: خدمات HttpClient، مشغلات RxJS 6.5 pipeable، differential loading (حزم ES2015/ES5)، حدود CLI 8، build optimizer/AOT.
+- التاريخ الحديث: 2019-06-06 | 2018-10-25 | 2018-05-30 | 2017-11-28 | 2017-04-05.
+- الوثائق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 ## aws
 - الرابط: [aws](https://github.com/AbdelKarimCI/aws)
 - عدد الالتزامات: 1 (2018)
 - احدث التزامات: *2018-10-31 - Facturation AWS* (S3، SQS، SNS، تدقيق DynamoDB، CloudSearch، Secrets Manager، Docker/Helm، EKS، CodePipeline/CodeBuild).
 - ملامح اساسية: طبقات Domain/Data/Infrastructure/Api/Worker مع تهيئة AWS (Secrets Manager، Cognito، ElastiCache، CloudSearch) ونشر عبر CodePipeline + Helm.
-- التوثيق: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aws#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp) 
-
+- التوثيق: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aws#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 ## azure
 - الرابط: [azure](https://github.com/AbdelKarimCI/azure)
 - عدد الالتزامات: 1 (2016)
