@@ -1,4 +1,4 @@
-﻿# فهرس المستودعات
+# فهرس المستودعات
 
 يعرض هذا الملف المخازن النشطة ويبرز أحدث الأنشطة الخاصة بها.
 
@@ -28,6 +28,15 @@
 - عدد الالتزامات: 1 (2016)
 - آخر التزامات: *2016-12-01 - حلول فوترة Azure* (حل متعدد المشروعات مع EF Core و App Service و WebJobs).
 - التوثيق / الواجهة: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+## abp
+- الرابط : [abp](https://github.com/AbdelKarimCI/abp)
+- عدد الالتزامات : 1 (2019)
+- آخر التحديث : *2019-07-20 - إعادة بناء حل Facturation على ABP 0.18* (.NET Core 3.0 preview، واجهة REST + MVC، EF Core 3.0، دعم fr/en/ar).
+- النقاط الرئيسة : معمارية ABP 0.18 متعددة الطبقات (Domain/Contracts/Application/EF/HttpApi/Web)، تكامل Swagger وAutofac، بيانات أولية متعددة اللغات، لوحة MVC Theme.Basic.
+- أحدث المستجدات :
+  - 2019-07-20 | إعادة بناء كاملة لحل Facturation (ABP 0.18، .NET Core 3.0 preview، وحدات Domain/Application/EF/HttpApi/Web).
+- الوثائق / واجهات برمجية : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
 
 ## aspnetboilerplate
 - الرابط: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
@@ -142,3 +151,4 @@
 - آخر تحديث: *2019-02-07 - الترقية إلى Vue 2.6* (Vue Router 3.0.2، Axios 0.18، مخزن Vue.observable مشترك).
 - السجل الحديث: 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
 - التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
