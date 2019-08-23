@@ -43,10 +43,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## abp
 - Lien : [abp](https://github.com/AbdelKarimCI/abp)
-- Commits : 1 (2019)
-- Dernier commit : *2019-07-20 - Refonte Facturation ABP 0.18* (.NET Core 3.0 preview, API REST + MVC, EF Core 3.0, localisation fr/en/ar).
-- Points cles : architecture ABP 0.18 modulaire (Domain/Contracts/Application/EF/HttpApi/Web), Swagger + Autofac, seeds multi-langues, interface MVC Theme.Basic 2019.
+- Commits : 2 (2019)
+- Dernier commit : *2019-08-23 - Migration Facturation ABP 0.19* (.NET Core 3.0 preview 8, Feature Management, quotas de brouillons, SPA Angular 8.2, EF Core 3.0, localisation fr/en/ar).
+- Points cles : architecture ABP 0.19 modulaire (Domain/Contracts/Application/EF/HttpApi/Web), Feature Management, quotas et blocage d'envoi, SPA Angular Theme.Basic 0.19, Swagger + Autofac, seeds multi-langues.
 - Historique recent :
+  - 2019-08-23 | Migration ABP 0.19 + ajout SPA Angular
   - 2019-07-20 | Refonte complète Facturation (ABP 0.18, .NET Core 3.0 preview, modules Domain/Application/EF/HttpApi/Web)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
 
@@ -180,6 +181,8 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2015-12-03 | Application Vue.js pour WebApiApp
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+
 
 
 

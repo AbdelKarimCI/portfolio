@@ -5,7 +5,7 @@
 - **angular** : Démo Angular 8 (CLI 8.0.2, TypeScript 3.4.5, RxJS 6.5, chargement differentiel, HttpClient) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme)
 - **aws** : Facturation AWS* (S3/SQS/SNS, DynamoDB audit, CloudSearch, Secrets Manager, Docker/Helm, EKS, CodePipeline/CodeBuild) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aws#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **azure** : plateforme ASP.NET Core 2.1 + Azure DevOps (Event Grid, audit Cosmos, Service Bus SDK, Docker/Helm, AKS, pipeline YAML) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme)
-- **abp** : solution Facturation (ABP 0.18, .NET Core 3.0 preview, REST API + MVC, EF Core 3.0, localisation fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
+- **abp** : solution Facturation (ABP 0.19, .NET Core 3.0 preview 8, REST API + MVC, SPA Angular 8.2, Feature Management, quotas de brouillons, localisation fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
 - **aspnetboilerplate** : solution Facturation (ASP.NET Boilerplate 4.3, .NET Core 2.1, MVC + Angular 7, EF Core 2.1, localisation fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
 - **blazor** : facturation Blazor mi-2019 (Server + WebAssembly 0.7.0, modèles partagés .NET Standard 2.0, dépôt en mémoire) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
 - **dotnet core** : API .NET Core + bibliothèques partagées + console (1.0 -> 2.1, HTTPS/HSTS, ResponseCaching) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
@@ -57,6 +57,10 @@
 - **react**: تطبيق React 0.13 -> 16.0 (Router DOM 4.2، webpack 3، superagent) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
 - **swift**: ???? iOS Swift 1.2 -> 5.0 (Codable, JSONDecoder, Result, Bearer) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) 
 - **vue**: واجهة Vue 1.x -> 2.6 (Vue Router 3.0.2، Axios 0.18، Vue.observable store) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
+
+
+
+
 
 
 
