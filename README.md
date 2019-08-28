@@ -9,7 +9,7 @@
 - **aspnetboilerplate** : solution Facturation (ASP.NET Boilerplate 4.3, .NET Core 2.1, MVC + Angular 7, EF Core 2.1, localisation fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
 - **blazor** : facturation Blazor mi-2019 (Server + WebAssembly 0.7.0, modèles partagés .NET Standard 2.0, dépôt en mémoire) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
 - **dotnet core** : API .NET Core + bibliothèques partagées + console (1.0 -> 2.1, HTTPS/HSTS, ResponseCaching) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-- **clean architecture** : version Ardalis Clean Architecture .NET Core 2.1 (Core/Infrastructure/Web, ports & gateways, EF Core 2.1.4, API ASP.NET Core [ApiController]) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme)
+- **clean architecture** : version Ardalis Clean Architecture .NET Core 2.2 (ApplicationCore/Infrastructure/Web, ports & gateways, EF Core 2.2.6, API ASP.NET Core `[ApiController]` + `/health`) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme)
 - **dotnet framework** : historique complet (.NET 1.0 -> 4.8, WinForms/WPF DPI élevé, MVC/WebForms, WebApi 5.2.6, WCF, OWIN + ADAL 3.19.1) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **flutter** : application Flutter de facturation (Flutter 1.0, interface multi-onglets, données d'exemple fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
 - **java** : réécriture Java 11 multi-modules (REST, SOAP, Swing, JavaFX, Console) avec var, List.copyOf et Collectors.toUnmodifiableList [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme)
@@ -28,7 +28,7 @@
 - **abp**: Billing stack (ABP 0.18, .NET Core 3.0 preview, REST API + MVC, EF Core 3.0, fr/en/ar localization) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
 - **blazor**: mid-2019 Blazor billing (Server + WebAssembly 0.7.0, .NET Standard 2.0 shared models, in-memory repository) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
 - **dotnet core**: .NET Core API + shared libraries + console (1.0 -> 2.1, HTTPS/HSTS, response caching) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme)
-- **clean architecture**: Ardalis Clean Architecture .NET Core 2.1 sample (Core/Infrastructure/Web, ports & gateways, EF Core 2.1.4, ASP.NET Core [ApiController]) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme)
+- **clean architecture**: Ardalis Clean Architecture .NET Core 2.2 sample (ApplicationCore/Infrastructure/Web, ports & gateways, EF Core 2.2.6, ASP.NET Core `[ApiController]` + `/health`) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme)
 - **dotnet framework**: full billing history (.NET 1.0 -> 4.8, WinForms/WPF high-DPI, MVC/WebForms, WebApi 5.2.6, WCF, OWIN + ADAL 3.19.1) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme)
 - **flutter**: Flutter billing solution (Flutter 1.0 cross-platform UI, multi-tab dashboard, sample data fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
 - **java**: Java 11 multi-module rewrite (var, List.copyOf, Collectors.toUnmodifiableList) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme)
@@ -47,7 +47,7 @@
 - **abp**: حل فوترة (ABP 0.18، .NET Core 3.0 preview، REST API + MVC، EF Core 3.0، دعم fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
 - **blazor**: منصة Blazor للفاتورة 2019 (الخادم + WebAssembly 0.7.0، نماذج مشتركة NET Standard 2.0، مستودع في الذاكرة) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
 - **dotnet core**: منصة .NET Core مع واجهة برمجية، مكتبات مشتركة وتطبيق سطر أوامر (1.0 -> 2.2، دعم HTTPS/HSTS وفحص الحالة) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme)
-- **clean architecture**: إصدار Ardalis Clean Architecture لـ .NET Core 2.1 (طبقات Core/Infrastructure/Web، المنافذ والبوابات، EF Core 2.1.4، واجهة ASP.NET Core `[ApiController]`) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme) 
+- **clean architecture**: ????? Ardalis Clean Architecture ??? ?.NET Core 2.2 (????? ApplicationCore/Infrastructure/Web? ????? ???????? ?EF Core 2.2.6? ????? ?ASP.NET Core ?? ?  `[ApiController]` + `/health`) [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme) 
 - **dotnet framework**: التاريخ الكامل للفوترة (.NET 1.0 -> 4.8) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme)
 - **flutter**: تطبيق Flutter للفوترة (Flutter 1.0، واجهة متعددة الألسنة، بيانات تجريبية fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
 - **java**: إعادة كتابة جافا 11 متعددة الوحدات مع var و List.copyOf و Collectors.toUnmodifiableList [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme)
@@ -57,6 +57,9 @@
 - **react**: تطبيق React 0.13 -> 16.0 (Router DOM 4.2، webpack 3، superagent) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
 - **swift**: ???? iOS Swift 1.2 -> 5.0 (Codable, JSONDecoder, Result, Bearer) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) 
 - **vue**: واجهة Vue 1.x -> 2.6 (Vue Router 3.0.2، Axios 0.18، Vue.observable store) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
+
+
+
 
 
 

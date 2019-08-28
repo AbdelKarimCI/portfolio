@@ -83,10 +83,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## clean architecture
 - Lien : [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
-- Commits : 3 (2018)
-- Dernier commit : *2018-12-04 - Ardalis Clean Architecture .NET Core 2.1* (Core/Infrastructure/Web, DI centralisee, doc/portfolio rafraichis).
-- Points cles : Core autonome (entites + ports), Infrastructure EF Core 2.1, Web ASP.NET Core `[ApiController]`, fichier HTTP `CleanArchitecture.Web.http`. 
+- Commits : 4 (2018-2019)
+- Dernier commit : *2019-08-28 - Ardalis Clean Architecture .NET Core 2.2* (`CleanArchitecture.ApplicationCore`, `netcoreapp2.2`, EF Core 2.2.6, endpoint `/health`).
+- Points cles : ApplicationCore autonome, Infrastructure EF Core 2.2.6, Web ASP.NET Core 2.2 `[ApiController]` + `/health`, fichier HTTP `CleanArchitecture.Web.http`.
 - Historique recent :
+  - 2019-08-28 | Upgrade .NET Core 2.2 (ApplicationCore renommé, EF Core 2.2.6, health checks)
   - 2018-12-04 | Ardalis Clean Architecture (fusion dans `CleanArchitecture.Core`, renommage Infrastructure/Web, injection unifiee)
   - 2018-11-27 | Clean Architecture .NET Core 2.1 (solution `CleanArchitecture.sln`, separation Entities/UseCases/InterfaceAdapters/Frameworks, README/History mis a jour)
   - 2018-11-28 | Architecture Onion .NET Core 2.1 (renommage `CleanArchitecture.Onion.*`, EF Core 2.1.4, documentation, CRUD complet)

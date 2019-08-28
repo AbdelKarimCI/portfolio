@@ -71,9 +71,9 @@
 
 ## clean architecture
 - الرابط: [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
-- عدد الالتزامات: 3 (2018)
-- آخر الالتزام: *2018-12-04 – بنية Ardalis Clean Architecture على .NET Core 2.1* (CleanArchitecture.Core/Infrastructure/Web، حقن تبعيات مركزي، تحديث الوثائق والملف التعريفي).
-- أبرز المزايا: نواة مستقلة (كيانات + منافذ)، بنية تحتية تعتمد EF Core 2.1، طبقة ويب ASP.NET Core [ApiController]، ملف HTTP تجريبي CleanArchitecture.Web.http.
+- عدد الالتزامات: 4 (2018-2019)
+- آخر التزام: *2019-08-28 - Ardalis Clean Architecture على .NET Core 2.2* (`CleanArchitecture.ApplicationCore`, `netcoreapp2.2`, EF Core 2.2.6، نقطة نهاية `/health`).
+- أبرز النقاط: طبقات ApplicationCore المعيارية، ترحيلات EF Core 2.2.6، واجهة ASP.NET Core 2.2 `[ApiController]` مع `/health`، ملف HTTP `CleanArchitecture.Web.http`.
 - السجل الحديث:
   - 2018-12-04 | بنية Ardalis Clean Architecture (دمج في CleanArchitecture.Core، إعادة تسمية CleanArchitecture.Infrastructure/Web، توحيد حقن التبعيات)
   - 2018-11-27 | بنية Clean Architecture على .NET Core 2.1 (حل CleanArchitecture.sln، فصل الطبقات Entities/UseCases/InterfaceAdapters/Frameworks، تحديث README/History)
