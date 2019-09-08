@@ -1,7 +1,7 @@
 # Apercu du Portfolio
 
 ## Francais
-- **android** : client Android 5.0 (Retrofit, CRUD complet, Bearer, Room) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- **android** : client Android 10 (AndroidX, Material Components, Retrofit 2.6, HTTP clair 10.0.2.2) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **angular** : Démo Angular 8 (CLI 8.0.2, TypeScript 3.4.5, RxJS 6.5, chargement differentiel, HttpClient) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme)
 - **aws** : Facturation AWS* (S3/SQS/SNS, DynamoDB audit, CloudSearch, Secrets Manager, Docker/Helm, EKS, CodePipeline/CodeBuild) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aws#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **azure** : plateforme ASP.NET Core 2.1 + Azure DevOps (Event Grid, audit Cosmos, Service Bus SDK, Docker/Helm, AKS, pipeline YAML) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme)

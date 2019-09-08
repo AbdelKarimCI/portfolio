@@ -4,11 +4,11 @@
 
 ## android
 - الرابط: [android](https://github.com/AbdelKarimCI/android)
-- عدد الالتزامات: 4 (2014-2017)
-- آخر التزامات: *2015-06-09 - الترقية إلى Android 5.0 Lollipop* (minSdk 21، عميل Retrofit، عمليات CRUD كاملة، مصادقة Bearer).
-- أبرز المزايا: التخزين دون اتصال عبر Room، واجهة بثلاث لغات، استدعاءات REST إلى /api/clients.
-- السجل الحديث: 2015-06-09 | 2014-10-28 | 2014-08-28.
-- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- عدد الالتزامات: 5 (2014-2019)
+- آخر التزام: *2019-09-08 - ترقية Android 10 + AndroidX* (targetSdk 29، Retrofit 2.6، Material Components، دعم HTTP واضح).
+- أبرز الميزات: CRUD كامل، مصادقة Bearer، واجهة AndroidX/Material، دعم 10.0.2.2 على Android 9/10.
+- السجل الحديث: 2019-09-08 | 2015-06-09 | 2014-10-28 | 2014-08-28.
+- الوثائق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## angular
 - الرابط: [angular](https://github.com/AbdelKarimCI/angular)

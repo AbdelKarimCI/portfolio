@@ -4,14 +4,15 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## android
 - Lien : [android](https://github.com/AbdelKarimCI/android)
-- Commits : 4 (2014-2017)
-- Dernier commit : *2015-06-09 - Passer a Android 5.0 Lollipop* (minSdk 21, Retrofit, CRUD complet, authentification Bearer).
-- Points cles : cache local Room, traduction fr/en/ar, commandes REST /api/clients.
+- Commits : 5 (2014-2019)
+- Dernier commit : *2019-09-08 - Migration Android 10 + AndroidX* (targetSdk 29, Retrofit 2.6, Material Components, HTTP clair).
+- Points cles : CRUD complet, authentification Bearer, UI Material Components, compatibilite Android 9/10 pour 10.0.2.2.
 - Historique recent :
+  - 2019-09-08 | Migration Android 10 + AndroidX
   - 2015-06-09 | Passer a Android 5.0 Lollipop
   - 2014-10-28 | Authentification
   - 2014-08-28 | Creation/edition d'entites + cache hors-ligne + traduction
-- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## angular
 - Lien : [angular](https://github.com/AbdelKarimCI/angular)
