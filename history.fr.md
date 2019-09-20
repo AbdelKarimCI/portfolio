@@ -117,8 +117,9 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 ## java
 - Lien : [java](https://github.com/AbdelKarimCI/java)
 - Commits : 4 (2014-2019)
-- Dernier commit : *2019-03-26 - Passage a Java 12* (var etendus, List.copyOf, Collectors.toUnmodifiableList, dependances 2019).
+- Dernier commit : *2019-09-20 - Passage a Java 13* (switch expressions preview, text blocks, --enable-preview).
 - Historique recent :
+  - 2019-09-20 | Passage a Java 13 (switch expressions preview, text blocks)
   - 2019-03-26 | Passage a Java 12 (var en lambda, Collectors.toUnmodifiableList)
   - 2018-10-18 | Passage a Java 11 (var, List.copyOf)
   - 2018-04-30 | Passage a Java 10 (var, List.copyOf)

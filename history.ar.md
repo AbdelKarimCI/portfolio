@@ -99,8 +99,9 @@
 ## java
 - الرابط: [java](https://github.com/AbdelKarimCI/java)
 - عدد الالتزامات: 4 (2014-2019)
-- آخر التزامات: *2019-03-26 - الترقية إلى جافا 12* (var في lambdas، List.copyOf، Collectors.toUnmodifiableList، تحديث الاعتمادات 2019).
+- آخر الالتزامات: *2019-09-20 - الترقية إلى جافا 13* (switch expressions معاينة، text blocks، --enable-preview).
 - السجل الحديث:
+  - 2019-09-20 | الترقية إلى جافا 13 (switch expressions معاينة، text blocks)
   - 2019-03-26 | الترقية إلى جافا 12 (var، Collectors.toUnmodifiableList)
   - 2018-10-18 | الترقية إلى جافا 11 (var، List.copyOf)
   - 2018-04-30 | الترقية إلى جافا 10 (var، List.copyOf)

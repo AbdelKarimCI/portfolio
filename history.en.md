@@ -105,8 +105,9 @@ This portfolio lists every active repository and highlights recent activity.
 ## java
 - Link: [java](https://github.com/AbdelKarimCI/java)
 - Commits: 4 (2014-2019)
-- Latest commit: *2019-03-26 - Upgrade to Java 12* (var in lambdas, List.copyOf, Collectors.toUnmodifiableList, 2019 dependency set).
+- Latest commit: *2019-09-20 - Upgrade to Java 13* (switch expressions preview, text blocks, --enable-preview).
 - Recent history:
+  - 2019-09-20 | Upgrade to Java 13 (switch expressions preview, text blocks)
   - 2019-03-26 | Upgrade to Java 12 (var, Collectors.toUnmodifiableList)
   - 2018-10-18 | Upgrade to Java 11 (var, List.copyOf)
   - 2018-04-30 | Upgrade to Java 10 (var, List.copyOf)
