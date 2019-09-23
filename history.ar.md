@@ -141,18 +141,19 @@
 
 ## swift
 - الرابط: [swift](https://github.com/AbdelKarimCI/swift)
-- عدد الالتزامات: 6 (2015-2019)
-- آخر التزام: *2019-04-02 - الترقية إلى Swift 5.0* (`Result`، محلل ISO 8601، ترحيل Xcode 10.2).
-- السجل الحديث: 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
-- المستندات / الواجهة البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp) 
-- التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-## vue
+- عدد الالتزامات: 7 (2015-2019)
+- آخر تحديث: *2019-09-23 - الترقية الى Swift 5.1* (SWIFT_VERSION 5.1، أغلفة خصائص للفك، ترحيل Xcode 11، مؤشر تحميل iOS 13).
+- السجل الحديث: 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
+- التوثيق / واجهات API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+  - 2019-09-23 | الترقية الى Swift 5.1 (أغلفة خصائص، Xcode 11، UIActivityIndicatorView .medium)
+  - 2019-04-02 | الترقية الى Swift 5.0 (Result، محلل ISO 8601)
+  - 2018-09-24 | الترقية الى Swift 4.2 (CaseIterable، UIActivityIndicatorView(style:))
+  - 2017-09-21 | الترقية الى Swift 4.0 (Codable، JSONDecoder)
+  - 2016-09-14 | الترقية الى Swift 3.0
+  - 2015-10-27 | الترقية الى Swift 2.0
+  - 2015-07-29 | عميل WebApiAppClient بلغة Swift 1.2## vue
 - الرابط: [vue](https://github.com/AbdelKarimCI/vue)
 - عدد الالتزامات: 4 (2015-2019)
 - آخر تحديث: *2019-02-07 - الترقية إلى Vue 2.6* (Vue Router 3.0.2، Axios 0.18، مخزن Vue.observable مشترك).
 - السجل الحديث: 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
 - التوثيق / الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-
-

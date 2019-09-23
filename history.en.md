@@ -147,23 +147,19 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## swift
 - Link: [swift](https://github.com/AbdelKarimCI/swift)
-- Commits: 6 (2015-2019)
-- Latest commit: *2019-04-02 - Upgrade to Swift 5.0* (`Result` networking, ISO 8601 decoding, Xcode 10.2 migration).
-- Recent history: 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
-- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-## vue
+- Commits: 7 (2015-2019)
+- Latest commit: *2019-09-23 - Upgrade to Swift 5.1* (SWIFT_VERSION 5.1, decoding property wrappers, Xcode 11 migration, iOS 13 loading indicator).
+- Recent history: 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+  - 2019-09-23 | Upgrade to Swift 5.1 (property wrappers, Xcode 11, UIActivityIndicatorView .medium)
+  - 2019-04-02 | Upgrade to Swift 5.0 (Result, ISO 8601 decoder)
+  - 2018-09-24 | Upgrade to Swift 4.2 (CaseIterable, UIActivityIndicatorView(style:))
+  - 2017-09-21 | Upgrade to Swift 4.0 (Codable, JSONDecoder)
+  - 2016-09-14 | Upgrade to Swift 3.0
+  - 2015-10-27 | Upgrade to Swift 2.0
+  - 2015-07-29 | WebApiAppClient in Swift 1.2## vue
 - Link: [vue](https://github.com/AbdelKarimCI/vue)
 - Commits: 4 (2015-2019)
 - Latest commit: *2019-02-07 - Upgrade to Vue 2.6* (Vue Router 3.0.2, Axios 0.18, shared Vue.observable store).
 - Recent history: 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
 - Docs/API: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-
-
-
-
-
-
-
-
