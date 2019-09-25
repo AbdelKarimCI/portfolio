@@ -54,11 +54,13 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## blazor
 - Link: [blazor](https://github.com/AbdelKarimCI/blazor)
-- Commits: 1 (2019)
-- Latest commit: *2019-05-13 - Blazor Server & WebAssembly invoicing solution* (.NET Core 3.0 Preview, Blazor 0.7.0, Bootstrap 4 dashboards).
-- Highlights: shared .NET Standard 2.0 models (Client, Product, Invoice, InvoiceLine), in-memory repository, paired Blazor Server/WebAssembly demos, Bootstrap 4 tables and forms.
+- Commits: 2 (2019)
+- Latest commit: *2019-09-25 - ASP.NET Core 3.0 GA / Blazor WebAssembly preview9 upgrade* (.NET Standard 2.1, C# 8, Bootstrap 4 dashboards).
+- Highlights: shared .NET Standard 2.1 models, in-memory repository, EditForm + bind-value forms, client-side filtering, Blazor Server GA template.
 - Recent history:
-  - 2019-05-13 | Bootstrapped the billing solution (shared models, server + WebAssembly demos, multilingual documentation)
+  - 2019-09-25 | GA migration (ASP.NET Core 3.0, Blazor WebAssembly preview9, refreshed docs)
+  - 2019-05-13 | Initial preview (shared models, server + WebAssembly demos, multilingual docs)
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
 
 ## dotnet core

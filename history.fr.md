@@ -8,6 +8,8 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 - Dernier commit : *2019-09-08 - Migration Android 10 + AndroidX* (targetSdk 29, Retrofit 2.6, Material Components, HTTP clair).
 - Points cles : CRUD complet, authentification Bearer, UI Material Components, compatibilite Android 9/10 pour 10.0.2.2.
 - Historique recent :
+  - 2019-09-25 | Migration GA (ASP.NET Core 3.0, Blazor WebAssembly preview9, docs mises a jour)
+  - 2019-05-13 | Initialisation de la solution (modeles partages, pages Server/WebAssembly, documentation fr/en/ar)
   - 2019-09-08 | Migration Android 10 + AndroidX
   - 2015-06-09 | Passer a Android 5.0 Lollipop
   - 2014-10-28 | Authentification
@@ -63,11 +65,13 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## blazor
 - Lien : [blazor](https://github.com/AbdelKarimCI/blazor)
-- Commits : 1 (2019)
-- Dernier commit : *2019-05-13 - Solution Facturation Blazor Server & WebAssembly* (.NET Core 3.0 Preview, Blazor 0.7.0, Bootstrap 4).
-- Points cles : modèles partagés .NET Standard 2.0 (Client, Produit, Facture, DetailFacture), repository en mémoire commun, démonstrations Blazor Server et WebAssembly, formulaires et tableaux Bootstrap 4.
+- Commits : 2 (2019)
+- Dernier commit : *2019-09-25 - Migration ASP.NET Core 3.0 GA / Blazor WebAssembly preview9* (.NET Standard 2.1, C# 8, Bootstrap 4).
+- Points cles : modeles partages .NET Standard 2.1, depot en memoire, formulaires `EditForm` et binding `bind-Value`, filtrage dynamique cote client, gabarit Blazor Server GA.
 - Historique recent :
-  - 2019-05-13 | Initialisation de la solution (modèles partagés, pages Server/WebAssembly, documentation fr/en/ar)
+  - 2019-09-25 | Migration GA (ASP.NET Core 3.0, Blazor WebAssembly preview9, documentation mise a jour)
+  - 2019-05-13 | Initialisation de la solution (modeles partages, pages Server/WebAssembly, documentation fr/en/ar)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
 
 ## dotnet core
