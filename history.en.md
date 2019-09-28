@@ -34,13 +34,14 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## abp
 - Link: [abp](https://github.com/AbdelKarimCI/abp)
-- Commits: 2 (2019)
-- Last commit: *2019-08-23 - Facturation upgraded to ABP 0.19* (.NET Core 3.0 preview 8, Feature Management, draft quotas, Angular 8.2 SPA, EF Core 3.0, fr/en/ar localization).
-- Highlights: ABP 0.19 modular stack (Domain/Contracts/Application/EF/HttpApi/Web), Feature Management, draft limit & send gate, Angular Theme Basic SPA, Swagger + Autofac, multilingual seeds.
+- Commits: 1 (2019)
+- Last commit: *2019-09-28 - Facturation upgraded to ABP 0.21* (.NET Core 3.0 RC1, Feature & Setting Management, Angular 8.2 SPA, EF Core 3.0, fr/en/ar localization).
+- Highlights: ABP 0.21 modular stack (Domain/Contracts/Application/EF/HttpApi/Web), Feature + Setting Management, draft limit & send gate, Angular Theme Basic SPA, Swagger + Autofac, multilingual seeds.
 - Recent history:
-  - 2019-08-23 | Upgrade to ABP 0.19 + Angular SPA
+  - 2019-09-28 | ABP 0.21, Setting Management, Angular SPA
+  - 2019-08-23 | ABP 0.19 (Feature Management, quotas, preview 8)
   - 2019-07-20 | Complete rebuild on ABP 0.18 (.NET Core 3.0 preview, Domain/Application/EF/HttpApi/Web modules)
-- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
+  - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
 
 ## aspnetboilerplate
 - Link: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
@@ -165,3 +166,4 @@ This portfolio lists every active repository and highlights recent activity.
 - Latest commit: *2019-02-07 - Upgrade to Vue 2.6* (Vue Router 3.0.2, Axios 0.18, shared Vue.observable store).
 - Recent history: 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
 - Docs/API: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+

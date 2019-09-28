@@ -32,14 +32,14 @@
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## abp
-- الرابط: [abp](https://github.com/AbdelKarimCI/abp)
-- عدد الالتزامات: 2 (2019)
-- آخر التزام: *2019-08-23 - ترقية حل الفوترة إلى ABP 0.19* (.NET Core 3.0 preview 8، إدارة الميزات، حصص المسودات، واجهة Angular 8.2، EF Core 3.0، تعريب fr/en/ar).
-- أبرز الملامح: بنية ABP 0.19 المعيارية (Domain/Contracts/Application/EF/HttpApi/Web)، إدارة الميزات، حدود الإرسال، واجهة Angular Theme.Basic 0.19، تكامل Swagger وAutofac، بيانات أولية متعددة اللغات.
-- السجل الحديث:
-  - 2019-08-23 | ترقية ABP 0.19 مع إضافة واجهة Angular
-  - 2019-07-20 | إعادة بناء كاملة لحل الفوترة (ABP 0.18، .NET Core 3.0 preview، طبقات Domain/Application/EF/HttpApi/Web)
-- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
+- الرابط : [abp](https://github.com/AbdelKarimCI/abp)
+- عدد الالتزامات : 3 (2019)
+- آخر التحديث : *2019-09-28 - ترقية حل Facturation إلى ABP 0.21* (.NET Core 3.0 RC1، إدارة الميزات والإعدادات، واجهة Angular 8.2، EF Core 3.0، دعم fr/en/ar).
+- النقاط الرئيسة : معمارية ABP 0.21 متعددة الطبقات (Domain/Contracts/Application/EF/HttpApi/Web)، إدارة الميزات والإعدادات، ضبط المسودات ومنع الإرسال، واجهة Angular Theme.Basic، Swagger + Autofac، بيانات أولية متعددة اللغات.
+- أحدث المستجدات :
+  - 2019-09-28 | ABP 0.21 مع إدارة الإعدادات وواجهة Angular
+  - 2019-08-23 | ABP 0.19 (إدارة الميزات، حد المسودات، preview 8)
+  - 2019-07-20 | إعادة بناء كاملة لحل الفوترة (ABP 0.18، .NET Core 3.0 preview، طبقات Domain/Application/EF/HttpApi/Web)- الوثائق / واجهات برمجية : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
 
 ## aspnetboilerplate
 - الرابط: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
@@ -165,3 +165,4 @@
 - آخر التزام: *2019-02-07 - الترقية إلى Vue 2.6* (Vue Router 3.0.2، Axios 0.18، مشاركة الحالة عبر Vue.observable).
 - السجل الحديث: 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
