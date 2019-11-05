@@ -57,10 +57,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## aspnetboilerplate
 - Lien : [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
-- Commits : 1 (2018)
-- Dernier commit : *2018-12-15 - Solution Facturation ASP.NET Boilerplate* (.NET Core 2.1, ASP.NET MVC + Angular 7, EF Core 2.1, localisation fr/en/ar).
-- Points cles : architecture ABP (Core/Application/EF/Web), interface MVC (Bootstrap 4 + jQuery), client Angular 7, migrations SQL Server et seed de donnees.
+- Commits : 2 (2018-2019)
+- Dernier commit : *2019-11-05 - Migration ASP.NET Boilerplate 5.1 / .NET Core 3.0* (EF Core 3.0, endpoint routing, MVC + Angular 8, localisation fr/en/ar).
+- Points cles : mise a niveau ABP 5.1 (Core/Application/EF/Web), generique host, `IWebHostEnvironment`, UI MVC Bootstrap 4.4 + jQuery 3.4.1, client Angular 8.3, seeds SQL Server.
 - Historique recent :
+  - 2019-11-05 | Migration vers ABP 5.1, .NET Core 3.0, Angular 8, EF Core 3.0
   - 2018-12-15 | Publication de la solution Facturation (ABP 4.3, MVC + Angular 7, EF Core 2.1, localisation fr/en/ar)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
 

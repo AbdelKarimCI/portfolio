@@ -43,12 +43,13 @@
 
 ## aspnetboilerplate
 - الرابط: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
-- عدد الالتزامات: 1 (2018)
-- آخر التزام: *2018-12-15 - حل الفوترة المعتمد على ASP.NET Boilerplate* (.NET Core 2.1، ASP.NET MVC + Angular 7، EF Core 2.1، تعريب fr/en/ar).
-- أبرز الملامح: بنية ABP (Core/Application/EF/Web)، واجهة MVC بـ Bootstrap 4 وjQuery، عميل Angular 7، ترحيلات SQL Server وتهيئة البيانات.
+- عدد الالتزامات: 2 (2018-2019)
+- آخر تحديث: *2019-11-05 - ترقية ASP.NET Boilerplate 5.1 / ‎.NET Core 3.0* (EF Core 3.0، endpoint routing، واجهة MVC + Angular 8، ترجمات fr/en/ar).
+- أبرز النقاط: حزمة ABP 5.1 متعددة الطبقات (Core/Application/EF/Web)، اعتماد IWebHostEnvironment، تحسين واجهة MVC بـ Bootstrap 4.4 و jQuery 3.4.1، عميل Angular 8.3، بيانات SQL Server أولية.
 - السجل الحديث:
-  - 2018-12-15 | نشر حل الفوترة (ABP 4.3، MVC + Angular 7، EF Core 2.1، تعريب fr/en/ar)
-- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
+  - 2019-11-05 | ترقية ABP 5.1، ‎.NET Core 3.0، Angular 8، EF Core 3.0
+  - 2018-12-15 | إطلاق حل الفوترة (ABP 4.3، MVC + Angular 7، EF Core 2.1، ترجمات fr/en/ar)
+- المستندات / الواجهات: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
 
 ## blazor
 - الرابط: [blazor](https://github.com/AbdelKarimCI/blazor)
@@ -165,4 +166,5 @@
 - آخر التزام: *2019-02-07 - الترقية إلى Vue 2.6* (Vue Router 3.0.2، Axios 0.18، مشاركة الحالة عبر Vue.observable).
 - السجل الحديث: 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
 

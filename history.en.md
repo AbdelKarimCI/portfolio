@@ -45,10 +45,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## aspnetboilerplate
 - Link: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
-- Commits: 1 (2018)
-- Last commit: *2018-12-15 - ASP.NET Boilerplate billing solution* (.NET Core 2.1, ASP.NET MVC + Angular 7, EF Core 2.1, fr/en/ar localization).
-- Highlights: layered ABP architecture (Core/Application/EF/Web), Bootstrap 4 + jQuery MVC UI, Angular 7 client, SQL Server migrations with seeded data.
+- Commits: 2 (2018-2019)
+- Last commit: *2019-11-05 - Upgrade to ASP.NET Boilerplate 5.1 / .NET Core 3.0* (EF Core 3.0, endpoint routing, MVC + Angular 8, fr/en/ar localization).
+- Highlights: ABP 5.1 multi-layer stack (Core/Application/EF/Web), generic host + IWebHostEnvironment, Bootstrap 4.4 + jQuery 3.4.1 MVC UI, Angular 8.3 client, SQL Server seed.
 - Recent history:
+  - 2019-11-05 | Upgrade to ABP 5.1, .NET Core 3.0, Angular 8, EF Core 3.0
   - 2018-12-15 | Initial Facturation solution (ABP 4.3, MVC + Angular 7, EF Core 2.1, multilingual resources)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
