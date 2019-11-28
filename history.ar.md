@@ -2,6 +2,16 @@
 
 يعرض هذا الملف جميع المستودعات النشطة (بها التزام واحد على الأقل) ويسلط الضوء على أحدث التغييرات.
 
+## abp
+- الرابط : [abp](https://github.com/AbdelKarimCI/abp)
+- عدد الالتزامات : 3 (2019)
+- آخر التحديث : *2019-09-28 - ترقية حل Facturation إلى ABP 0.21* (.NET Core 3.0 RC1، إدارة الميزات والإعدادات، واجهة Angular 8.2، EF Core 3.0، دعم fr/en/ar).
+- النقاط الرئيسة : معمارية ABP 0.21 متعددة الطبقات (Domain/Contracts/Application/EF/HttpApi/Web)، إدارة الميزات والإعدادات، ضبط المسودات ومنع الإرسال، واجهة Angular Theme.Basic، Swagger + Autofac، بيانات أولية متعددة اللغات.
+- أحدث المستجدات :
+  - 2019-09-28 | ABP 0.21 مع إدارة الإعدادات وواجهة Angular
+  - 2019-08-23 | ABP 0.19 (إدارة الميزات، حد المسودات، preview 8)
+  - 2019-07-20 | إعادة بناء كاملة لحل الفوترة (ABP 0.18، .NET Core 3.0 preview، طبقات Domain/Application/EF/HttpApi/Web)- الوثائق / واجهات برمجية : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
+
 ## android
 - الرابط: [android](https://github.com/AbdelKarimCI/android)
 - عدد الالتزامات: 5 (2014-2019)
@@ -18,6 +28,16 @@
 - السجل الحديث: 2019-06-06 | 2018-10-25 | 2018-05-30 | 2017-11-28 | 2017-04-05.
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## aspnetboilerplate
+- الرابط: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
+- عدد الالتزامات: 2 (2018-2019)
+- آخر تحديث: *2019-11-05 - ترقية ASP.NET Boilerplate 5.1 / .NET Core 3.0* (EF Core 3.0، endpoint routing، واجهة MVC + Angular 8، ترجمات fr/en/ar).
+- أبرز النقاط: حزمة ABP 5.1 متعددة الطبقات (Core/Application/EF/Web)، اعتماد IWebHostEnvironment، تحسين واجهة MVC بـ Bootstrap 4.4 و jQuery 3.4.1، عميل Angular 8.3، بيانات SQL Server أولية.
+- السجل الحديث:
+  - 2019-11-05 | ترقية ABP 5.1، .NET Core 3.0، Angular 8، EF Core 3.0
+  - 2018-12-15 | إطلاق حل الفوترة (ABP 4.3، MVC + Angular 7، EF Core 2.1، ترجمات fr/en/ar)
+- المستندات / الواجهات: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
+
 ## aws
 - الرابط: [aws](https://github.com/AbdelKarimCI/aws)
 - عدد الالتزامات: 1 (2018)
@@ -31,26 +51,6 @@
 - آخر التزام: *2016-12-01 - منصة فوترة Azure* (حل متعدد المشاريع باستخدام EF Core وAzure App Service وWebJobs).
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
-## abp
-- الرابط : [abp](https://github.com/AbdelKarimCI/abp)
-- عدد الالتزامات : 3 (2019)
-- آخر التحديث : *2019-09-28 - ترقية حل Facturation إلى ABP 0.21* (.NET Core 3.0 RC1، إدارة الميزات والإعدادات، واجهة Angular 8.2، EF Core 3.0، دعم fr/en/ar).
-- النقاط الرئيسة : معمارية ABP 0.21 متعددة الطبقات (Domain/Contracts/Application/EF/HttpApi/Web)، إدارة الميزات والإعدادات، ضبط المسودات ومنع الإرسال، واجهة Angular Theme.Basic، Swagger + Autofac، بيانات أولية متعددة اللغات.
-- أحدث المستجدات :
-  - 2019-09-28 | ABP 0.21 مع إدارة الإعدادات وواجهة Angular
-  - 2019-08-23 | ABP 0.19 (إدارة الميزات، حد المسودات، preview 8)
-  - 2019-07-20 | إعادة بناء كاملة لحل الفوترة (ABP 0.18، .NET Core 3.0 preview، طبقات Domain/Application/EF/HttpApi/Web)- الوثائق / واجهات برمجية : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
-
-## aspnetboilerplate
-- الرابط: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
-- عدد الالتزامات: 2 (2018-2019)
-- آخر تحديث: *2019-11-05 - ترقية ASP.NET Boilerplate 5.1 / ‎.NET Core 3.0* (EF Core 3.0، endpoint routing، واجهة MVC + Angular 8، ترجمات fr/en/ar).
-- أبرز النقاط: حزمة ABP 5.1 متعددة الطبقات (Core/Application/EF/Web)، اعتماد IWebHostEnvironment، تحسين واجهة MVC بـ Bootstrap 4.4 و jQuery 3.4.1، عميل Angular 8.3، بيانات SQL Server أولية.
-- السجل الحديث:
-  - 2019-11-05 | ترقية ABP 5.1، ‎.NET Core 3.0، Angular 8، EF Core 3.0
-  - 2018-12-15 | إطلاق حل الفوترة (ABP 4.3، MVC + Angular 7، EF Core 2.1، ترجمات fr/en/ar)
-- المستندات / الواجهات: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
-
 ## blazor
 - الرابط: [blazor](https://github.com/AbdelKarimCI/blazor)
 - عدد الالتزامات: 2 (2019)
@@ -60,6 +60,23 @@
   - 2019-09-25 | ترقية الإصدار العام (ASP.NET Core 3.0، Blazor WebAssembly preview9، تحديث الوثائق)
   - 2019-05-13 | إطلاق نسخة المعاينة الأولى (نماذج مشتركة، شاشات Server/WebAssembly، وثائق متعددة اللغات)
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
+
+## clean architecture
+- الرابط: [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
+- عدد الالتزامات: 5 (2018-2019)
+- آخر التزام: *2019-11-28 - Ardalis Clean Architecture على .NET Core 3.0* (`ApplicationCore`, `Infrastructure`, `Web`, netstandard2.1/netcoreapp3.0, EF Core 3.0، Generic Host، `/health`).
+- أبرز الملامح: إعادة تنظيم ApplicationCore للمجال والمنافذ، مهايئات EF Core 3.0 ضمن البنية التحتية، واجهة ASP.NET Core 3.0 مع Generic Host ونقطة `/health`، ملف الطلبات `Web.http`.
+- السجل الحديث:
+  - 2019-11-28 | إعادة البناء على .NET Core 3.0 (ApplicationCore/Infrastructure/Web، EF Core 3.0، Generic Host، فحوص `/health`)
+  - 2019-08-28 | ترقية إلى .NET Core 2.2 (إعادة تسمية ApplicationCore، تحديث EF Core 2.2.6، إضافة `/health`)
+  - 2018-12-04 | دمج Ardalis Clean Architecture (دمج المجال وحالات الاستخدام في Core، إعادة تسمية Infrastructure/Web، تحديث الوثائق)
+  - 2018-11-28 | بنية Onion على .NET Core 2.1 (إعادة تسمية `CleanArchitecture.Onion.*`، EF Core 2.1.4، تغطية CRUD)
+  - 2018-11-11 | بنية سداسية على .NET Core 2.1 (Ports & Adapters، EF Core InMemory/SQL Server، ASP.NET Core `[ApiController]`)
+- المستندات / الواجهة البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme)
+  - 2018-11-27 | Clean Architecture على .NET Core 2.1 (حل `CleanArchitecture.sln`، تقسيم Entities/UseCases/InterfaceAdapters/Frameworks، تحديث README/History)
+  - 2018-11-28 | بنية Onion على .NET Core 2.1 (إعادة تسمية `CleanArchitecture.Onion.*`، EF Core 2.1.4، تغطية CRUD)
+  - 2018-11-11 | بنية سداسية على .NET Core 2.1 (منافذ ومهايئات، EF Core InMemory/SQL Server، ASP.NET Core `[ApiController]`)
+- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme)
 
 ## dotnet core
 - الرابط: [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
@@ -73,24 +90,11 @@
   - 2016-08-02 | إطلاق النسخة الأولى .NET Core 1.0
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
-## clean architecture
-- الرابط: [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
-- عدد الالتزامات: 4 (2018-2019)
-- آخر التزام: *2019-08-28 - Ardalis Clean Architecture على .NET Core 2.2* (`CleanArchitecture.ApplicationCore`، هدف `netcoreapp2.2`، EF Core 2.2.6، نقطة نهاية `/health`).
-- أبرز الملامح: مشروع ApplicationCore مع الكيانات والمنافذ، محولات البنية التحتية لـ EF Core 2.2.6، ASP.NET Core 2.2 مع `[ApiController]` ونقطة `/health`، ملف الطلبات `CleanArchitecture.Web.http`.
-- السجل الحديث:
-  - 2019-08-28 | الترقية إلى .NET Core 2.2 (إعادة تسمية ApplicationCore، تحديث EF Core 2.2.6، إضافة فحوص الصحة)
-  - 2018-12-04 | دمج Ardalis Clean Architecture (دمج المجال وحالات الاستخدام في Core، إعادة تسمية المحولات إلى Infrastructure/Web، تحديث الوثائق)
-  - 2018-11-27 | Clean Architecture على .NET Core 2.1 (حل `CleanArchitecture.sln`، تقسيم Entities/UseCases/InterfaceAdapters/Frameworks، تحديث README/History)
-  - 2018-11-28 | بنية Onion على .NET Core 2.1 (إعادة تسمية `CleanArchitecture.Onion.*`، EF Core 2.1.4، تغطية CRUD)
-  - 2018-11-11 | بنية سداسية على .NET Core 2.1 (منافذ ومهايئات، EF Core InMemory/SQL Server، ASP.NET Core `[ApiController]`)
-- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme)
-
 ## dotnet framework
 - الرابط: [dotnet-framework](https://github.com/AbdelKarimCI/dotnet-framework)
 - عدد الالتزامات: 28 (2005-2019)
-- آخر التزام: *2019-04-24 - الترقية إلى ‎.NET Framework 4.8* (استهداف ‎net48، WebApi 5.2.6، ADAL 3.19.1، تحديث الوثائق والاختبارات).
-- أبرز الملامح: تاريخ كامل لمنصة الفوترة (.NET 1.0 -> 4.8 عبر تطبيقات Console/Desktop/Web/API)، مصادقة ‎OWIN Bearer مع ‎ADAL 3.19.1، WebApi 5.2.6، تهيئة حساسة عبر البادئة ‎DOTNET_.
+- آخر التزام: *2019-04-24 - الترقية إلى .NET Framework 4.8* (استهداف net48، WebApi 5.2.6، ADAL 3.19.1، تحديث الوثائق والاختبارات).
+- أبرز الملامح: تاريخ كامل لمنصة الفوترة (.NET 1.0 -> 4.8 عبر تطبيقات Console/Desktop/Web/API)، مصادقة OWIN Bearer مع ADAL 3.19.1، WebApi 5.2.6، تهيئة حساسة عبر البادئة DOTNET_.
 - السجل الحديث: 2018-06-18 | 2017-11-01 | 2017-08-14.
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
@@ -106,13 +110,13 @@
 ## java
 - الرابط: [java](https://github.com/AbdelKarimCI/java)
 - عدد الالتزامات: 4 (2014-2019)
-- آخر التزام: *2019-09-20 - الترقية إلى Java 13* (تعابير switch، كتل نصية، ‎--enable-preview).
+- آخر التزام: *2019-09-20 - الترقية إلى Java 13* (تعابير switch، كتل نصية، --enable-preview).
 - السجل الحديث:
   - 2019-09-20 | الترقية إلى Java 13 (تعابير switch، كتل نصية)
-  - 2019-03-26 | الترقية إلى Java 12 (‎var، Collectors.toUnmodifiableList)
-  - 2018-10-18 | الترقية إلى Java 11 (‎var، List.copyOf)
-  - 2018-04-30 | الترقية إلى Java 10 (‎var، List.copyOf)
-  - 2017-09-26 | الانتقال إلى Java 9 (‎List.of، Optional.ifPresentOrElse)
+  - 2019-03-26 | الترقية إلى Java 12 (var، Collectors.toUnmodifiableList)
+  - 2018-10-18 | الترقية إلى Java 11 (var، List.copyOf)
+  - 2018-04-30 | الترقية إلى Java 10 (var، List.copyOf)
+  - 2017-09-26 | الانتقال إلى Java 9 (List.of، Optional.ifPresentOrElse)
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## kotlin
@@ -166,5 +170,3 @@
 - آخر التزام: *2019-02-07 - الترقية إلى Vue 2.6* (Vue Router 3.0.2، Axios 0.18، مشاركة الحالة عبر Vue.observable).
 - السجل الحديث: 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-

@@ -2,6 +2,17 @@
 
 This portfolio lists every active repository and highlights recent activity.
 
+## abp
+- Link: [abp](https://github.com/AbdelKarimCI/abp)
+- Commits: 1 (2019)
+- Last commit: *2019-09-28 - Facturation upgraded to ABP 0.21* (.NET Core 3.0 RC1, Feature & Setting Management, Angular 8.2 SPA, EF Core 3.0, fr/en/ar localization).
+- Highlights: ABP 0.21 modular stack (Domain/Contracts/Application/EF/HttpApi/Web), Feature + Setting Management, draft limit & send gate, Angular Theme Basic SPA, Swagger + Autofac, multilingual seeds.
+- Recent history:
+  - 2019-09-28 | ABP 0.21, Setting Management, Angular SPA
+  - 2019-08-23 | ABP 0.19 (Feature Management, quotas, preview 8)
+  - 2019-07-20 | Complete rebuild on ABP 0.18 (.NET Core 3.0 preview, Domain/Application/EF/HttpApi/Web modules)
+  - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
+
 ## android
 - Link: [android](https://github.com/AbdelKarimCI/android)
 - Commits: 5 (2014-2019)
@@ -10,7 +21,6 @@ This portfolio lists every active repository and highlights recent activity.
 - Recent history: 2019-09-08 | 2015-06-09 | 2014-10-28 | 2014-08-28.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
-
 ## angular
 - Link: [angular](https://github.com/AbdelKarimCI/angular)
 - Commits: 7 (2014-2019)
@@ -18,6 +28,17 @@ This portfolio lists every active repository and highlights recent activity.
 - Highlights: HttpClient services, RxJS 6.5 pipeable operators, differential loading (ES2015/ES5), CLI 8 budgets, build optimizer/AOT.
 - Recent history: 2019-06-06 | 2018-10-25 | 2018-05-30 | 2017-11-28 | 2017-04-05.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+## aspnetboilerplate
+- Link: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
+- Commits: 2 (2018-2019)
+- Last commit: *2019-11-05 - Upgrade to ASP.NET Boilerplate 5.1 / .NET Core 3.0* (EF Core 3.0, endpoint routing, MVC + Angular 8, fr/en/ar localization).
+- Highlights: ABP 5.1 multi-layer stack (Core/Application/EF/Web), generic host + IWebHostEnvironment, Bootstrap 4.4 + jQuery 3.4.1 MVC UI, Angular 8.3 client, SQL Server seed.
+- Recent history:
+  - 2019-11-05 | Upgrade to ABP 5.1, .NET Core 3.0, Angular 8, EF Core 3.0
+  - 2018-12-15 | Initial Facturation solution (ABP 4.3, MVC + Angular 7, EF Core 2.1, multilingual resources)
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
 
 ## aws
 - Link: [aws](https://github.com/AbdelKarimCI/aws)
@@ -32,28 +53,6 @@ This portfolio lists every active repository and highlights recent activity.
 - Latest commit: *2016-12-01 - Facturation Azure* (multi-project EF Core solution with App Service + WebJobs).
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
-## abp
-- Link: [abp](https://github.com/AbdelKarimCI/abp)
-- Commits: 1 (2019)
-- Last commit: *2019-09-28 - Facturation upgraded to ABP 0.21* (.NET Core 3.0 RC1, Feature & Setting Management, Angular 8.2 SPA, EF Core 3.0, fr/en/ar localization).
-- Highlights: ABP 0.21 modular stack (Domain/Contracts/Application/EF/HttpApi/Web), Feature + Setting Management, draft limit & send gate, Angular Theme Basic SPA, Swagger + Autofac, multilingual seeds.
-- Recent history:
-  - 2019-09-28 | ABP 0.21, Setting Management, Angular SPA
-  - 2019-08-23 | ABP 0.19 (Feature Management, quotas, preview 8)
-  - 2019-07-20 | Complete rebuild on ABP 0.18 (.NET Core 3.0 preview, Domain/Application/EF/HttpApi/Web modules)
-  - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
-
-## aspnetboilerplate
-- Link: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
-- Commits: 2 (2018-2019)
-- Last commit: *2019-11-05 - Upgrade to ASP.NET Boilerplate 5.1 / .NET Core 3.0* (EF Core 3.0, endpoint routing, MVC + Angular 8, fr/en/ar localization).
-- Highlights: ABP 5.1 multi-layer stack (Core/Application/EF/Web), generic host + IWebHostEnvironment, Bootstrap 4.4 + jQuery 3.4.1 MVC UI, Angular 8.3 client, SQL Server seed.
-- Recent history:
-  - 2019-11-05 | Upgrade to ABP 5.1, .NET Core 3.0, Angular 8, EF Core 3.0
-  - 2018-12-15 | Initial Facturation solution (ABP 4.3, MVC + Angular 7, EF Core 2.1, multilingual resources)
-- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
-- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
-
 ## blazor
 - Link: [blazor](https://github.com/AbdelKarimCI/blazor)
 - Commits: 2 (2019)
@@ -64,6 +63,19 @@ This portfolio lists every active repository and highlights recent activity.
   - 2019-05-13 | Initial preview (shared models, server + WebAssembly demos, multilingual docs)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
+
+## clean architecture
+- Link : [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
+- Commits : 5 (2018-2019)
+- Last commit : *2019-11-28 - Ardalis Clean Architecture on .NET Core 3.0* ( `ApplicationCore`, `Infrastructure`, `Web`, netstandard2.1/netcoreapp3.0, EF Core 3.0, Generic Host, `/health`). 
+- Highlights : ApplicationCore with entities/ports, Infrastructure EF Core 3.0 adapters, ASP.NET Core 3.0 Generic Host +  `/health`, HTTP file `Web.http`. 
+- Recent timeline :
+  - 2019-11-28 | Migration to .NET Core 3.0 (ApplicationCore/Infrastructure/Web, EF Core 3.0, Generic Host, health checks)
+  - 2019-08-28 | Upgrade to .NET Core 2.2 (renamed ApplicationCore, EF Core 2.2.6, added health checks)
+  - 2018-12-04 | Ardalis Clean Architecture (merged domain + use cases into Core, renamed adapters to Infrastructure/Web, updated docs)
+  - 2018-11-27 | Clean Architecture .NET Core 2.1 (solution `CleanArchitecture.sln`, Entities/UseCases/InterfaceAdapters/Frameworks split, documentation updates)
+  - 2018-11-28 | Onion architecture .NET Core 2.1 (renamed `CleanArchitecture.Onion.*`, EF Core 2.1.4, updated documentation, CRUD coverage)
+  - 2018-11-11 | Hexagonal architecture .NET Core 2.1 (Ports & Adapters, EF Core InMemory/SQL Server, ASP.NET Core `[ApiController]` API)
 
 ## dotnet core
 - Link: [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
@@ -76,18 +88,6 @@ This portfolio lists every active repository and highlights recent activity.
   - 2016-12-01 | Migration to .NET Core 1.1
   - 2016-08-02 | Initial .NET Core 1.0 billing stack
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-## clean architecture
-- Link : [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
-- Commits : 4 (2018-2019)
-- Last commit : *2019-08-28 - Ardalis Clean Architecture on .NET Core 2.2* ( `CleanArchitecture.ApplicationCore`, `netcoreapp2.2`, EF Core 2.2.6, `/health` endpoint). 
-- Highlights : ApplicationCore with entities/ports, Infrastructure EF Core 2.2.6 adapters, ASP.NET Core 2.2  `[ApiController]` + `/health`, HTTP file `CleanArchitecture.Web.http`. 
-- Recent timeline :
-  - 2019-08-28 | Upgrade to .NET Core 2.2 (renamed ApplicationCore, EF Core 2.2.6, added health checks)
-  - 2018-12-04 | Ardalis Clean Architecture (merged domain + use cases into Core, renamed adapters to Infrastructure/Web, updated docs)
-  - 2018-11-27 | Clean Architecture .NET Core 2.1 (solution `CleanArchitecture.sln`, Entities/UseCases/InterfaceAdapters/Frameworks split, documentation updates)
-  - 2018-11-28 | Onion architecture .NET Core 2.1 (renamed `CleanArchitecture.Onion.*`, EF Core 2.1.4, updated documentation, CRUD coverage)
-  - 2018-11-11 | Hexagonal architecture .NET Core 2.1 (Ports & Adapters, EF Core InMemory/SQL Server, ASP.NET Core `[ApiController]` API)
 
 ## dotnet framework
 - Link: [dotnet framework](https://github.com/AbdelKarimCI/dotnet-framework)
@@ -167,4 +167,3 @@ This portfolio lists every active repository and highlights recent activity.
 - Latest commit: *2019-02-07 - Upgrade to Vue 2.6* (Vue Router 3.0.2, Axios 0.18, shared Vue.observable store).
 - Recent history: 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
 - Docs/API: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-

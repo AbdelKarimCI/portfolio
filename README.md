@@ -1,15 +1,15 @@
 # Apercu du Portfolio
 
 ## Francais
+- **abp** : solution Facturation (ABP 1.0, .NET Core 3.1 Preview, REST API + MVC + SPA Angular 8.2, Feature & Setting Management, notes de facture dynamiques, localisation fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
 - **android** : client Android 10 (AndroidX, Material Components, Retrofit 2.6, HTTP clair 10.0.2.2) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **angular** : Démo Angular 8 (CLI 8.0.2, TypeScript 3.4.5, RxJS 6.5, chargement differentiel, HttpClient) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme)
+- **aspnetboilerplate** : solution Facturation (ASP.NET Boilerplate 5.1, .NET Core 3.0, MVC + Angular 8, EF Core 3.0, endpoint routing, localisation fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
 - **aws** : Facturation AWS* (S3/SQS/SNS, DynamoDB audit, CloudSearch, Secrets Manager, Docker/Helm, EKS, CodePipeline/CodeBuild) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aws#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **azure** : plateforme ASP.NET Core 2.1 + Azure DevOps (Event Grid, audit Cosmos, Service Bus SDK, Docker/Helm, AKS, pipeline YAML) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme)
-- **abp** : solution Facturation (ABP 1.0, .NET Core 3.1 Preview, REST API + MVC + SPA Angular 8.2, Feature & Setting Management, notes de facture dynamiques, localisation fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
-- **aspnetboilerplate** : solution Facturation (ASP.NET Boilerplate 5.1, .NET Core 3.0, MVC + Angular 8, EF Core 3.0, endpoint routing, localisation fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
 - **blazor** : facturation Blazor 2019-09 (Server ASP.NET Core 3.0 GA + WebAssembly preview9, modèles partagés .NET Standard 2.1, dépôt en mémoire) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
+- **clean architecture** : version Ardalis Clean Architecture .NET Core 3.0 (ApplicationCore/Infrastructure/Web, ports & gateways, EF Core 3.0, Generic Host +  `/health`) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme) 
 - **dotnet core** : API .NET Core + bibliothèques partagées + console (1.0 -> 2.1, HTTPS/HSTS, ResponseCaching) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-- **clean architecture** : version Ardalis Clean Architecture .NET Core 2.2 (ApplicationCore/Infrastructure/Web, ports & gateways, EF Core 2.2.6, API ASP.NET Core `[ApiController]` + `/health`) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme)
 - **dotnet framework** : historique complet (.NET 1.0 -> 4.8, WinForms/WPF DPI élevé, MVC/WebForms, WebApi 5.2.6, WCF, OWIN + ADAL 3.19.1) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **flutter** : application Flutter de facturation (Flutter 1.0, interface multi-onglets, données d'exemple fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
 - **java** : reecriture Java 13 multi-modules (REST, SOAP, Swing, JavaFX, Console) avec switch expressions (preview), text blocks et collections immuables (List.copyOf, Collectors.toUnmodifiableList) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme)
@@ -21,15 +21,15 @@
 - **vue** : front Vue 1.x -> 2.6 (Vue Router 3.0.2, Axios 0.18, store Vue.observable) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 
 ## English
+- **abp**: Billing stack (ABP 0.18, .NET Core 3.0 preview, REST API + MVC, EF Core 3.0, fr/en/ar localization) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
 - **android**: Android 5.0 client (Retrofit, CRUD, Bearer, Room cache) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme)
 - **angular**: Angular 8 demo (CLI 8.0.2, TypeScript 3.4.5, RxJS 6.5, differential loading, HttpClient) [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme)
+- **aspnetboilerplate**: Facturation stack (ASP.NET Boilerplate 5.1, .NET Core 3.0, MVC + Angular 8, EF Core 3.0, endpoint routing, fr/en/ar localization) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
 - **aws**: AWS billing platform (S3/SQS/SNS, DynamoDB auditing, CloudSearch, Secrets Manager, Docker/Helm, EKS, CodePipeline/CodeBuild) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aws#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **azure**: ASP.NET Core 2.1 billing platform with Azure DevOps (Event Grid, Cosmos audit, Service Bus SDK, Docker/Helm, AKS, YAML pipeline) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme)
-- **abp**: Billing stack (ABP 0.18, .NET Core 3.0 preview, REST API + MVC, EF Core 3.0, fr/en/ar localization) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
-- **aspnetboilerplate**: Facturation stack (ASP.NET Boilerplate 5.1, .NET Core 3.0, MVC + Angular 8, EF Core 3.0, endpoint routing, fr/en/ar localization) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
 - **blazor**: September 2019 Blazor billing (Server ASP.NET Core 3.0 GA + WebAssembly preview9, shared models on .NET Standard 2.1, in-memory repository) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
+- **clean architecture**: Ardalis Clean Architecture .NET Core 3.0 sample (ApplicationCore/Infrastructure/Web, ports & gateways, EF Core 3.0, Generic Host +  `/health`) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme)
 - **dotnet core**: .NET Core API + shared libraries + console (1.0 -> 2.1, HTTPS/HSTS, response caching) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme)
-- **clean architecture**: Ardalis Clean Architecture .NET Core 2.2 sample (ApplicationCore/Infrastructure/Web, ports & gateways, EF Core 2.2.6, ASP.NET Core `[ApiController]` + `/health`) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme)
 - **dotnet framework**: full billing history (.NET 1.0 -> 4.8, WinForms/WPF high-DPI, MVC/WebForms, WebApi 5.2.6, WCF, OWIN + ADAL 3.19.1) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme)
 - **flutter**: Flutter billing solution (Flutter 1.0 cross-platform UI, multi-tab dashboard, sample data fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
 - **java**: Java 13 multi-module rewrite (switch expressions preview, text blocks, List.copyOf, Collectors.toUnmodifiableList) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme)
@@ -41,15 +41,15 @@
 - **vue**: Vue 1.x -> 2.6 front-end (Vue Router 3.0.2, Axios 0.18, shared Vue.observable store) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 
 ## العربية
+- **abp**: حل فوترة (ABP 0.18، .NET Core 3.0 preview، REST API + MVC، EF Core 3.0، دعم fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
 - **android**: تطبيق Android 5.0 باستخدام Retrofit وعمليات CRUD ومصادقة Bearer وذاكرة Room [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme)
 - **angular** : interface Angular 8 (CLI 8.0.2, TypeScript 3.4.5, RxJS 6.5, chargement differentiel, HttpClient) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme)
 - **aspnetboilerplate**: حل الفوترة (ASP.NET Boilerplate 5.1، ‎.NET Core 3.0، واجهة MVC + Angular 8، EF Core 3.0، endpoint routing، ترجمات fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
 - **aws**: منصة فوترة على AWS (خدمات S3/SQS/SNS، تدقيق DynamoDB، CloudSearch، Secrets Manager، Docker/Helm، EKS، CodePipeline/CodeBuild) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aws#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **azure**: منصة ASP.NET Core 2.1 مع تكامل Azure (Event Grid، Cosmos، Service Bus SDK، BackgroundService) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme)
-- **abp**: حل فوترة (ABP 0.18، .NET Core 3.0 preview، REST API + MVC، EF Core 3.0، دعم fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
 - **blazor**: منصة Blazor للفوترة 2019-09 (الخادم ASP.NET Core 3.0 GA + WebAssembly preview9، نماذج مشتركة ‎NET Standard 2.1‎، مستودع داخل الذاكرة) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
+- **clean architecture**: إصدار Ardalis Clean Architecture لـ ‎.NET Core 3.0 (طبقات ApplicationCore/Infrastructure/Web، المنافذ والبوابات، ‎EF Core 3.0، ‎Generic Host مع ‎`/health`) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme) 
 - **dotnet core**: منصة .NET Core مع واجهة برمجية، مكتبات مشتركة وتطبيق سطر أوامر (1.0 -> 2.2، دعم HTTPS/HSTS وفحص الحالة) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme)
-- **clean architecture**: ????? Ardalis Clean Architecture ??? ?.NET Core 2.2 (????? ApplicationCore/Infrastructure/Web? ????? ???????? ?EF Core 2.2.6? ????? ?ASP.NET Core ?? ?  `[ApiController]` + `/health`) [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme) 
 - **dotnet framework**: التاريخ الكامل للفوترة (.NET 1.0 -> 4.8) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme)
 - **flutter**: تطبيق Flutter للفوترة (Flutter 1.0، واجهة متعددة الألسنة، بيانات تجريبية fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
 - **java**: حزمة جافا 13 متعددة الوحدات (switch expressions معاينة، text blocks، List.copyOf، Collectors.toUnmodifiableList) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme)
@@ -59,10 +59,3 @@
 - **react**: تطبيق React 0.13 -> 16.0 (Router DOM 4.2، webpack 3، superagent) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
 - **swift**: عميل iOS Swift 1.2 -> 5.1 (Codable، JSONDecoder، Result، أغلفة خصائص 5.1، Bearer) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) 
 - **vue**: واجهة Vue 1.x -> 2.6 (Vue Router 3.0.2، Axios 0.18، Vue.observable store) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
-
-
-
-
-
-
-
