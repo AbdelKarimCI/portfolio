@@ -79,15 +79,16 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## dotnet core
 - Link: [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
-- Commits: 5 (2016-2018)
-- Last commit: *2018-12-21 - Upgrade to .NET Core 2.2* (ASP.NET Core 2.2 with HTTPS/HSTS, health checks, EF Core 2.2, refreshed console).
+- Commits: 6 (2016-2019)
+- Latest commit: *2019-12-09 - Upgrade to .NET Core 3.1* (ASP.NET Core 3.1 generic host, endpoint routing, async controllers, EF Core 3.1).
 - Recent history:
+  - 2019-12-09 | Upgrade to .NET Core 3.1 (generic host, endpoints, async EF Core 3.1)
   - 2018-12-21 | Upgrade to .NET Core 2.2
   - 2018-06-13 | Upgrade to .NET Core 2.1
   - 2017-08-30 | Upgrade to .NET Core 2.0
-  - 2016-12-01 | Migration to .NET Core 1.1
-  - 2016-08-02 | Initial .NET Core 1.0 billing stack
-- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+  - 2016-12-01 | Upgrade to .NET Core 1.1
+  - 2016-08-02 | First .NET Core 1.0 release
+- Docs/API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) 
 
 ## dotnet framework
 - Link: [dotnet framework](https://github.com/AbdelKarimCI/dotnet-framework)
