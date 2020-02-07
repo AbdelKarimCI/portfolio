@@ -47,10 +47,15 @@
 
 ## azure
 - الرابط: [azure](https://github.com/AbdelKarimCI/azure)
-- عدد الالتزامات: 1 (2016)
-- آخر التزام: *2016-12-01 - منصة فوترة Azure* (حل متعدد المشاريع باستخدام EF Core وAzure App Service وWebJobs).
-- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
+- عدد الالتزامات: 4 (2016-2020)
+- آخر التزام: *2020-02-06 - Azure Functions 3.0 (.NET Core 3.1)* (مشغل قائمة انتظار، host.json/local.settings.json، خط أنابيب .NET Core 3.1.101).
+- أهم النقاط: تطبيق Azure Functions v3 مع واجهة ASP.NET Core 2.1، تكامل Event Grid، تدقيق Cosmos، Service Bus، Docker/Helm، خط Azure DevOps بصيغة YAML.
+- السجل الحديث:
+  - 2020-02-06 | Azure Functions 3.0 (.NET Core 3.1، خط .NET Core 3.1.101)
+  - 2018-09-25 | Azure DevOps وAKS (Docker/Helm، خط YAML)
+  - 2018-09-04 | .NET Core 2.1 وخدمات Azure لعام 2018
+  - 2016-12-01 | الإصدار الأول ASP.NET Core 1.1
+- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 ## blazor
 - الرابط: [blazor](https://github.com/AbdelKarimCI/blazor)
 - عدد الالتزامات: 2 (2019)

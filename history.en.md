@@ -49,10 +49,15 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## azure
 - Link: [azure](https://github.com/AbdelKarimCI/azure)
-- Commits: 1 (2016)
-- Latest commit: *2016-12-01 - Facturation Azure* (multi-project EF Core solution with App Service + WebJobs).
+- Commits: 4 (2016-2020)
+- Last commit: *2020-02-06 - Azure Functions 3.0 (.NET Core 3.1)* (queue trigger, host.json/local.settings.json, .NET Core 3.1.101 pipeline).
+- Highlights: Azure Functions v3 app plus ASP.NET Core 2.1 API, Event Grid, Cosmos audit, Service Bus, Docker/Helm, Azure DevOps YAML pipeline.
+- Recent history:
+  - 2020-02-06 | Azure Functions 3.0 (.NET Core 3.1, pipeline .NET Core 3.1.101)
+  - 2018-09-25 | Azure DevOps & AKS (Docker/Helm, YAML pipeline)
+  - 2018-09-04 | .NET Core 2.1 & 2018 Azure services
+  - 2016-12-01 | Initial ASP.NET Core 1.1 solution
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
 ## blazor
 - Link: [blazor](https://github.com/AbdelKarimCI/blazor)
 - Commits: 2 (2019)

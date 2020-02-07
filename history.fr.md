@@ -60,11 +60,15 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## azure
 - Lien : [azure](https://github.com/AbdelKarimCI/azure)
-- Commits : 1 (2016)
-- Dernier commit : *2016-12-01 - Facturation Azure* (solution multi-projets EF Core + App Service + WebJobs).
-- Points cles : couches Domain/Data/Infrastructure/Api/Worker, configuration appsettings pour ressources Azure.
-- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
+- Commits : 4 (2016-2020)
+- Dernier commit : *2020-02-06 - Azure Functions 3.0 (.NET Core 3.1)* (queue trigger, host.json/local.settings.json, pipeline .NET Core 3.1.101).
+- Points cles : Function App Azure Functions 3.0 + API ASP.NET Core 2.1, Event Grid, audit Cosmos, Service Bus, Docker/Helm, pipeline YAML Azure DevOps.
+- Historique recent :
+  - 2020-02-06 | Azure Functions 3.0 (.NET Core 3.1, pipeline .NET Core 3.1.101)
+  - 2018-09-25 | Azure DevOps / AKS (Docker/Helm, pipeline YAML)
+  - 2018-09-04 | Migration .NET Core 2.1 & SDK Azure 2018
+  - 2016-12-01 | Premiere version ASP.NET Core 1.1
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 ## blazor
 - Lien : [blazor](https://github.com/AbdelKarimCI/blazor)
 - Commits : 2 (2019)
