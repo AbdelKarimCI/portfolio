@@ -29,10 +29,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## angular
 - Lien : [angular](https://github.com/AbdelKarimCI/angular)
-- Commits : 7 (2014-2019)
-- Dernier commit : *2019-06-06 - Migration vers Angular 8* (CLI 8.0.2, TypeScript 3.4.5, RxJS 6.5, differential loading).
-- Points cles : services HttpClient, RxJS 6.5 pipeable operators, differential loading ES2015/ES5, budgets CLI 8, build optimizer/AOT.
+- Commits : 8 (2014-2020)
+- Dernier commit : *2020-02-18 - Migration vers Angular 9* (CLI 9.0.2, TypeScript 3.7.5, RxJS 6.5.4, Ivy, differential loading).
+- Points cles : services HttpClient, RxJS 6.5 pipeable operators, Ivy, differential loading ES2015/ES5, budgets CLI 9, build optimizer/AOT.
 - Historique récent :
+  - 2020-02-18 | Migration vers Angular 9
   - 2019-06-06 | Migration vers Angular 8
   - 2018-10-25 | Migration vers Angular 7
   - 2018-05-30 | Migration vers Angular 6

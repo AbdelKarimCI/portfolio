@@ -23,10 +23,10 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## angular
 - Link: [angular](https://github.com/AbdelKarimCI/angular)
-- Commits: 7 (2014-2019)
-- Latest commit: *2019-06-06 - Upgrade to Angular 8* (CLI 8.0.2, TypeScript 3.4.5, RxJS 6.5, differential loading).
-- Highlights: HttpClient services, RxJS 6.5 pipeable operators, differential loading (ES2015/ES5), CLI 8 budgets, build optimizer/AOT.
-- Recent history: 2019-06-06 | 2018-10-25 | 2018-05-30 | 2017-11-28 | 2017-04-05.
+- Commits: 8 (2014-2020)
+- Latest commit: *2020-02-18 - Upgrade to Angular 9* (CLI 9.0.2, TypeScript 3.7.5, RxJS 6.5.4, Ivy, differential loading).
+- Highlights: HttpClient services, RxJS 6.5 pipeable operators, Ivy, differential loading (ES2015/ES5), CLI 9 budgets, build optimizer/AOT.
+- Recent history: 2020-02-18 | 2019-06-06 | 2018-10-25 | 2018-05-30 | 2017-11-28 | 2017-04-05.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## aspnetboilerplate

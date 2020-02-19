@@ -22,11 +22,11 @@
 
 ## angular
 - الرابط: [angular](https://github.com/AbdelKarimCI/angular)
-- عدد الالتزامات: 7 (2014-2019)
-- آخر التزام: *2019-06-06 - الترقية إلى Angular 8* (CLI 8.0.2، TypeScript 3.4.5، RxJS 6.5، التحميل التفاضلي).
-- أبرز الملامح: خدمات HttpClient، معاملات RxJS 6.5 القابلة للوصل، التحميل التفاضلي (ES2015/ES5)، حدود CLI 8، تحسين البناء وAOT.
-- السجل الحديث: 2019-06-06 | 2018-10-25 | 2018-05-30 | 2017-11-28 | 2017-04-05.
-- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- عدد الالتزامات: 8 (2014-2020)
+- آخر التزام: *2020-02-18 - ترقية كاملة إلى Angular 9* (CLI 9.0.2، TypeScript 3.7.5، RxJS 6.5.4، محرك Ivy، التحميل التفاضلي).
+- أبرز الملامح: خدمات HttpClient، معاملات RxJS 6.5 القابلة للوصل، Ivy، التحميل التفاضلي (حزم ES2015/ES5)، حدود CLI 9، build optimizer/AOT.
+- السجل الحديث: 2020-02-18 | 2019-06-06 | 2018-10-25 | 2018-05-30 | 2017-11-28.
+- المستندات / الواجهات البرمجية: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp) 
 
 ## aspnetboilerplate
 - الرابط: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
