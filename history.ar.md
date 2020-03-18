@@ -140,14 +140,14 @@
 
 ## php
 - الرابط: [php](https://github.com/AbdelKarimCI/php)
-- عدد الالتزامات: 9 (2015-2019)
-- آخر التزام: *2019-09-13 - Laravel 6.0 LTS / PHP >= 7.2* (نواة HTTP محدثة، PHPUnit 8، Mix 4.x، إعدادات محدثة).
+- عدد التكرارات: 10 (2015-2020)
+- آخر تعديل: *2020-03-17 - Laravel 7.0 / PHP >= 7.2.5* (عميل HTTP، CORS مدمج، Mix 5، إعداد بريد متعدد).
 - السجل الحديث:
+  - 2020-03-17 | Laravel 7.0 + PHP >= 7.2.5
   - 2019-09-13 | Laravel 6.0 LTS + PHP >= 7.2
   - 2019-03-07 | Laravel 5.8 + PHP 7.3
-  - 2018-09-19 | Laravel 5.7 (تفعيل التحقق عبر البريد الإلكتروني)
+  - 2018-09-19 | Laravel 5.7 (تحقق البريد)
   - 2018-03-20 | Laravel 5.5 LTS + PHP 7.2
-- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## react
 - الرابط: [react](https://github.com/AbdelKarimCI/react)
