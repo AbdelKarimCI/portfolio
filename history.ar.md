@@ -115,15 +115,17 @@
 
 ## java
 - الرابط: [java](https://github.com/AbdelKarimCI/java)
-- عدد الالتزامات: 4 (2014-2019)
-- آخر التزام: *2019-09-20 - الترقية إلى Java 13* (تعابير switch، كتل نصية، --enable-preview).
+- عدد الالتزامات: 5 (2014-2020)
+- آخر التزام: *2020-03-24 - الترقية إلى Java 14* (تعابير switch النهائية، كتل نصية دائمة، سجلات، مطابقة أنماط instanceof).
 - السجل الحديث:
-  - 2019-09-20 | الترقية إلى Java 13 (تعابير switch، كتل نصية)
+  - 2020-03-24 | الترقية إلى Java 14 (تعابير switch النهائية، كتل نصية، سجلات، مطابقة الأنماط)
+  - 2019-09-20 | الترقية إلى Java 13 (تعابير switch التجريبية، كتل نصية)
   - 2019-03-26 | الترقية إلى Java 12 (var، Collectors.toUnmodifiableList)
   - 2018-10-18 | الترقية إلى Java 11 (var، List.copyOf)
   - 2018-04-30 | الترقية إلى Java 10 (var، List.copyOf)
-  - 2017-09-26 | الانتقال إلى Java 9 (List.of، Optional.ifPresentOrElse)
-- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+  - 2017-09-26 | الترقية إلى Java 9 (List.of، Optional.ifPresentOrElse)
+- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) 
+- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## kotlin
 - الرابط: [kotlin](https://github.com/AbdelKarimCI/kotlin)
