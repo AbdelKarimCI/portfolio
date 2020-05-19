@@ -159,10 +159,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## swift
 - Link: [swift](https://github.com/AbdelKarimCI/swift)
-- Commits: 7 (2015-2019)
-- Latest commit: *2019-09-23 - Upgrade to Swift 5.1* (SWIFT_VERSION 5.1, decoding property wrappers, Xcode 11 migration, iOS 13 loading indicator).
-- Recent history: 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
+- Commits: 8 (2015-2020)
+- Latest commit: *2020-05-19 - Upgrade to Swift 5.2* (SWIFT_VERSION 5.2, `callAsFunction` dispatcher, refreshed property wrappers).
+- Recent history: 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+  - 2020-05-19 | Upgrade to Swift 5.2 (`callAsFunction` dispatcher, wrappers v5.2, Xcode 11.4+)
   - 2019-09-23 | Upgrade to Swift 5.1 (property wrappers, Xcode 11, UIActivityIndicatorView .medium)
   - 2019-04-02 | Upgrade to Swift 5.0 (Result, ISO 8601 decoder)
   - 2018-09-24 | Upgrade to Swift 4.2 (CaseIterable, UIActivityIndicatorView(style:))

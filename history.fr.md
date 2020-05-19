@@ -180,10 +180,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## swift
 - Lien : [swift](https://github.com/AbdelKarimCI/swift)
-- Commits : 7 (2015-2019)
-- Dernier commit : *2019-09-23 - Passage a Swift 5.1* (SWIFT_VERSION=5.1, wrappers de proprietes de decodage, migration Xcode 11, indicateur iOS 13).
-- Historique recent : 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
+- Commits : 8 (2015-2020)
+- Dernier commit : *2020-05-19 - Passage a Swift 5.2* (SWIFT_VERSION=5.2, dispatcher `callAsFunction`, wrappers mis a jour).
+- Historique recent : 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
 - Docs/API : [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+  - 2020-05-19 | Passage a Swift 5.2 (`callAsFunction` dispatcher, wrappers 5.2, Xcode 11.4+)
   - 2019-09-23 | Passage a Swift 5.1 (wrappers de proprietes, Xcode 11, UIActivityIndicatorView .medium)
   - 2019-04-02 | Passage a Swift 5.0 (Result, decodeur ISO 8601)
   - 2018-09-24 | Passage a Swift 4.2 (CaseIterable, UIActivityIndicatorView(style:))

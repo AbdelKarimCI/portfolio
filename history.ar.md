@@ -160,18 +160,18 @@
 
 ## swift
 - الرابط: [swift](https://github.com/AbdelKarimCI/swift)
-- عدد الالتزامات: 7 (2015-2019)
-- آخر التزام: *2019-09-23 - الترقية إلى Swift 5.1* (SWIFT_VERSION 5.1، غلافات خصائص للترميز، ترحيل Xcode 11، مؤشر تحميل iOS 13).
-- السجل الحديث: 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
+- عدد الالتزامات: 8 (2015-2020)
+- آخر التزام: *2020-05-19 - الترقية إلى Swift 5.2* (SWIFT_VERSION 5.2، Dispatcher callAsFunction، تحسين أغلفة الخصائص).
+- السجل الحديث: 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+  - 2020-05-19 | الترقية إلى Swift 5.2 (Dispatcher callAsFunction، أغلفة خصائص 5.2، Xcode 11.4+)
   - 2019-09-23 | الترقية إلى Swift 5.1 (غلافات خصائص، Xcode 11، UIActivityIndicatorView.medium)
   - 2019-04-02 | الترقية إلى Swift 5.0 (Result، محلل ISO 8601)
   - 2018-09-24 | الترقية إلى Swift 4.2 (CaseIterable، UIActivityIndicatorView(style:))
   - 2017-09-21 | الترقية إلى Swift 4.0 (Codable، JSONDecoder)
   - 2016-09-14 | الترقية إلى Swift 3.0
   - 2015-10-27 | الترقية إلى Swift 2.0
-  - 2015-07-29 | عميل WebApiApp في Swift 1.2
-
+- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 ## vue
 - الرابط: [vue](https://github.com/AbdelKarimCI/vue)
 - عدد الالتزامات: 4 (2015-2019)
