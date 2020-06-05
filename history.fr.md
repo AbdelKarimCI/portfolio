@@ -72,13 +72,13 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 ## blazor
 - Lien : [blazor](https://github.com/AbdelKarimCI/blazor)
-- Commits : 2 (2019)
-- Dernier commit : *2019-09-25 - Migration ASP.NET Core 3.0 GA / Blazor WebAssembly preview9* (.NET Standard 2.1, C# 8, Bootstrap 4).
-- Points cles : modeles partages .NET Standard 2.1, depot en memoire, formulaires `EditForm` et binding `bind-Value`, filtrage dynamique cote client, gabarit Blazor Server GA.
+- Commits : 3 (2019-2020)
+- Dernier commit : *2020-06-05 - ASP.NET Core 3.1 GA + Blazor WebAssembly 3.2 GA* (.NET Standard 2.1, C# 8, Bootstrap 4).
+- Points cles : modeles partages .NET Standard 2.1, depot en memoire, injection HttpClient WebAssembly 3.2, formulaires EditForm, filtrage dynamique cote client, gabarit Blazor Server GA.
 - Historique recent :
+  - 2020-06-05 | Upgrade ASP.NET Core 3.1 / Blazor WebAssembly 3.2, documentation mise a jour
   - 2019-09-25 | Migration GA (ASP.NET Core 3.0, Blazor WebAssembly preview9, documentation mise a jour)
   - 2019-05-13 | Initialisation de la solution (modeles partages, pages Server/WebAssembly, documentation fr/en/ar)
-- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
 
 ## clean architecture
@@ -201,3 +201,4 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2015-12-03 | Application Vue.js pour WebApiApp
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+

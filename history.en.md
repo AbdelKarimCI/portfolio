@@ -60,13 +60,13 @@ This portfolio lists every active repository and highlights recent activity.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 ## blazor
 - Link: [blazor](https://github.com/AbdelKarimCI/blazor)
-- Commits: 2 (2019)
-- Latest commit: *2019-09-25 - ASP.NET Core 3.0 GA / Blazor WebAssembly preview9 upgrade* (.NET Standard 2.1, C# 8, Bootstrap 4 dashboards).
-- Highlights: shared .NET Standard 2.1 models, in-memory repository, EditForm + bind-value forms, client-side filtering, Blazor Server GA template.
+- Commits: 3 (2019-2020)
+- Latest commit: *2020-06-05 - ASP.NET Core 3.1 GA + Blazor WebAssembly 3.2 GA* (.NET Standard 2.1, C# 8, Bootstrap 4 dashboards).
+- Highlights: shared .NET Standard 2.1 models, in-memory repository, WebAssembly 3.2 HttpClient DI, EditForm usage, client-side filtering, Blazor Server GA host.
 - Recent history:
-  - 2019-09-25 | GA migration (ASP.NET Core 3.0, Blazor WebAssembly preview9, refreshed docs)
+  - 2020-06-05 | ASP.NET Core 3.1 / Blazor WebAssembly 3.2 GA upgrade, docs refreshed
+  - 2019-09-25 | GA migration (ASP.NET Core 3.0, Blazor WebAssembly preview9, docs refreshed)
   - 2019-05-13 | Initial preview (shared models, server + WebAssembly demos, multilingual docs)
-- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
 
 ## clean architecture
@@ -176,3 +176,4 @@ This portfolio lists every active repository and highlights recent activity.
 - Latest commit: *2019-02-07 - Upgrade to Vue 2.6* (Vue Router 3.0.2, Axios 0.18, shared Vue.observable store).
 - Recent history: 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
 - Docs/API: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+

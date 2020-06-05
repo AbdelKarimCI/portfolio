@@ -56,15 +56,17 @@
   - 2018-09-04 | .NET Core 2.1 وخدمات Azure لعام 2018
   - 2016-12-01 | الإصدار الأول ASP.NET Core 1.1
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
 ## blazor
 - الرابط: [blazor](https://github.com/AbdelKarimCI/blazor)
-- عدد الالتزامات: 2 (2019)
-- آخر التزام: *2019-09-25 - الترقية إلى ASP.NET Core 3.0 GA وBlazor WebAssembly preview9* (.NET Standard 2.1، C# 8، واجهات مبنية على Bootstrap 4).
-- أبرز الملامح: نماذج مشتركة .NET Standard 2.1، مستودع داخل الذاكرة، نماذج `EditForm` مع `bind-value`، تصفية فورية على جانب العميل، قالب Blazor Server جاهز للإطلاق.
+- عدد الالتزامات: 3 (2019-2020)
+- آخر التزام: *2020-06-05 - ASP.NET Core 3.1 GA + Blazor WebAssembly 3.2 GA* (.NET Standard 2.1، C# 8، واجهات Bootstrap 4).
+- أبرز الملامح: نماذج مشتركة .NET Standard 2.1، مستودع داخل الذاكرة، حقن HttpClient في WebAssembly 3.2، نماذج  `EditForm`، تصفية ديناميكية على جانب العميل، قالب Blazor Server GA. 
 - السجل الحديث:
-  - 2019-09-25 | ترقية الإصدار العام (ASP.NET Core 3.0، Blazor WebAssembly preview9، تحديث الوثائق)
-  - 2019-05-13 | إطلاق نسخة المعاينة الأولى (نماذج مشتركة، شاشات Server/WebAssembly، وثائق متعددة اللغات)
-- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
+  - 2020-06-05 | ترقية ASP.NET Core 3.1 / Blazor WebAssembly 3.2 مع تحديث الوثائق
+  - 2019-09-25 | الترقية الرسمية (ASP.NET Core 3.0، Blazor WebAssembly preview9، تحديث الوثائق)
+  - 2019-05-13 | إطلاق الحل التجريبي (نماذج مشتركة، صفحات Server/WebAssembly، وثائق fr/en/ar)
+- المستندات / الواجهات البرمجية: [ ![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
 
 ## clean architecture
 - الرابط: [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
