@@ -4,11 +4,13 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## abp
 - Lien : [abp](https://github.com/AbdelKarimCI/abp)
-- Commits : 1 (2019)
-- Dernier commit : *2019-09-28 - Migration Facturation ABP 0.21* (.NET Core 3.0 RC1, Feature & Setting Management, SPA Angular 8.2, EF Core 3.0, localisation fr/en/ar).
-- Points cles : architecture ABP 0.21 modulaire (Domain/Contracts/Application/EF/HttpApi/Web), Feature + Setting Management, quotas et blocage d'envoi, SPA Angular Theme.Basic, Swagger + Autofac, seeds multi-langues.
+- Commits : 5 (2019-2020)
+- Dernier commit : *2020-06-24 - Migration Facturation ABP 2.9* (.NET Core 3.1, Angular 9, Blob storing SQL pour pièces jointes, Feature/Setting Management renforcés).
+- Points cles : architecture ABP 2.9 modulaire (Domain/Contracts/Application/EF/HttpApi/Web), stockage Blob (provider base SQL) pour les pièces jointes, service d'upload/téléchargement, SPA Angular 9 Theme.Basic, Feature & Setting Management.
 - Historique recent :
-  - 2019-09-28 | ABP 0.21, Setting Management, SPA Angular
+  - 2020-06-24 | ABP 2.9, Angular 9, Blob storing, pièces jointes
+  - 2019-10-25 | ABP 1.0, Feature/Setting Management stables, notes dynamiques
+  - 2019-09-28 | ABP 0.21, Setting Management, SPA Angular 8.2
   - 2019-08-23 | ABP 0.19 (Feature Management, quotas, preview 8)
   - 2019-07-20 | Refonte complète Facturation (ABP 0.18, .NET Core 3.0 preview, modules Domain/Application/EF/HttpApi/Web)
   - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)

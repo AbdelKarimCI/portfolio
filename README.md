@@ -1,7 +1,7 @@
 # Apercu du Portfolio
 
 ## Francais
-- **abp** : solution Facturation (ABP 1.0, .NET Core 3.1 Preview, REST API + MVC + SPA Angular 8.2, Feature & Setting Management, notes de facture dynamiques, localisation fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
+- **abp** : solution Facturation (ABP 2.9, .NET Core 3.1, REST API + MVC + SPA Angular 9, Feature & Setting Management, Blob storing SQL pour pièces jointes, localisation fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
 - **android** : client Android 10 (AndroidX, Material Components, Retrofit 2.6, HTTP clair 10.0.2.2) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **angular** : Démo Angular 9 (CLI 9.0.2, TypeScript 3.7.5, RxJS 6.5.4, Ivy, differential loading, HttpClient) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme)
 - **aspnetboilerplate** : solution Facturation (ASP.NET Boilerplate 5.1, .NET Core 3.0, MVC + Angular 8, EF Core 3.0, endpoint routing, localisation fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
@@ -21,7 +21,7 @@
 - **vue** : front Vue 1.x -> 2.6 (Vue Router 3.0.2, Axios 0.18, store Vue.observable) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 
 ## English
-- **abp**: Billing stack (ABP 0.18, .NET Core 3.0 preview, REST API + MVC, EF Core 3.0, fr/en/ar localization) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
+- **abp**: حزمة فوترة (ABP 2.9، .NET Core 3.1، REST API + MVC + SPA Angular 9، إدارة الميزات والإعدادات، تخزين BLOB للمرفقات، تعريب fr/en/ar) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme) 
 - **android**: Android 5.0 client (Retrofit, CRUD, Bearer, Room cache) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme)
 - **angular**: Angular 9 demo (CLI 9.0.2, TypeScript 3.7.5, RxJS 6.5.4, Ivy, differential loading, HttpClient) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme)
 - **aspnetboilerplate**: Facturation stack (ASP.NET Boilerplate 5.1, .NET Core 3.0, MVC + Angular 8, EF Core 3.0, endpoint routing, fr/en/ar localization) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
@@ -41,7 +41,7 @@
 - **vue**: Vue 1.x -> 2.6 front-end (Vue Router 3.0.2, Axios 0.18, shared Vue.observable store) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 
 ## العربية
-- **abp**: حل فوترة (ABP 0.18، .NET Core 3.0 preview، REST API + MVC، EF Core 3.0، دعم fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
+- **abp**: حزمة فوترة (ABP 2.9، .NET Core 3.1، REST API + MVC + SPA Angular 9، إدارة الميزات والإعدادات، تخزين BLOB للمرفقات، تعريب fr/en/ar) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme) 
 - **android**: تطبيق Android 5.0 باستخدام Retrofit وعمليات CRUD ومصادقة Bearer وذاكرة Room [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme)
 - **angular** : واجهة Angular 9 (CLI 9.0.2، TypeScript 3.7.5، RxJS 6.5.4، Ivy، differential loading، HttpClient) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme)
 - **aspnetboilerplate**: حل الفوترة (ASP.NET Boilerplate 5.1، .NET Core 3.0، واجهة MVC + Angular 8، EF Core 3.0، endpoint routing، ترجمات fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
@@ -59,4 +59,3 @@
 - **react**: تطبيق React 0.13 -> 16.0 (Router DOM 4.2، webpack 3، superagent) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
 - **swift**: عميل iOS Swift 1.2 -> 5.2 (Codable، JSONDecoder، Result، أغلفة خصائص 5.2، Dispatcher callAsFunction، Bearer) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) 
 - **vue**: واجهة Vue 1.x -> 2.6 (Vue Router 3.0.2، Axios 0.18، Vue.observable store) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
-

@@ -4,13 +4,16 @@
 
 ## abp
 - الرابط : [abp](https://github.com/AbdelKarimCI/abp)
-- عدد الالتزامات : 3 (2019)
-- آخر التحديث : *2019-09-28 - ترقية حل Facturation إلى ABP 0.21* (.NET Core 3.0 RC1، إدارة الميزات والإعدادات، واجهة Angular 8.2، EF Core 3.0، دعم fr/en/ar).
-- النقاط الرئيسة : معمارية ABP 0.21 متعددة الطبقات (Domain/Contracts/Application/EF/HttpApi/Web)، إدارة الميزات والإعدادات، ضبط المسودات ومنع الإرسال، واجهة Angular Theme.Basic، Swagger + Autofac، بيانات أولية متعددة اللغات.
-- أحدث المستجدات :
-  - 2019-09-28 | ABP 0.21 مع إدارة الإعدادات وواجهة Angular
-  - 2019-08-23 | ABP 0.19 (إدارة الميزات، حد المسودات، preview 8)
-  - 2019-07-20 | إعادة بناء كاملة لحل الفوترة (ABP 0.18، .NET Core 3.0 preview، طبقات Domain/Application/EF/HttpApi/Web)- الوثائق / واجهات برمجية : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
+- عدد الالتزامات : 5 (2019-2020)
+- آخر تحديث : *2020-06-24 - ترقية مشروع Facturation إلى ABP 2.9* (.NET Core 3.1، Angular 9، تخزين الملفات عبر Blob في قاعدة البيانات للمرفقات، تحسين إعدادات وخصائص النظام).
+- أبرز النقاط : حزمة ABP 2.9 المعيارية (Domain/Contracts/Application/EF/HttpApi/Web)، تخزين Blob بقاعدة بيانات لملفات الفواتير، خدمة رفع/تنزيل المرفقات، واجهة Angular 9 Theme.Basic، إدارة الخصائص والإعدادات.
+- السجل الحديث :
+  - 2020-06-24 | ABP 2.9، Angular 9، تخزين Blob، مرفقات
+  - 2019-10-25 | ABP 1.0، استقرار إدارة الخصائص والإعدادات، ملاحظات ديناميكية
+  - 2019-09-28 | ABP 0.21، إدارة الإعدادات، واجهة Angular 8.2
+  - 2019-08-23 | ABP 0.19 (إدارة الخصائص، حصص المسودات، preview 8)
+  - 2019-07-20 | إعادة بناء مشروع الفوترة (ABP 0.18، .NET Core 3.0 preview، وحدات Domain/Application/EF/HttpApi/Web)
+  - الوثائق / الواجهة البرمجية : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
 
 ## android
 - الرابط: [android](https://github.com/AbdelKarimCI/android)
@@ -180,3 +183,4 @@
 - آخر التزام: *2019-02-07 - الترقية إلى Vue 2.6* (Vue Router 3.0.2، Axios 0.18، مشاركة الحالة عبر Vue.observable).
 - السجل الحديث: 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+

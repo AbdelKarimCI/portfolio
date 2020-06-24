@@ -4,11 +4,13 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## abp
 - Link: [abp](https://github.com/AbdelKarimCI/abp)
-- Commits: 1 (2019)
-- Last commit: *2019-09-28 - Facturation upgraded to ABP 0.21* (.NET Core 3.0 RC1, Feature & Setting Management, Angular 8.2 SPA, EF Core 3.0, fr/en/ar localization).
-- Highlights: ABP 0.21 modular stack (Domain/Contracts/Application/EF/HttpApi/Web), Feature + Setting Management, draft limit & send gate, Angular Theme Basic SPA, Swagger + Autofac, multilingual seeds.
+- Commits: 5 (2019-2020)
+- Last commit: *2020-06-24 - Facturation upgraded to ABP 2.9* (.NET Core 3.1, Angular 9 SPA, SQL-backed Blob storing for attachments, enhanced Feature/Setting flows).
+- Highlights: ABP 2.9 modular stack (Domain/Contracts/Application/EF/HttpApi/Web), database Blob storing for invoice files, upload/download service, Angular 9 Theme.Basic SPA, Feature & Setting Management.
 - Recent history:
-  - 2019-09-28 | ABP 0.21, Setting Management, Angular SPA
+  - 2020-06-24 | ABP 2.9, Angular 9, Blob storing, attachments
+  - 2019-10-25 | ABP 1.0, stable Feature/Setting Management, dynamic notes
+  - 2019-09-28 | ABP 0.21, Setting Management, Angular 8.2 SPA
   - 2019-08-23 | ABP 0.19 (Feature Management, quotas, preview 8)
   - 2019-07-20 | Complete rebuild on ABP 0.18 (.NET Core 3.0 preview, Domain/Application/EF/HttpApi/Web modules)
   - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
