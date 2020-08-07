@@ -25,10 +25,10 @@
 
 ## angular
 - الرابط: [angular](https://github.com/AbdelKarimCI/angular)
-- عدد الالتزامات: 8 (2014-2020)
-- آخر التزام: *2020-02-18 - ترقية كاملة إلى Angular 9* (CLI 9.0.2، TypeScript 3.7.5، RxJS 6.5.4، محرك Ivy، التحميل التفاضلي).
-- أبرز الملامح: خدمات HttpClient، معاملات RxJS 6.5 القابلة للوصل، Ivy، التحميل التفاضلي (حزم ES2015/ES5)، حدود CLI 9، build optimizer/AOT.
-- السجل الحديث: 2020-02-18 | 2019-06-06 | 2018-10-25 | 2018-05-30 | 2017-11-28.
+- عدد الالتزامات: 9 (2014-2020)
+- آخر التحديث: *2020-08-07 - ترقية إلى Angular 10* (CLI 10.0.8، TypeScript 3.9.5، RxJS 6.5.5، إطار Ivy، مخرجات ES2020).
+- أهم النقاط: خدمات HttpClient، مشغلات RxJS 6.5.5 القابلة للتركيب، Ivy، تحميل تفاضلي (حزم ES2015/ES5)، وحدات ES2020، Karma 5، Protractor 7، Codelyzer 6.
+- السجل الحديث: 2020-08-07 | 2020-02-18 | 2019-06-06 | 2018-10-25 | 2018-05-30 | 2017-11-28 | 2017-04-05.
 - المستندات / الواجهات البرمجية: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp) 
 
 ## aspnetboilerplate
