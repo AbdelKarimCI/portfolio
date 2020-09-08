@@ -129,9 +129,13 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## kotlin
 - Link: [kotlin](https://github.com/AbdelKarimCI/kotlin)
-- Commits: 3 (2016-2018)
-- Latest commit: *2018-09-05 - Upgrade to Kotlin 1.2.70* (Android plugin 3.2, coroutines Dispatchers.Main, dependency refresh).
-- Recent history: 2018-09-05 | 2017-11-30 | 2017-03-24.
+- Commits: 4 (2016-2020)
+- Latest commit: *2020-09-08 - Kotlin 1.4.0 upgrade* (AndroidX, ViewBinding, lifecycleScope, coroutines 1.3.9).
+- Recent history:
+  - 2020-09-08 | Kotlin 1.4.0 upgrade
+  - 2018-09-05 | Kotlin 1.2.70 upgrade
+  - 2017-11-30 | Kotlin 1.2 upgrade
+  - 2017-03-24 | Kotlin 1.1 upgrade
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## objective-c
@@ -178,4 +182,5 @@ This portfolio lists every active repository and highlights recent activity.
 - Latest commit: *2019-02-07 - Upgrade to Vue 2.6* (Vue Router 3.0.2, Axios 0.18, shared Vue.observable store).
 - Recent history: 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
 - Docs/API: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
 

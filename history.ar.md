@@ -134,9 +134,13 @@
 
 ## kotlin
 - الرابط: [kotlin](https://github.com/AbdelKarimCI/kotlin)
-- عدد الالتزامات: 3 (2016-2018)
-- آخر التزام: *2018-09-05 - الترقية إلى Kotlin 1.2.70* (ملحق Android 3.2، coroutines، تحديث الاعتمادات).
-- السجل الحديث: 2018-09-05 | 2017-11-30 | 2017-03-24.
+- عدد الالتزامات: 4 (2016-2020)
+- آخر التزام: *2020-09-08 - الترقية إلى Kotlin 1.4.0* (AndroidX وViewBinding وlifecycleScope وcoroutines 1.3.9).
+- السجل الحديث:
+  - 2020-09-08 | الترقية إلى Kotlin 1.4.0
+  - 2018-09-05 | الترقية إلى Kotlin 1.2.70
+  - 2017-11-30 | الترقية إلى Kotlin 1.2
+  - 2017-03-24 | الترقية إلى Kotlin 1.1
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## objective-c
@@ -183,4 +187,5 @@
 - آخر التزام: *2019-02-07 - الترقية إلى Vue 2.6* (Vue Router 3.0.2، Axios 0.18، مشاركة الحالة عبر Vue.observable).
 - السجل الحديث: 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
 

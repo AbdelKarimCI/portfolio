@@ -145,9 +145,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## kotlin
 - Lien : [kotlin](https://github.com/AbdelKarimCI/kotlin)
-- Commits : 3 (2016-2018)
-- Dernier commit : *2018-09-05 - Migration Kotlin 1.2.70* (Android Plugin 3.2, coroutines Dispatchers.Main, dependances a jour).
+- Commits : 4 (2016-2020)
+- Dernier commit : *2020-09-08 - Migration Kotlin 1.4.0* (AndroidX, ViewBinding, lifecycleScope, coroutines 1.3.9).
 - Historique recent :
+  - 2020-09-08 | Migration vers Kotlin 1.4.0
   - 2018-09-05 | Migration vers Kotlin 1.2.70
   - 2017-11-30 | Migration vers Kotlin 1.2
   - 2017-03-24 | Migration vers Kotlin 1.1
@@ -204,4 +205,5 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2015-12-03 | Application Vue.js pour WebApiApp
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
 
