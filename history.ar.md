@@ -151,9 +151,10 @@
 
 ## php
 - الرابط: [php](https://github.com/AbdelKarimCI/php)
-- عدد التكرارات: 10 (2015-2020)
-- آخر تعديل: *2020-03-17 - Laravel 7.0 / PHP >= 7.2.5* (عميل HTTP، CORS مدمج، Mix 5، إعداد بريد متعدد).
+- عدد التكرارات: 11 (2015-2020)
+- آخر تحديث: *2020-09-15 - Laravel 8.0 / PHP >= 7.3* (محدد حصص RateLimiter، سر للصيانة، دفعات Bus::batch، عميل HTTP Guzzle 7، Mix 5).
 - السجل الحديث:
+  - 2020-09-15 | Laravel 8.0 + PHP >= 7.3
   - 2020-03-17 | Laravel 7.0 + PHP >= 7.2.5
   - 2019-09-13 | Laravel 6.0 LTS + PHP >= 7.2
   - 2019-03-07 | Laravel 5.8 + PHP 7.3

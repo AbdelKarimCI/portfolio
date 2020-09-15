@@ -146,9 +146,10 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## php
 - Link: [php](https://github.com/AbdelKarimCI/php)
-- Commits: 10 (2015-2020)
-- Latest commit: *2020-03-17 - Laravel 7.0 / PHP >= 7.2.5* (HTTP client, native CORS, Mix 5, multi-mailer config).
+- Commits: 11 (2015-2020)
+- Latest commit: *2020-09-15 - Laravel 8.0 / PHP >= 7.3* (RateLimiter profiles, maintenance secret, Bus::batch, Guzzle 7 HTTP client, Mix 5).
 - Recent history:
+  - 2020-09-15 | Laravel 8.0 + PHP >= 7.3
   - 2020-03-17 | Laravel 7.0 + PHP >= 7.2.5
   - 2019-09-13 | Laravel 6.0 LTS + PHP >= 7.2
   - 2019-03-07 | Laravel 5.8 + PHP 7.3
