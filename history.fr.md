@@ -132,9 +132,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## java
 - Lien : [java](https://github.com/AbdelKarimCI/java)
-- Commits : 5 (2014-2020)
-- Dernier commit : *2020-03-24 - Passage a Java 14* (switch expressions finales, text blocks preview, records preview, pattern matching instanceof).
+- Commits : 6 (2014-2020)
+- Dernier commit : *2020-09-16 - Passage a Java 15* (switch expressions finales, text blocks, records preview, sealed interface, pattern matching instanceof).
 - Historique recent :
+  - 2020-09-16 | Passage a Java 15 (switch expressions finales, text blocks, records preview, sealed interface)
   - 2020-03-24 | Passage a Java 14 (switch expressions finales, text blocks preview, records, pattern matching)
   - 2019-09-20 | Passage a Java 13 (switch expressions preview, text blocks)
   - 2019-03-26 | Passage a Java 12 (var en lambda, Collectors.toUnmodifiableList)

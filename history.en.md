@@ -116,9 +116,10 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## java
 - Link: [java](https://github.com/AbdelKarimCI/java)
-- Commits: 5 (2014-2020)
-- Latest commit: *2020-03-24 - Upgrade to Java 14* (standard switch expressions, text blocks preview, records preview, pattern matching instanceof).
+- Commits: 6 (2014-2020)
+- Latest commit: *2020-09-16 - Upgrade to Java 15* (final switch expressions, text blocks, records preview, sealed interface, pattern matching instanceof).
 - Recent history:
+  - 2020-09-16 | Upgrade to Java 15 (switch expressions final, text blocks, records preview, sealed interface)
   - 2020-03-24 | Upgrade to Java 14 (switch expressions final, text blocks preview, records, pattern matching)
   - 2019-09-20 | Upgrade to Java 13 (switch expressions preview, text blocks)
   - 2019-03-26 | Upgrade to Java 12 (var, Collectors.toUnmodifiableList)

@@ -120,17 +120,17 @@
 
 ## java
 - الرابط: [java](https://github.com/AbdelKarimCI/java)
-- عدد الالتزامات: 5 (2014-2020)
-- آخر التزام: *2020-03-24 - الترقية إلى Java 14* (تعابير switch النهائية، كتل نصية دائمة، سجلات، مطابقة أنماط instanceof).
+- عدد الالتزامات: 6 (2014-2020)
+- آخر التزام: *2020-09-16 - الترقية إلى Java 15* (تعابير switch النهائية، text blocks، سجلات، واجهات مختومة، مطابقة الأنماط لمعامل instanceof).
 - السجل الحديث:
-  - 2020-03-24 | الترقية إلى Java 14 (تعابير switch النهائية، كتل نصية، سجلات، مطابقة الأنماط)
-  - 2019-09-20 | الترقية إلى Java 13 (تعابير switch التجريبية، كتل نصية)
+  - 2020-09-16 | الترقية إلى Java 15 (تعابير switch النهائية، text blocks، سجلات، واجهات مختومة)
+  - 2020-03-24 | الترقية إلى Java 14 (تعابير switch النهائية، text blocks، سجلات، مطابقة الأنماط)
+  - 2019-09-20 | الترقية إلى Java 13 (تعابير switch التجريبية، text blocks)
   - 2019-03-26 | الترقية إلى Java 12 (var، Collectors.toUnmodifiableList)
   - 2018-10-18 | الترقية إلى Java 11 (var، List.copyOf)
   - 2018-04-30 | الترقية إلى Java 10 (var، List.copyOf)
   - 2017-09-26 | الترقية إلى Java 9 (List.of، Optional.ifPresentOrElse)
-- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) 
-- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- المستندات / الواجهات البرمجية: [ ![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) 
 
 ## kotlin
 - الرابط: [kotlin](https://github.com/AbdelKarimCI/kotlin)
@@ -188,5 +188,3 @@
 - آخر التزام: *2019-02-07 - الترقية إلى Vue 2.6* (Vue Router 3.0.2، Axios 0.18، مشاركة الحالة عبر Vue.observable).
 - السجل الحديث: 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-
