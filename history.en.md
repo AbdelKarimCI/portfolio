@@ -167,10 +167,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## swift
 - Link: [swift](https://github.com/AbdelKarimCI/swift)
-- Commits: 8 (2015-2020)
-- Latest commit: *2020-05-19 - Upgrade to Swift 5.2* (SWIFT_VERSION 5.2, `callAsFunction` dispatcher, refreshed property wrappers).
-- Recent history: 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
+- Commits: 9 (2015-2020)
+- Latest commit: *2020-09-17 - Upgrade to Swift 5.3* (SWIFT_VERSION 5.3, SwiftPM CLI, environment-driven configuration).
+- Recent history: 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+  - 2020-09-17 | Upgrade to Swift 5.3 (SwiftPM CLI, environment overrides, Xcode 12)
   - 2020-05-19 | Upgrade to Swift 5.2 (`callAsFunction` dispatcher, wrappers v5.2, Xcode 11.4+)
   - 2019-09-23 | Upgrade to Swift 5.1 (property wrappers, Xcode 11, UIActivityIndicatorView .medium)
   - 2019-04-02 | Upgrade to Swift 5.0 (Result, ISO 8601 decoder)
