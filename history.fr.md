@@ -157,8 +157,8 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## objective-c
 - Lien : [objective-c](https://github.com/AbdelKarimCI/objective-c)
-- Commits : 1 (2015)
-- Dernier commit : *2015-02-04 - Application iOS 8.3* (client Objective-C WebApiApp avec stockage local JSON et config API).
+- Commits : 2 (2015-2020)
+- Dernier commit : *2020-09-18 - Migration iOS 14 + WidgetKit* (Xcode 12, App Library, prompts de confidentialite iOS 14, extension SwiftUI partageant le cache JSON).
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/objective-c#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## php

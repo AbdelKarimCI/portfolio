@@ -145,10 +145,9 @@
 
 ## objective-c
 - الرابط: [objective-c](https://github.com/AbdelKarimCI/objective-c)
-- عدد الالتزامات: 1 (2015)
-- آخر التزام: *2015-02-04 - تطبيق iOS 8.3* (عميل Objective-C مع تخزين JSON محلي وإعدادات API).
+- عدد الالتزامات: 2 (2015-2020)
+- آخر تغيير: *2020-09-18 - ترقية iOS 14 + WidgetKit* (Xcode 12، بيانات App Library، رسائل خصوصية iOS 14، امتداد SwiftUI يشارك التخزين المؤقت JSON).
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/objective-c#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
 ## php
 - الرابط: [php](https://github.com/AbdelKarimCI/php)
 - عدد التكرارات: 11 (2015-2020)
@@ -191,5 +190,3 @@
 - آخر التزام: *2019-02-07 - الترقية إلى Vue 2.6* (Vue Router 3.0.2، Axios 0.18، مشاركة الحالة عبر Vue.observable).
 - السجل الحديث: 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-
