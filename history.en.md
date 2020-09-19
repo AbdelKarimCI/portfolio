@@ -145,6 +145,15 @@ This portfolio lists every active repository and highlights recent activity.
 - Latest commit: *2020-09-18 - iOS 14 migration + WidgetKit* (Xcode 12, App Library metadata, iOS 14 privacy prompts, SwiftUI extension sharing the JSON cache).
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/objective-c#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## ios
+- Link: [ios](https://github.com/AbdelKarimCI/ios)
+- Commits: 1 (2020)
+- Latest commit: *2020-09-19 - iOS 14 SwiftUI 2 billing app* (App lifecycle `@main`, LazyVGrid, ColorPicker, Combine, AppStorage/SceneStorage). 
+- Highlights: universal iPhone/iPad SwiftUI 2 UI, Combine-powered store ( `BillingStore`), full invoice editor (DatePicker, TextEditor, ColorPicker), LazyVGrid dashboard, localized settings fr/en/ar. 
+- Recent history:
+ - 2020-09-19 | Initial SwiftUI 2 build (AppStorage, SceneStorage, LazyVGrid, ColorPicker, Combine)
+- Docs/API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme)
+
 ## php
 - Link: [php](https://github.com/AbdelKarimCI/php)
 - Commits: 11 (2015-2020)

@@ -161,6 +161,15 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 - Dernier commit : *2020-09-18 - Migration iOS 14 + WidgetKit* (Xcode 12, App Library, prompts de confidentialite iOS 14, extension SwiftUI partageant le cache JSON).
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/objective-c#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## ios
+- Lien : [ios](https://github.com/AbdelKarimCI/ios)
+- Commits : 1 (2020)
+- Dernier commit : *2020-09-19 - Facturation SwiftUI 2 iOS 14* (cycle de vie `@main`, LazyVGrid, ColorPicker, Combine, AppStorage/SceneStorage). 
+- Points cles : application universelle iPhone/iPad en SwiftUI 2, état centralisé Combine ( `BillingStore`), éditeur de facture complet (DatePicker, TextEditor, ColorPicker), tableau de bord LazyVGrid, préférences localisées fr/en/ar. 
+- Historique recent :
+ - 2020-09-19 | Initialisation SwiftUI 2 (AppStorage, SceneStorage, LazyVGrid, ColorPicker, Combine)
+- Docs/API : [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme)
+
 ## php
 - Lien : [php](https://github.com/AbdelKarimCI/php)
 - Commits : 11 (2015-2020)
@@ -208,5 +217,3 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2015-12-03 | Application Vue.js pour WebApiApp
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-

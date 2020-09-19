@@ -160,6 +160,15 @@
   - 2018-09-19 | Laravel 5.7 (تحقق البريد)
   - 2018-03-20 | Laravel 5.5 LTS + PHP 7.2
 
+## ios
+- الرابط: [ios](https://github.com/AbdelKarimCI/ios)
+- عدد الالتزامات: 1 (2020)
+- آخر التزام: *2020-09-19 - تطبيق فوترة SwiftUI 2 لنظام iOS 14* (دورة الحياة  `@main`، LazyVGrid، ColorPicker، Combine، AppStorage/SceneStorage). 
+- أبرز المزايا: واجهة موحدة لـ iPhone/iPad عبر SwiftUI 2، مخزن حالة Combine ( `BillingStore`)، محرر فاتورة متكامل (DatePicker، TextEditor، ColorPicker)، لوحة LazyVGrid، إعدادات محلية fr/en/ar. 
+- أحدث السجل:
+  - 2020-09-19 | الإصدار الأول SwiftUI 2 (AppStorage، SceneStorage، LazyVGrid، ColorPicker، Combine)
+- Docs/API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme)
+
 ## react
 - الرابط: [react](https://github.com/AbdelKarimCI/react)
 - عدد الالتزامات: 4 (2015-2018)
