@@ -198,7 +198,6 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 - Commits : 9 (2015-2020)
 - Dernier commit : *2020-09-17 - Passage a Swift 5.3* (SWIFT_VERSION=5.3, CLI SwiftPM, configuration environnement).
 - Historique recent : 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
-- Docs/API : [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
   - 2020-09-17 | Passage a Swift 5.3 (CLI SwiftPM, configuration environnementale, Xcode 12)
   - 2020-05-19 | Passage a Swift 5.2 (`callAsFunction` dispatcher, wrappers 5.2, Xcode 11.4+)
   - 2019-09-23 | Passage a Swift 5.1 (wrappers de proprietes, Xcode 11, UIActivityIndicatorView .medium)
@@ -207,13 +206,17 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2017-09-21 | Passage a Swift 4.0 (Codable, JSONDecoder)
   - 2016-09-14 | Passage a Swift 3.0
   - 2015-10-27 | Passage a Swift 2.0
-  - 2015-07-29 | WebApiAppClient en Swift 1.2## vue
+  - 2015-07-29 | WebApiAppClient en Swift 1.2
+- Docs/API : [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+## vue
 - Lien : [vue](https://github.com/AbdelKarimCI/vue)
-- Commits : 4 (2015-2019)
-- Dernier commit : *2017-10-17 - Passage a Vue 2.5* (Vue Router 3, Axios, scrollBehavior).
+- Commits : 5 (2015-2020)
+- Dernier commit : *2020-10-15 - Migration Vue 3.0 "One Piece"* (Composition API, Vue Router 4 rc, navigation Bootstrap).
 - Historique recent :
+  - 2020-10-15 | Migration Vue 3.0 "One Piece"
+  - 2019-02-07 | Passage a Vue 2.6
   - 2017-10-17 | Passage a Vue 2.5
   - 2016-11-15 | Migration vers Vue 2
   - 2015-12-03 | Application Vue.js pour WebApiApp
-  - 2015-12-03 | Application Vue.js pour WebApiApp
-- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)

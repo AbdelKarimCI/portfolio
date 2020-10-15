@@ -179,7 +179,6 @@ This portfolio lists every active repository and highlights recent activity.
 - Commits: 9 (2015-2020)
 - Latest commit: *2020-09-17 - Upgrade to Swift 5.3* (SWIFT_VERSION 5.3, SwiftPM CLI, environment-driven configuration).
 - Recent history: 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
-- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
   - 2020-09-17 | Upgrade to Swift 5.3 (SwiftPM CLI, environment overrides, Xcode 12)
   - 2020-05-19 | Upgrade to Swift 5.2 (`callAsFunction` dispatcher, wrappers v5.2, Xcode 11.4+)
   - 2019-09-23 | Upgrade to Swift 5.1 (property wrappers, Xcode 11, UIActivityIndicatorView .medium)
@@ -188,11 +187,17 @@ This portfolio lists every active repository and highlights recent activity.
   - 2017-09-21 | Upgrade to Swift 4.0 (Codable, JSONDecoder)
   - 2016-09-14 | Upgrade to Swift 3.0
   - 2015-10-27 | Upgrade to Swift 2.0
-  - 2015-07-29 | WebApiAppClient in Swift 1.2## vue
+  - 2015-07-29 | WebApiAppClient in Swift 1.2
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+## vue
 - Link: [vue](https://github.com/AbdelKarimCI/vue)
-- Commits: 4 (2015-2019)
-- Latest commit: *2019-02-07 - Upgrade to Vue 2.6* (Vue Router 3.0.2, Axios 0.18, shared Vue.observable store).
-- Recent history: 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
-- Docs/API: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-
+- Commits: 5 (2015-2020)
+- Latest commit: *2020-10-15 - Upgrade to Vue 3.0 "One Piece"* (Composition API, Vue Router 4 rc, Bootstrap navigation slot).
+- Recent history:
+  - 2020-10-15 | Vue 3.0 "One Piece" upgrade
+  - 2019-02-07 | Upgrade to Vue 2.6
+  - 2017-10-17 | Upgrade to Vue 2.5
+  - 2016-11-15 | Migration to Vue 2
+  - 2015-12-03 | Vue.js app for WebApiApp
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
