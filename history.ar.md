@@ -171,9 +171,9 @@
 
 ## react
 - الرابط: [react](https://github.com/AbdelKarimCI/react)
-- عدد الالتزامات: 4 (2015-2018)
-- آخر التزام: *2018-08-22 - الترقية إلى React 16.5* (React Router DOM 4، webpack 4، Babel 7، معاينة hooks).
-- السجل الحديث: 2018-08-22 | 2017-10-13 | 2016-06-27.
+- عدد الالتزامات: 5 (2015-2020)
+- آخر التزام: *2020-10-28 - ترقية React 17.0.1* (React Router DOM 5.2، webpack 4.44، Babel 7.12، تحويل JSX تلقائي).
+- السجل الحديث: 2020-10-28 | 2018-08-22 | 2017-10-13 | 2016-06-27.
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## swift

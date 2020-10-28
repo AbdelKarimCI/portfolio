@@ -185,9 +185,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## react
 - Lien : [react](https://github.com/AbdelKarimCI/react)
-- Commits : 4 (2015-2018)
-- Dernier commit : *2018-08-22 - Passage a React 16.5* (React Router DOM 4, webpack 4, Babel 7, hooks preview).
+- Commits : 5 (2015-2020)
+- Dernier commit : *2020-10-28 - Adoption React 17.0.1* (React Router DOM 5.2, webpack 4.44, Babel 7.12, nouveau transform JSX + core-js 3).
 - Historique recent :
+  - 2020-10-28 | Passage a React 17.0.1
   - 2018-08-22 | Passage a React 16.5
   - 2017-10-13 | Passage a React 16.0
   - 2016-06-27 | Passage a React 15.0

@@ -169,9 +169,9 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## react
 - Link: [react](https://github.com/AbdelKarimCI/react)
-- Commits: 4 (2015-2018)
-- Latest commit: *2018-08-22 - Upgrade to React 16.5* (React Router DOM 4, webpack 4, Babel 7, hooks preview).
-- Recent history: 2018-08-22 | 2017-10-13 | 2016-06-27.
+- Commits: 5 (2015-2020)
+- Latest commit: *2020-10-28 - Upgrade to React 17.0.1* (React Router DOM 5.2, webpack 4.44, Babel 7.12, automatic JSX transform).
+- Recent history: 2020-10-28 | 2018-08-22 | 2017-10-13 | 2016-06-27.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## swift
