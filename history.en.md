@@ -4,10 +4,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## abp
 - Link: [abp](https://github.com/AbdelKarimCI/abp)
-- Commits: 5 (2019-2020)
-- Last commit: *2020-06-24 - Facturation upgraded to ABP 2.9* (.NET Core 3.1, Angular 9 SPA, SQL-backed Blob storing for attachments, enhanced Feature/Setting flows).
-- Highlights: ABP 2.9 modular stack (Domain/Contracts/Application/EF/HttpApi/Web), database Blob storing for invoice files, upload/download service, Angular 9 Theme.Basic SPA, Feature & Setting Management.
+- Commits: 6 (2019-2020)
+- Last commit: *2020-11-10 - Facturation upgraded to ABP 3.3* (.NET 5, Angular 10 SPA, client-visible settings, reinforced SQL Blob storing).
+- Highlights: ABP 3.3 modular stack (Domain/Contracts/Application/EF/HttpApi/Web), database Blob storing for attachments, client-facing settings, Angular 10 Theme.Basic SPA.
 - Recent history:
+  - 2020-11-10 | ABP 3.3, Angular 10, Blob storing SQL, client settings
   - 2020-06-24 | ABP 2.9, Angular 9, Blob storing, attachments
   - 2019-10-25 | ABP 1.0, stable Feature/Setting Management, dynamic notes
   - 2019-09-28 | ABP 0.21, Setting Management, Angular 8.2 SPA
