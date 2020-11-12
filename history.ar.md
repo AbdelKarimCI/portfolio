@@ -91,16 +91,18 @@
 
 ## dotnet core
 - الرابط: [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
-- عدد الالتزامات: 6 (2016-2019)
-- آخر التزام: *2019-12-09 - الترقية إلى .NET Core 3.1* (ASP.NET Core 3.1 مع التحسينات، endpoint routing، فحوصات الصحة على مستوى الخدمة، EF Core 3.1 غير المتزامن).
+- عدد الالتزامات: 6 (2016-2020)
+- آخر التزام: *2020-11-11 - الترقية إلى .NET 5.0* (ASP.NET Core 5، ResponseCaching/Compression، EF Core 5  `AsSplitQuery`, C# 9). 
 - السجل الحديث:
-  - 2019-12-09 | الترقية إلى .NET Core 3.1 (تحسينات الحماية، نقاط النهاية، EF Core 3.1 async)
+  - 2020-11-11 | الترقية إلى .NET 5.0 (ضغط HTTP، EF Core 5  `AsSplitQuery`, C# 9) 
+  - 2019-12-09 | الترقية إلى .NET Core 3.1 (Generic Host، نقاط النهاية، EF Core 3.1 async)
   - 2018-12-21 | الترقية إلى .NET Core 2.2
   - 2018-06-13 | الترقية إلى .NET Core 2.1
   - 2017-08-30 | الترقية إلى .NET Core 2.0
   - 2016-12-01 | الترقية إلى .NET Core 1.1
   - 2016-08-02 | إطلاق .NET Core 1.0
-- Docs/API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) 
+- المستندات / الواجهات البرمجية: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp) 
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme)
 
 ## dotnet framework
 - الرابط: [dotnet-framework](https://github.com/AbdelKarimCI/dotnet-framework)

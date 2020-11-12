@@ -100,16 +100,17 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## dotnet core
 - Lien : [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
-- Commits : 6 (2016-2019)
-- Dernier commit : *2019-12-09 - Migration vers .NET Core 3.1* (API ASP.NET Core 3.1 generic host, endpoint routing, EF Core 3.1 async, validation DataAnnotations).
+- Commits : 6 (2016-2020)
+- Dernier commit : *2020-11-11 - Migration vers .NET 5.0* (ASP.NET Core 5, ResponseCaching/Compression, EF Core 5  `AsSplitQuery`, C# 9). 
 - Historique recent :
+  - 2020-11-11 | Migration vers .Net 5.0 (compression HTTP, EF Core 5  `AsSplitQuery`, C# 9) 
   - 2019-12-09 | Migration vers .Net Core 3.1 (generic host, endpoints, EF Core 3.1 async)
   - 2018-12-21 | Migration vers .Net Core 2.2
   - 2018-06-13 | Migration vers .Net Core 2.1
   - 2017-08-30 | Migration vers .Net Core 2.0
   - 2016-12-01 | Migration vers .Net Core 1.1
   - 2016-08-02 | Facturation .Net Core 1.0
-- Docs/API : [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp) 
+- Docs/API : [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## dotnet framework
 - Lien : [dotnet framework](https://github.com/AbdelKarimCI/dotnet-framework)
@@ -222,3 +223,4 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2016-11-15 | Migration vers Vue 2
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
