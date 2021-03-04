@@ -88,16 +88,18 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## clean architecture
 - Lien : [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
-- Commits : 5 (2018-2019)
-- Dernier commit : *2019-11-28 - Ardalis Clean Architecture .NET Core 3.0* (`ApplicationCore`, `Infrastructure`, `Web`, netstandard2.1/netcoreapp3.0, EF Core 3.0, Generic Host, `/health`).
-- Points cles : ApplicationCore autonome, Infrastructure EF Core 3.0, Web ASP.NET Core 3.0 Generic Host + `/health`, fichier HTTP `Web.http`.
+- Commits : 6 (2018-2021)
+- Dernier commit : *2021-03-03 - Ardalis Clean Architecture .NET Core 3.1* (SharedKernel/Core/Infrastructure/Web, Autofac + `DefaultInfrastructureModule`, Ardalis.GuardClauses/Result/Specification, EF Core 3.1, Swagger `/swagger`, liste `/listservices`, health `/health`).
+- Points cles : noyau partage `CleanArchitecture.SharedKernel` pour evenements de domaine et objets valeur, depot generique EF Core 3.1 avec MediatR, configuration Autofac modulaire, API ASP.NET Core 3.1 exposee via Swagger et options SQL Server/SQLite/InMemory.
 - Historique recent :
-  - 2019-11-28 | Migration .NET Core 3.0 (ApplicationCore/Infrastructure/Web, EF Core 3.0, Generic Host, health checks)
-  - 2019-08-28 | Upgrade .NET Core 2.2 (ApplicationCore renommé, EF Core 2.2.6, health checks)
-  - 2018-12-04 | Ardalis Clean Architecture (fusion dans `CleanArchitecture.Core`, renommage Infrastructure/Web, injection unifiee)
+  - 2021-03-03 | Ardalis Clean Architecture .NET Core 3.1 (SharedKernel, Autofac, packages Ardalis, Swagger, SQL Server/SQLite/InMemory)
+  - 2019-11-28 | Ardalis Clean Architecture .NET Core 3.0 (ApplicationCore/Infrastructure/Web, Generic Host, `/health`)
+  - 2019-08-28 | Ardalis Clean Architecture .NET Core 2.2 (renommage ApplicationCore, EF Core 2.2.6, endpoint `/health`)
+  - 2018-12-04 | Ardalis Clean Architecture (fusion Core/Infrastructure/Web, DI centralisee)
   - 2018-11-27 | Clean Architecture .NET Core 2.1 (solution `CleanArchitecture.sln`, separation Entities/UseCases/InterfaceAdapters/Frameworks, README/History mis a jour)
   - 2018-11-28 | Architecture Onion .NET Core 2.1 (renommage `CleanArchitecture.Onion.*`, EF Core 2.1.4, documentation, CRUD complet)
   - 2018-11-11 | Architecture hexagonale .NET Core 2.1 (Ports & Adapters, EF Core InMemory/SQL Server, API ASP.NET Core `[ApiController]`)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme)
 
 ## dotnet core
 - Lien : [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)

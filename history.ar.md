@@ -83,20 +83,18 @@
 
 ## clean architecture
 - الرابط: [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
-- عدد الالتزامات: 5 (2018-2019)
-- آخر التزام: *2019-11-28 - Ardalis Clean Architecture على .NET Core 3.0* (`ApplicationCore`, `Infrastructure`, `Web`, netstandard2.1/netcoreapp3.0, EF Core 3.0، Generic Host، `/health`).
-- أبرز الملامح: إعادة تنظيم ApplicationCore للمجال والمنافذ، مهايئات EF Core 3.0 ضمن البنية التحتية، واجهة ASP.NET Core 3.0 مع Generic Host ونقطة `/health`، ملف الطلبات `Web.http`.
+- عدد الالتزامات: 6 (2018-2021)
+- آخر التزام: *2021-03-03 - Ardalis Clean Architecture على .NET Core 3.1* (SharedKernel/Core/Infrastructure/Web، Autofac +  `DefaultInfrastructureModule`، حزم Ardalis.GuardClauses/Result/Specification، EF Core 3.1، Swagger `/swagger`، قائمة `/listservices`، فحوص `/health`). 
+- أبرز الملامح: نواة مشتركة  `CleanArchitecture.SharedKernel` لأحداث النطاق وقيم الكائنات، مستودع EF Core 3.1 عام مع MediatR، تهيئة Autofac معيارية، API ASP.NET Core 3.1 مكشوفة عبر Swagger وبدائل SQL Server/SQLite/InMemory. 
 - السجل الحديث:
-  - 2019-11-28 | إعادة البناء على .NET Core 3.0 (ApplicationCore/Infrastructure/Web، EF Core 3.0، Generic Host، فحوص `/health`)
-  - 2019-08-28 | ترقية إلى .NET Core 2.2 (إعادة تسمية ApplicationCore، تحديث EF Core 2.2.6، إضافة `/health`)
-  - 2018-12-04 | دمج Ardalis Clean Architecture (دمج المجال وحالات الاستخدام في Core، إعادة تسمية Infrastructure/Web، تحديث الوثائق)
-  - 2018-11-28 | بنية Onion على .NET Core 2.1 (إعادة تسمية `CleanArchitecture.Onion.*`، EF Core 2.1.4، تغطية CRUD)
-  - 2018-11-11 | بنية سداسية على .NET Core 2.1 (Ports & Adapters، EF Core InMemory/SQL Server، ASP.NET Core `[ApiController]`)
-- المستندات / الواجهة البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme)
-  - 2018-11-27 | Clean Architecture على .NET Core 2.1 (حل `CleanArchitecture.sln`، تقسيم Entities/UseCases/InterfaceAdapters/Frameworks، تحديث README/History)
-  - 2018-11-28 | بنية Onion على .NET Core 2.1 (إعادة تسمية `CleanArchitecture.Onion.*`، EF Core 2.1.4، تغطية CRUD)
-  - 2018-11-11 | بنية سداسية على .NET Core 2.1 (منافذ ومهايئات، EF Core InMemory/SQL Server، ASP.NET Core `[ApiController]`)
-- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme)
+  - 2021-03-03 | Ardalis Clean Architecture .NET Core 3.1 (SharedKernel، Autofac، حزم Ardalis، Swagger، خياري SQL Server/SQLite/InMemory)
+  - 2019-11-28 | Ardalis Clean Architecture .NET Core 3.0 (ApplicationCore/Infrastructure/Web، Generic Host،  `/health`) 
+  - 2019-08-28 | Ardalis Clean Architecture .NET Core 2.2 (إعادة تسمية ApplicationCore، EF Core 2.2.6، نقطة  `/health`) 
+  - 2018-12-04 | Ardalis Clean Architecture (دمج Core/Infrastructure/Web، حقن تبعية مركزي)
+  - 2018-11-27 | Clean Architecture .NET Core 2.1 (حل  `CleanArchitecture.sln`، فصل Entities/UseCases/InterfaceAdapters/Frameworks، تحديث README/History) 
+  - 2018-11-28 | بنية Onion على .NET Core 2.1 (إعادة تسمية  `CleanArchitecture.Onion.*`، EF Core 2.1.4، توثيق، CRUD كامل) 
+  - 2018-11-11 | بنية سداسية على .NET Core 2.1 (Ports & Adapters، EF Core InMemory/SQL Server، ASP.NET Core  `[ApiController]`) 
+- المستندات / الواجهات البرمجية: [ ![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme) 
 
 ## dotnet core
 - الرابط: [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
