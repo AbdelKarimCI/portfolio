@@ -120,9 +120,10 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## java
 - Link: [java](https://github.com/AbdelKarimCI/java)
-- Commits: 6 (2014-2020)
-- Latest commit: *2020-09-16 - Upgrade to Java 15* (final switch expressions, text blocks, records preview, sealed interface, pattern matching instanceof).
+- Commits: 7 (2014-2021)
+- Latest commit: *2021-03-16 - Upgrade to Java 16* (final switch expressions, text blocks, records, sealed interface preview, pattern matching instanceof).
 - Recent history:
+  - 2021-03-16 | Upgrade to Java 16 (switch expressions final, text blocks, records, sealed interface preview)
   - 2020-09-16 | Upgrade to Java 15 (switch expressions final, text blocks, records preview, sealed interface)
   - 2020-03-24 | Upgrade to Java 14 (switch expressions final, text blocks preview, records, pattern matching)
   - 2019-09-20 | Upgrade to Java 13 (switch expressions preview, text blocks)
@@ -130,7 +131,7 @@ This portfolio lists every active repository and highlights recent activity.
   - 2018-10-18 | Upgrade to Java 11 (var, List.copyOf)
   - 2018-04-30 | Upgrade to Java 10 (var, List.copyOf)
   - 2017-09-26 | Java 9 suite (List.of, Optional.ifPresentOrElse)
-- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## kotlin
 - Link: [kotlin](https://github.com/AbdelKarimCI/kotlin)
