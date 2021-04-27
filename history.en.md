@@ -111,10 +111,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## flutter
 - Link: [flutter](https://github.com/AbdelKarimCI/flutter)
-- Commits: 1 (2019)
-- Latest commit: *2019-01-04 - Flutter billing solution bootstrap* (clients, products, invoices, details, sample data fr/en/ar).
-- Highlights: Flutter 1.0 (Jan 2019), ChangeNotifier + InheritedNotifier, multi-tab Material UI, tax computation, offline sample set.
+- Commits: 2 (2019-2021)
+- Latest commit: *2021-04-26 - Flutter 2.0 upgrade* (Dart null safety, ColorScheme theming, ScaffoldMessenger, refreshed invoice editor).
+- Highlights: Flutter 2.0, null-safe models/services, ColorScheme driven theme, ScaffoldMessenger and modern form experience.
 - Recent history:
+  - 2021-04-26 | Flutter 2.0 migration (null safety, theming refresh, invoice editor improvements)
   - 2019-01-04 | Initial release of the cross-platform Flutter billing app
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
 

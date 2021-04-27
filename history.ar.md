@@ -121,12 +121,13 @@
 
 ## flutter
 - الرابط: [flutter](https://github.com/AbdelKarimCI/flutter)
-- عدد الالتزامات: 1 (2019)
-- آخر التزام: *2019-01-04 - إطلاق حل الفوترة على Flutter* (عملاء ومنتجات وفواتير، بيانات نموذجية fr/en/ar).
-- أبرز الملامح: Flutter 1.0 (يناير 2019)، استخدام ChangeNotifier وInheritedNotifier، واجهة Material متعددة الألسنة، حساب الضرائب، مجموعة بيانات للعمل دون اتصال.
+- عدد الإيداعات: 2 (2019-2021)
+- آخر إيداع: *2021-04-26 - ترقية Flutter 2.0* (تفعيل null safety، تحسين ColorScheme، استخدام ScaffoldMessenger، تحديث محرر الفواتير).
+- النقاط البارزة: Flutter 2.0، نماذج وخدمات null safety، تهيئة ألوان ColorScheme، إشعارات ScaffoldMessenger، تجربة تحرير محسّنة.
 - السجل الحديث:
-  - 2019-01-04 | الإصدار الأول لتطبيق الفوترة متعدد المنصات باستخدام Flutter
-- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
+  - 2021-04-26 | ترقية Flutter 2.0 (null safety، تهيئة حديثة، تحسينات في واجهة التحرير)
+  - 2019-01-04 | إنشاء تطبيق Flutter للفوترة بواجهة متعددة الألسنة
+- المستندات / الواجهة البرمجية: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
 
 ## java
 - الرابط: [java](https://github.com/AbdelKarimCI/java)

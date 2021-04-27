@@ -128,10 +128,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## flutter
 - Lien : [flutter](https://github.com/AbdelKarimCI/flutter)
-- Commits : 1 (2019)
-- Dernier commit : *2019-01-04 - Solution de facturation Flutter multi-onglets* (clients, produits, factures, détails, données d'exemple fr/en/ar).
-- Points cles : Flutter 1.0 (janvier 2019), ChangeNotifier + InheritedNotifier, formulaires dynamiques, calcul TVA et données locales.
+- Commits : 2 (2019-2021)
+- Dernier commit : *2021-04-26 - Migration Flutter 2.0* (null safety, ColorScheme, ScaffoldMessenger, edition de factures modernisee).
+- Points cles : Flutter 2.0 (null safety), theming ColorScheme, ScaffoldMessenger, formulaire d edition revisite.
 - Historique recent :
+  - 2021-04-26 | Migration Flutter 2.0 (null safety, theming modernise, formulaire responsive)
   - 2019-01-04 | Initialisation de la solution de facturation Flutter (multi-onglets mobile)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
 
