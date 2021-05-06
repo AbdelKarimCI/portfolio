@@ -182,10 +182,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## swift
 - Link: [swift](https://github.com/AbdelKarimCI/swift)
-- Commits: 9 (2015-2020)
-- Latest commit: *2020-09-17 - Upgrade to Swift 5.3* (SWIFT_VERSION 5.3, SwiftPM CLI, environment-driven configuration).
-- Recent history: 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
-  - 2020-09-17 | Upgrade to Swift 5.3 (SwiftPM CLI, environment overrides, Xcode 12)
+- Commits: 10 (2015-2021)
+- Latest commit: *2021-05-05 - Upgrade to Swift 5.4* (SWIFT_VERSION 5.4, SwiftPM CLI, environment-driven configuration).
+- Recent history: 2021-05-05 | 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
+  - 2021-05-05 | Upgrade to Swift 5.4 (SwiftPM CLI, environment config, Xcode 12.5)
+  - 2020-09-17 | Upgrade to Swift 5.3 (SwiftPM CLI, environment config, Xcode 12)
   - 2020-05-19 | Upgrade to Swift 5.2 (`callAsFunction` dispatcher, wrappers v5.2, Xcode 11.4+)
   - 2019-09-23 | Upgrade to Swift 5.1 (property wrappers, Xcode 11, UIActivityIndicatorView .medium)
   - 2019-04-02 | Upgrade to Swift 5.0 (Result, ISO 8601 decoder)

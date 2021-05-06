@@ -190,9 +190,10 @@
 
 ## swift
 - الرابط: [swift](https://github.com/AbdelKarimCI/swift)
-- عدد الالتزامات: 9 (2015-2020)
-- آخر التزام: *2020-09-17 - الترقية إلى Swift 5.3* (SWIFT_VERSION 5.3، SwiftPM CLI، تحسين أغلفة الخصائص).
-- السجل الحديث: 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
+- عدد الالتزامات: 10 (2015-2021)
+- آخر التزام: *2021-05-05 - الترقية إلى Swift 5.4* (SWIFT_VERSION=5.4، CLI SwiftPM متعدد المنصات، تهيئة بيئات التشغيل).
+- السجل الحديث: 2021-05-05 | 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27 | 2015-07-29.
+  - 2021-05-05 | الترقية إلى Swift 5.4 (CLI SwiftPM متعدد المنصات، إعداد ApiConfiguration للبيئة/الحزمة، Xcode 12.5)
   - 2020-09-17 | الترقية إلى Swift 5.3 (SwiftPM CLI، أغلفة خصائص 5.3، Xcode 12)
   - 2020-05-19 | الترقية إلى Swift 5.2 (Dispatcher callAsFunction، أغلفة خصائص 5.2، Xcode 11.4+)
   - 2019-09-23 | الترقية إلى Swift 5.1 (غلافات خصائص، Xcode 11، UIActivityIndicatorView.medium)
@@ -209,4 +210,5 @@
 - عدد الالتزامات: 5 (2015-2020)
 - أحدث التزام: *2020-10-15 - ترقية إلى Vue 3.0 "One Piece"* (Composition API، Vue Router 4 rc، تنقل Bootstrap مخصص).
 - السجل الحديث: 2020-10-15 | 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
+- التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)

@@ -18,7 +18,7 @@
 - **ios** : facturation iOS 14 (SwiftUI 2, AppStorage/SceneStorage, LazyVGrid, ColorPicker, Combine) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme)
 - **php** : stack Laravel 8.0 / PHP >= 7.3 (RateLimiter dynamique, secret de maintenance, Bus::batch, client HTTP Guzzle 7, Mix 5) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme)
 - **react** : client React 0.13 -> 17.0 (Router DOM 5.2, nouveau transform JSX 2020, superagent, webpack 4.44) [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
-- **swift** : client iOS Swift 1.2 -> 5.3 ( `Codable`, `JSONDecoder`, `Result`, `URLSession`, wrappers 5.3 + dispatcher callAsFunction + CLI SwiftPM) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) 
+- **swift** : client iOS Swift 1.2 -> 5.4 ( `Codable`, `JSONDecoder`, `Result`, `URLSession`, wrappers 5.4 + dispatcher callAsFunction + CLI SwiftPM) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) 
 - **vue** : front Vue 1.x -> 3.0 (Vue Router 4.0.0-rc.3, Axios 0.18, Composition API + store reactif partage) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 
 ## English
@@ -39,7 +39,7 @@
 - **ios**: iOS 14 billing app (SwiftUI 2, AppStorage/SceneStorage, LazyVGrid, ColorPicker, Combine) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme)
 - **php**: Laravel 8.0 stack (PHP >= 7.3, RateLimiter profiles, maintenance secret, Bus::batch, Guzzle 7 HTTP client, Mix 5) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme)
 - **react**: React SPA 0.13 -> 17.0 (Router DOM 5.2, automatic JSX transform, webpack 4.44, superagent) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
-- **swift**: iOS Swift client 1.2 -> 5.3 ( `Codable`, `JSONDecoder`, `Result`, 5.3 property wrappers + callAsFunction dispatcher + SwiftPM CLI, Bearer) [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) 
+- **swift**: iOS Swift client 1.2 -> 5.4 ( `Codable`, `JSONDecoder`, `Result`, 5.4 property wrappers + callAsFunction dispatcher + SwiftPM CLI, Bearer) [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) 
 - **vue**: Vue 1.x -> 3.0 front-end (Vue Router 4.0.0-rc.3, Axios 0.18, shared Composition API store) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 
 ## العربية
@@ -60,5 +60,5 @@
 - **ios**: تطبيق فوترة iOS 14 (SwiftUI 2، AppStorage/SceneStorage، LazyVGrid، ColorPicker، Combine) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme) 
 - **php**: منصة Laravel 8.0 / PHP >= 7.3 (محدد حصص RateLimiter ديناميكي، سر للصيانة، دفعات Bus::batch، عميل HTTP Guzzle 7، Mix 5) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme) 
 - **react**: واجهة React 0.13 -> 17.0 (Router DOM 5.2، تحويل JSX تلقائي 2020، webpack 4.44، superagent) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme) 
-- **swift**: عميل iOS Swift 1.2 -> 5.3 (Codable، JSONDecoder، Result، أغلفة خصائص 5.3، Dispatcher callAsFunction، SwiftPM CLI، Bearer) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) 
+- **swift**: عميل iOS Swift 1.2 -> 5.4 (Codable، JSONDecoder، Result، أغلفة خصائص 5.3، Dispatcher callAsFunction، SwiftPM CLI، Bearer) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) 
 - **vue**: واجهة Vue 1.x -> 3.0 (Vue Router 4.0.0-rc.3، Axios 0.18، تخزين Composition API مشترك) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
