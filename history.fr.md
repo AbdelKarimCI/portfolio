@@ -153,9 +153,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## kotlin
 - Lien : [kotlin](https://github.com/AbdelKarimCI/kotlin)
-- Commits : 4 (2016-2020)
-- Dernier commit : *2020-09-08 - Migration Kotlin 1.4.0* (AndroidX, ViewBinding, lifecycleScope, coroutines 1.3.9).
+- Commits : 5 (2016-2021)
+- Dernier commit : *2021-05-13 - Migration Kotlin 1.5.10* (AGP 4.2.1, AndroidX 2021, coroutines 1.5, value class `JsonString`).
 - Historique recent :
+  - 2021-05-13 | Migration vers Kotlin 1.5.10
   - 2020-09-08 | Migration vers Kotlin 1.4.0
   - 2018-09-05 | Migration vers Kotlin 1.2.70
   - 2017-11-30 | Migration vers Kotlin 1.2

@@ -136,9 +136,10 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## kotlin
 - Link: [kotlin](https://github.com/AbdelKarimCI/kotlin)
-- Commits: 4 (2016-2020)
-- Latest commit: *2020-09-08 - Kotlin 1.4.0 upgrade* (AndroidX, ViewBinding, lifecycleScope, coroutines 1.3.9).
+- Commits: 5 (2016-2021)
+- Latest commit: *2021-05-13 - Kotlin 1.5.10 upgrade* (AGP 4.2.1, 2021 AndroidX, coroutines 1.5, `JsonString` value class).
 - Recent history:
+  - 2021-05-13 | Kotlin 1.5.10 upgrade
   - 2020-09-08 | Kotlin 1.4.0 upgrade
   - 2018-09-05 | Kotlin 1.2.70 upgrade
   - 2017-11-30 | Kotlin 1.2 upgrade
