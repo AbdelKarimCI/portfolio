@@ -26,10 +26,11 @@
 
 ## angular
 - الرابط: [angular](https://github.com/AbdelKarimCI/angular)
-- عدد الالتزامات: 10 (2014-2020)
-- آخر التزام: *2020-11-26 - الترقية إلى Angular 11* (CLI 11.0.4، TypeScript 4.0.5، RxJS 6.6.3، محرك Ivy، وحدة ES2020).
-- أبرز الملامح: خدمات HttpClient، معاملات RxJS 6.6.3 القابلة للوصل، Ivy، التحميل التفاضلي ES2015/ES5، وحدة ES2020، Karma 5.1، Protractor 7،  `karma-coverage`، HMR CLI 11. 
+- عدد الالتزامات: 11 (2014-2021)
+- آخر التزام: *2021-06-07 - الترقية إلى Angular 12* (CLI 12.0.4، TypeScript 4.2.4، RxJS 6.6.7، محرك Ivy، وحدة ES2020).
+- أبرز الملامح: خدمات HttpClient، معاملات RxJS 6.6.7 القابلة للوصل، Ivy، التحميل التفاضلي ES2015/ES5، وحدة ES2020، Karma 6.3، Protractor 7،  `karma-coverage`، HMR CLI 12 / esbuild. 
 - السجل الحديث:
+  - 2021-06-07 | الترقية إلى Angular 12
   - 2020-11-26 | الترقية إلى Angular 11
   - 2020-08-07 | الترقية إلى Angular 10
   - 2020-02-18 | الترقية إلى Angular 9
@@ -211,6 +212,7 @@
 - عدد الالتزامات: 5 (2015-2020)
 - أحدث التزام: *2020-10-15 - ترقية إلى Vue 3.0 "One Piece"* (Composition API، Vue Router 4 rc، تنقل Bootstrap مخصص).
 - السجل الحديث: 2020-10-15 | 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
+- التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)

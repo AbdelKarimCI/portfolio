@@ -32,10 +32,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## angular
 - Lien : [angular](https://github.com/AbdelKarimCI/angular)
-- Commits : 10 (2014-2020)
-- Dernier commit : *2020-11-26 - Migration vers Angular 11* (CLI 11.0.4, TypeScript 4.0.5, RxJS 6.6.3, Ivy, module ES2020).
-- Points cles : services HttpClient, RxJS 6.6.3 pipeable operators, Ivy, differential loading ES2015/ES5, module ES2020, Karma 5.1, Protractor 7, `karma-coverage`, HMR CLI 11.
+- Commits : 11 (2014-2021)
+- Dernier commit : *2021-06-07 - Migration vers Angular 12* (CLI 12.0.4, TypeScript 4.2.4, RxJS 6.6.7, Ivy, module ES2020).
+- Points cles : services HttpClient, RxJS 6.6.7 pipeable operators, Ivy, differential loading ES2015/ES5, module ES2020, Karma 6.3, Protractor 7, `karma-coverage`, HMR CLI 12 / esbuild.
 - Historique récent :
+  - 2021-06-07 | Migration vers Angular 12
   - 2020-11-26 | Migration vers Angular 11
   - 2020-08-07 | Migration vers Angular 10
   - 2020-02-18 | Migration vers Angular 9
@@ -230,4 +231,3 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2016-11-15 | Migration vers Vue 2
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-

@@ -26,10 +26,10 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## angular
 - Link: [angular](https://github.com/AbdelKarimCI/angular)
-- Commits: 10 (2014-2020)
-- Latest commit: *2020-11-26 - Upgrade to Angular 11* (CLI 11.0.4, TypeScript 4.0.5, RxJS 6.6.3, Ivy, ES2020 module output).
-- Highlights: HttpClient services, RxJS 6.6.3 pipeable operators, Ivy, differential loading (ES2015/ES5), ES2020 modules, Karma 5.1, Protractor 7, `karma-coverage`, CLI 11 HMR.
-- Recent history: 2020-11-26 | 2020-08-07 | 2020-02-18 | 2019-06-06 | 2018-10-25 | 2018-05-30 | 2017-11-28 | 2017-04-05.
+- Commits: 11 (2014-2021)
+- Latest commit: *2021-06-07 - Upgrade to Angular 12* (CLI 12.0.4, TypeScript 4.2.4, RxJS 6.6.7, Ivy, ES2020 module output).
+- Highlights: HttpClient services, RxJS 6.6.7 pipeable operators, Ivy, differential loading (ES2015/ES5), ES2020 modules, Karma 6.3, Protractor 7, `karma-coverage`, CLI 12 HMR/esbuild.
+- Recent history: 2021-06-07 | 2020-11-26 | 2020-08-07 | 2020-02-18 | 2019-06-06 | 2018-10-25 | 2018-05-30 | 2017-11-28 | 2017-04-05.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## aspnetboilerplate
