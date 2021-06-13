@@ -71,6 +71,15 @@
   - 2016-12-01 | الإصدار الأول ASP.NET Core 1.1
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## c
+- الرابط: [c](https://github.com/AbdelKarimCI/c)
+- عدد الالتزامات: 1 (2021)
+- آخر تحديث: *2021-06-13 - مجموعة فوترة C17 متعددة التطبيقات* (تطبيق سطر أوامر، واجهة سطح مكتب Win32، خادم HTTP مع API JSON).
+- أبرز الميزات: نواة مشتركة `billing-core` (محاذاة للذاكرة، بيانات تجريبية)، استعراض قدرات C17 (`static_assert`, `alignas`)، أمثلة Console / Win32 / خادم HTTP).
+- السجل الحديث:
+  - 2021-06-13 | الإصدار الأول (تطبيق Console، سطح مكتب Win32، خادم HTTP + API JSON)
+- المستندات / الدلائل: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/c#readme)
+
 ## blazor
 - الرابط: [blazor](https://github.com/AbdelKarimCI/blazor)
 - عدد الالتزامات: 3 (2019-2020)

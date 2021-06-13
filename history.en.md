@@ -61,6 +61,15 @@ This portfolio lists every active repository and highlights recent activity.
   - 2018-09-04 | .NET Core 2.1 & 2018 Azure services
   - 2016-12-01 | Initial ASP.NET Core 1.1 solution
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+## c
+- Link: [c](https://github.com/AbdelKarimCI/c)
+- Commits: 1 (2021)
+- Latest commit: *2021-06-13 - C17 multi-application billing suite* (console app, Win32 desktop UI, HTTP server + JSON API, shared core).
+- Highlights: shared `billing-core` module (aligned allocations, demo data), portable C17 helpers, Win32 desktop rendering, sockets-based web/API demo.
+- Recent history:
+  - 2021-06-13 | First release (console, Win32 desktop, HTTP server + JSON API)
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/c#readme)
+
 ## blazor
 - Link: [blazor](https://github.com/AbdelKarimCI/blazor)
 - Commits: 3 (2019-2020)

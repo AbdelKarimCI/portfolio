@@ -76,6 +76,16 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2018-09-04 | Migration .NET Core 2.1 & SDK Azure 2018
   - 2016-12-01 | Premiere version ASP.NET Core 1.1
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+## c
+- Lien : [c](https://github.com/AbdelKarimCI/c)
+- Commits : 1 (2021)
+- Dernier commit : *2021-06-13 - Suite C17 multi-applications* (console interactive, bureau Win32, serveur HTTP + API JSON, noyau partage `billing-core`).
+- Points cles : mise en avant de C17 (static_assert, alignas, allocation alignee), partage du module `billing-core`, donnees de demonstration clients/produits/factures, exemples console/Win32/serveur HTTP.
+- Historique recent :
+  - 2021-06-13 | Premiere version C17 (console, desktop Win32, serveur HTTP + API JSON)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/c#readme)
+
 ## blazor
 - Lien : [blazor](https://github.com/AbdelKarimCI/blazor)
 - Commits : 3 (2019-2020)
