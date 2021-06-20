@@ -80,6 +80,15 @@
   - 2021-06-13 | الإصدار الأول (تطبيق Console، سطح مكتب Win32، خادم HTTP + API JSON)
 - المستندات / الدلائل: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/c#readme)
 
+## cpp
+- الرابط: [cpp](https://github.com/AbdelKarimCI/cpp)
+- عدد الالتزامات: 1 (2021)
+- آخر تحديث: *2021-06-20 - حزمة فوترة C++20 متعددة المنصات* (`invoice_core`، تطبيق طرفية تفاعلي، REST Boost.Beast، لوحة ويب HTML، عميل Qt Widgets، اختبارات وحدات).
+- أبرز الميزات: مفاهيم C++20 (concepts)، `std::ranges` / `std::format` / `std::jthread`، Boost.Asio وBeast 1.74، واجهة Qt Widgets 5.12 الاختيارية، إعداد CMake معياري.
+- السجل الحديث:
+  - 2021-06-20 | الإصدار الأول C++20 (تطبيق طرفية، REST API، لوحة HTML، سطح مكتب Qt، اختبارات)
+- التوثيق / الواجهات: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/cpp#readme)
+
 ## blazor
 - الرابط: [blazor](https://github.com/AbdelKarimCI/blazor)
 - عدد الالتزامات: 3 (2019-2020)

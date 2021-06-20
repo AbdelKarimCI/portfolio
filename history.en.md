@@ -70,6 +70,15 @@ This portfolio lists every active repository and highlights recent activity.
   - 2021-06-13 | First release (console, Win32 desktop, HTTP server + JSON API)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/c#readme)
 
+## cpp
+- Link: [cpp](https://github.com/AbdelKarimCI/cpp)
+- Commits: 1 (2021)
+- Latest commit: *2021-06-20 - Cross-platform C++20 billing stack* (`invoice_core` library, interactive console, Boost.Beast REST API, HTML dashboard server, Qt Widgets desktop, unit tests).
+- Highlights: C++20 concepts/ranges/format/jthread, Boost.Asio & Beast 1.74 networking, modular CMake build, deterministic sample data, optional Qt 5.12 desktop UI.
+- Recent history:
+  - 2021-06-20 | Initial C++20 release (console, REST API, HTML dashboard, Qt desktop, tests)
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/cpp#readme)
+
 ## blazor
 - Link: [blazor](https://github.com/AbdelKarimCI/blazor)
 - Commits: 3 (2019-2020)
