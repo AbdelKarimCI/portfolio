@@ -79,6 +79,15 @@ This portfolio lists every active repository and highlights recent activity.
   - 2021-06-20 | Initial C++20 release (console, REST API, HTML dashboard, Qt desktop, tests)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/cpp#readme)
 
+## cobol
+- Link: [cobol](https://github.com/AbdelKarimCI/cobol)
+- Commits: 1 (2021-06-27)
+- Last commit: *2021-06-27 - Multi-application COBOL billing suite* (OO repository class, SCREEN SECTION desktop, CGI web portal, REST JSON handler, batch totals).
+- Highlights: OO `BILLING-REPOSITORY`, `JSON GENERATE`, console/desktop/CGI/REST/batch flows, sample data in `data/`.
+- Recent history:
+  - 2021-06-27 | Initial release (COBOL 2014 OO console, SCREEN SECTION desktop, CGI web, REST JSON API, batch report)
+- Docs: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/cobol#readme)
+
 ## blazor
 - Link: [blazor](https://github.com/AbdelKarimCI/blazor)
 - Commits: 3 (2019-2020)

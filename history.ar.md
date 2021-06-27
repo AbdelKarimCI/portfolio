@@ -89,6 +89,15 @@
   - 2021-06-20 | الإصدار الأول C++20 (تطبيق طرفية، REST API، لوحة HTML، سطح مكتب Qt، اختبارات)
 - التوثيق / الواجهات: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/cpp#readme)
 
+## cobol
+- الرابط: [cobol](https://github.com/AbdelKarimCI/cobol)
+- عدد الالتزامات: 1 (2021-06-27)
+- آخر التغييرات: *2021-06-27 - حزمة فوترة COBOL متعددة التطبيقات* (مستودع كائني، شاشة SCREEN SECTION مكتبية، بوابة CGI، خدمة REST JSON، دفعات).
+- أبرز المزايا: الفئة الكائنية BILLING-REPOSITORY، تعليمات JSON GENERATE، تطبيقات سطر أوامر/سطح مكتب/CGI/REST/دفعات، بيانات تجريبية في data/.
+- أحدث التحديثات:
+  - 2021-06-27 | الإصدار الأول (COBOL 2014 مع واجهة سطر أوامر، شاشة SCREEN SECTION لسطح المكتب، CGI، REST JSON، تقرير دفعات)
+- المستندات: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/cobol#readme)
+
 ## blazor
 - الرابط: [blazor](https://github.com/AbdelKarimCI/blazor)
 - عدد الالتزامات: 3 (2019-2020)
