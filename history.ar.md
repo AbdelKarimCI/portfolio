@@ -157,6 +157,15 @@
   - 2019-01-04 | إنشاء تطبيق Flutter للفوترة بواجهة متعددة الألسنة
 - المستندات / الواجهة البرمجية: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
 
+## fsharp
+- الرابط : [fsharp](https://github.com/AbdelKarimCI/fsharp)
+- عدد الالتزامات : 1 (2021)
+- آخر التزامات : *2021-07-03 - حزمة فوترة F# 5 / .NET 5* (مكتبة مجال مشتركة، تطبيق سطر أوامر، واجهة REST، ويب MVC، سطح مكتب WPF).
+- أبرز الميزات : حل متعدد التطبيقات بلغة F# يغطي العملاء والمنتجات والفواتير على .NET 5.
+- السجل الحديث :
+  - 2021-07-03 | إنشاء Billing.Core، وتطبيق سطر الأوامر، وواجهة ASP.NET Core MVC، وواجهة REST، وتطبيق WPF
+- الوثائق / الواجهة : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/fsharp#readme)
+
 ## java
 - الرابط: [java](https://github.com/AbdelKarimCI/java)
 - عدد الالتزامات: 7 (2014-2021)

@@ -146,6 +146,15 @@ This portfolio lists every active repository and highlights recent activity.
   - 2019-01-04 | Initial release of the cross-platform Flutter billing app
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
 
+## fsharp
+- Link: [fsharp](https://github.com/AbdelKarimCI/fsharp)
+- Commits: 1 (2021)
+- Last commit: *2021-07-03 - F# 5 / .NET 5 billing suite* (shared domain library, console, REST API, MVC web, WPF desktop).
+- Highlights: multi-application F# solution sharing the billing domain (clients, products, invoices) on .NET 5.
+- Recent history:
+  - 2021-07-03 | Bootstrapped Billing.Core, console UI, ASP.NET Core MVC dashboard, REST API, WPF desktop
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/fsharp#readme)
+
 ## java
 - Link: [java](https://github.com/AbdelKarimCI/java)
 - Commits: 7 (2014-2021)

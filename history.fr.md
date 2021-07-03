@@ -165,6 +165,15 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2019-01-04 | Initialisation de la solution de facturation Flutter (multi-onglets mobile)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
 
+## fsharp
+- Lien : [fsharp](https://github.com/AbdelKarimCI/fsharp)
+- Commits : 1 (2021)
+- Dernier commit : *2021-07-03 - Suite de facturation F# 5 / .NET 5* (bibliotheque de domaine, console, API REST, web MVC, bureau WPF).
+- Points cles : solution multi-applications F# partageant le meme domaine (clients, produits, factures) sur .NET 5.
+- Historique recent :
+  - 2021-07-03 | Creation du socle (Billing.Core, Console, Web MVC, API REST, Desktop WPF)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/fsharp#readme)
+
 ## java
 - Lien : [java](https://github.com/AbdelKarimCI/java)
 - Commits : 7 (2014-2021)
