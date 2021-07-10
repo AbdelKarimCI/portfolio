@@ -166,6 +166,15 @@
   - 2021-07-03 | إنشاء Billing.Core، وتطبيق سطر الأوامر، وواجهة ASP.NET Core MVC، وواجهة REST، وتطبيق WPF
 - الوثائق / الواجهة : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/fsharp#readme)
 
+## go
+- الرابط: [go](https://github.com/AbdelKarimCI/go)
+- عدد الالتزامات: 1 (2021)
+- أحدث التزام: *2021-07-10 - منصة فوترة Go 1.16 متعددة التطبيقات* (تطبيق سطر أوامر، واجهة net/http REST، لوحة ويب بقوالب مضمنة، تطبيق سطح مكتب Fyne).
+- أبرز النقاط: نطاق مشترك billing، خدمة آمنة للخيوط، استخدام embed للقوالب، عميل Fyne 2.0.3، اختبار وحدات.
+- السجل الحديث:
+  - 2021-07-10 | إنشاء النطاق والتطبيقات (console/API/web/desktop) وتحديث الوثائق متعددة اللغات
+  - الوثائق/الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/go#readme)
+
 ## java
 - الرابط: [java](https://github.com/AbdelKarimCI/java)
 - عدد الالتزامات: 7 (2014-2021)

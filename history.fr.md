@@ -174,6 +174,15 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2021-07-03 | Creation du socle (Billing.Core, Console, Web MVC, API REST, Desktop WPF)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/fsharp#readme)
 
+## go
+- Lien : [go](https://github.com/AbdelKarimCI/go)
+- Commits : 1 (2021)
+- Dernier commit : *2021-07-10 - Plateforme de facturation multi-applications Go 1.16* (console, API REST, web templates, desktop Fyne).
+- Points cles : domaine `billing` partage, service thread-safe, API `net/http`, templates `embed`, client Fyne 2.0.3, tests unitaires.
+- Historique recent :
+  - 2021-07-10 | Initialisation (console/API/web/desktop) et documentation multilingue
+  - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/go#readme)
+
 ## java
 - Lien : [java](https://github.com/AbdelKarimCI/java)
 - Commits : 7 (2014-2021)
