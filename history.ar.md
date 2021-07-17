@@ -202,6 +202,15 @@
   - 2017-03-24 | الترقية إلى Kotlin 1.1
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## لوا
+- الرابط: [lua](https://github.com/AbdelKarimCI/lua)
+- عدد الالتزامات: 1 (2021)
+- آخر التزام: *2021-07-17 - حزمة فوترة بلغة Lua متعددة التطبيقات* (Lua 5.4، وحدة تحكم، واجهة برمجة تطبيقات LuaSocket، ويب HTML، سطح مكتب IUP، JSON مستقل).
+- أبرز النقاط: خدمة أعمال مشتركة، تخزين داخل الذاكرة، مشفّر JSON مستقل، عروض توضيحية للوحدة التفاعلية/واجهة البرمجة/الويب/سطح المكتب، استخدام `<close>` في Lua 5.4.
+- أحدث السجل:
+  - 2021-07-17 | تهيئة متعددة التطبيقات (وحدة تحكم، REST API عبر LuaSocket، ويب HTML، سطح مكتب IUP، مشفّر JSON مدمج)
+- الوثائق/واجهة البرمجة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/lua#readme)
+
 ## objective-c
 - الرابط: [objective-c](https://github.com/AbdelKarimCI/objective-c)
 - عدد الالتزامات: 2 (2015-2020)

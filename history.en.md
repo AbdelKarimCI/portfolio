@@ -191,6 +191,15 @@ This portfolio lists every active repository and highlights recent activity.
   - 2017-03-24 | Kotlin 1.1 upgrade
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## lua
+- Link: [lua](https://github.com/AbdelKarimCI/lua)
+- Commits: 1 (2021)
+- Latest commit: *2021-07-17 - Lua multi-application billing suite* (Lua 5.4, interactive console, LuaSocket REST API, HTML web server, IUP desktop UI, standalone JSON).
+- Highlights: shared billing service, in-memory store, standalone JSON encoder, console/API/web/desktop demos, Lua 5.4 `<close>` usage.
+- Recent history:
+  - 2021-07-17 | Initial multi-application seed (console, LuaSocket REST API, HTML web server, IUP desktop GUI, embedded JSON encoder)
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/lua#readme)
+
 ## objective-c
 - Link: [objective-c](https://github.com/AbdelKarimCI/objective-c)
 - Commits: 2 (2015-2020)
