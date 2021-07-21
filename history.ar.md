@@ -202,7 +202,7 @@
   - 2017-03-24 | الترقية إلى Kotlin 1.1
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
-## لوا
+## lua
 - الرابط: [lua](https://github.com/AbdelKarimCI/lua)
 - عدد الالتزامات: 1 (2021)
 - آخر التزام: *2021-07-17 - حزمة فوترة بلغة Lua متعددة التطبيقات* (Lua 5.4، وحدة تحكم، واجهة برمجة تطبيقات LuaSocket، ويب HTML، سطح مكتب IUP، JSON مستقل).
@@ -210,6 +210,13 @@
 - أحدث السجل:
   - 2021-07-17 | تهيئة متعددة التطبيقات (وحدة تحكم، REST API عبر LuaSocket، ويب HTML، سطح مكتب IUP، مشفّر JSON مدمج)
 - الوثائق/واجهة البرمجة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/lua#readme)
+
+## nextjs
+- الرابط: [nextjs](https://github.com/AbdelKarimCI/nextjs)
+- النطاق: حزمة Next.js 11 للفوترة (React 17، TypeScript 4.3) تشمل تطبيق الويب، واجهات REST، سطر أوامر ts-node وعميل سطح المكتب Electron 13 لإدارة العميل/المنتج/الفاتورة.
+- أبرز النقاط: صفحات `clients` و`produits` و`factures` و`rapports`، مسارات API كاملة لعمليات CRUD، حساب الإجماليات HT/TVA/TTC، بيانات تجريبية داخلية، سكريبت `billing-cli`، وتدفق `desktop:dev` باستخدام concurrently وwait-on.
+- آخر المستجدات:
+  - 2021-07-21 | إنشاء الواجهة والـ API والبيانات التجريبية مع إضافة الـCLI وغلاف Electron.
 
 ## objective-c
 - الرابط: [objective-c](https://github.com/AbdelKarimCI/objective-c)

@@ -219,6 +219,13 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2021-07-17 | Initialisation multi-applications (console, API REST LuaSocket, web HTML, desktop IUP, encodeur JSON embarque)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/lua#readme)
 
+## nextjs
+- Lien : [nextjs](https://github.com/AbdelKarimCI/nextjs)
+- Périmètre : suite Next.js 11 (React 17, TypeScript 4.3) couvrant applicatif web, API REST, CLI `ts-node` et client desktop Electron 13 pour la facturation Client/Produit/Facture.
+- Points clés : pages `clients/produits/factures/rapports`, routes API Next.js pour CRUD, calculs HT/TVA/TTC, stockage en mémoire, script console `billing-cli`, intégration Electron + `desktop:dev`.
+- Historique récent :
+  - 2021-07-21 | Création du socle Next.js 11 (pages, API, données exemples) + ajout CLI et shell Electron.
+
 ## objective-c
 - Lien : [objective-c](https://github.com/AbdelKarimCI/objective-c)
 - Commits : 2 (2015-2020)

@@ -200,6 +200,13 @@ This portfolio lists every active repository and highlights recent activity.
   - 2021-07-17 | Initial multi-application seed (console, LuaSocket REST API, HTML web server, IUP desktop GUI, embedded JSON encoder)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/lua#readme)
 
+## nextjs
+- Link: [nextjs](https://github.com/AbdelKarimCI/nextjs)
+- Scope: Next.js 11 billing suite (React 17, TypeScript 4.3) spanning web app, REST API, ts-node CLI and Electron 13 desktop shell for Client/Product/Invoice flows.
+- Highlights: pages `clients/products/invoices/reports`, Next.js API CRUD endpoints, HT/TVA/TTC totals, in-memory seed data, `billing-cli` script, `desktop:dev` workflow with concurrently + wait-on.
+- Recent timeline:
+  - 2021-07-21 | Initial commit with web UI, API routes, fixtures, CLI and Electron shell.
+
 ## objective-c
 - Link: [objective-c](https://github.com/AbdelKarimCI/objective-c)
 - Commits: 2 (2015-2020)
