@@ -183,6 +183,15 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2021-07-10 | Initialisation (console/API/web/desktop) et documentation multilingue
   - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/go#readme)
 
+## ios
+- Lien : [ios](https://github.com/AbdelKarimCI/ios)
+- Commits : 1 (2020)
+- Dernier commit : *2020-09-19 - Facturation SwiftUI 2 iOS 14* (cycle de vie `@main`, LazyVGrid, ColorPicker, Combine, AppStorage/SceneStorage). 
+- Points cles : application universelle iPhone/iPad en SwiftUI 2, état centralisé Combine ( `BillingStore`), éditeur de facture complet (DatePicker, TextEditor, ColorPicker), tableau de bord LazyVGrid, préférences localisées fr/en/ar. 
+- Historique recent :
+ - 2020-09-19 | Initialisation SwiftUI 2 (AppStorage, SceneStorage, LazyVGrid, ColorPicker, Combine)
+- Docs/API : [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme)
+
 ## java
 - Lien : [java](https://github.com/AbdelKarimCI/java)
 - Commits : 7 (2014-2021)
@@ -226,20 +235,19 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 - Historique récent :
   - 2021-07-21 | Création du socle Next.js 11 (pages, API, données exemples) + ajout CLI et shell Electron.
 
+## nodejs
+- Lien : [nodejs](https://github.com/AbdelKarimCI/nodejs)
+- Périmètre : suite Node.js 2021 (TypeScript 4.3, Express 4, React 17/Vite 2, CLI Commander 7, Electron 13) couvrant web, API, console et desktop.
+- Points clés : package partagé `@billing/domain`, API Express (Zod, CORS, Morgan), UI React/Vite, CLI `billing`, client Electron avec passerelle IPC.
+- Historique récent :
+  - 2021-07-25 | Publication multi-applications (domaine TypeScript, API Express, UI React/Vite, CLI Commander, client Electron).
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/nodejs#readme)## ios
+
 ## objective-c
 - Lien : [objective-c](https://github.com/AbdelKarimCI/objective-c)
 - Commits : 2 (2015-2020)
 - Dernier commit : *2020-09-18 - Migration iOS 14 + WidgetKit* (Xcode 12, App Library, prompts de confidentialite iOS 14, extension SwiftUI partageant le cache JSON).
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/objective-c#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-## ios
-- Lien : [ios](https://github.com/AbdelKarimCI/ios)
-- Commits : 1 (2020)
-- Dernier commit : *2020-09-19 - Facturation SwiftUI 2 iOS 14* (cycle de vie `@main`, LazyVGrid, ColorPicker, Combine, AppStorage/SceneStorage). 
-- Points cles : application universelle iPhone/iPad en SwiftUI 2, état centralisé Combine ( `BillingStore`), éditeur de facture complet (DatePicker, TextEditor, ColorPicker), tableau de bord LazyVGrid, préférences localisées fr/en/ar. 
-- Historique recent :
- - 2020-09-19 | Initialisation SwiftUI 2 (AppStorage, SceneStorage, LazyVGrid, ColorPicker, Combine)
-- Docs/API : [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme)
 
 ## php
 - Lien : [php](https://github.com/AbdelKarimCI/php)

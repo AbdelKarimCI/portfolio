@@ -164,6 +164,15 @@ This portfolio lists every active repository and highlights recent activity.
   - 2021-07-10 | Domain setup plus console/API/web/desktop applications and multilingual docs
   - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/go#readme)
 
+## ios
+- Link: [ios](https://github.com/AbdelKarimCI/ios)
+- Commits: 1 (2020)
+- Latest commit: *2020-09-19 - iOS 14 SwiftUI 2 billing app* (App lifecycle `@main`, LazyVGrid, ColorPicker, Combine, AppStorage/SceneStorage). 
+- Highlights: universal iPhone/iPad SwiftUI 2 UI, Combine-powered store ( `BillingStore`), full invoice editor (DatePicker, TextEditor, ColorPicker), LazyVGrid dashboard, localized settings fr/en/ar. 
+- Recent history:
+ - 2020-09-19 | Initial SwiftUI 2 build (AppStorage, SceneStorage, LazyVGrid, ColorPicker, Combine)
+- Docs/API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme)
+
 ## java
 - Link: [java](https://github.com/AbdelKarimCI/java)
 - Commits: 7 (2014-2021)
@@ -207,20 +216,19 @@ This portfolio lists every active repository and highlights recent activity.
 - Recent timeline:
   - 2021-07-21 | Initial commit with web UI, API routes, fixtures, CLI and Electron shell.
 
+## nodejs
+- Link: [nodejs](https://github.com/AbdelKarimCI/nodejs)
+- Scope: Node.js 2021 suite (TypeScript 4.3, Express 4, React 17/Vite 2, Commander 7 CLI, Electron 13 desktop) covering web/API/console/desktop scenarios.
+- Key highlights: shared `@billing/domain` package, Express REST API (Zod validation, CORS, Morgan logs), React/Vite dashboard, `billing` CLI, Electron shell with IPC bridge.
+- Recent history:
+  - 2021-07-25 | Initial multi-application release (TypeScript domain, Express API, React/Vite UI, Commander CLI, Electron shell).
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/nodejs#readme)## ios
+
 ## objective-c
 - Link: [objective-c](https://github.com/AbdelKarimCI/objective-c)
 - Commits: 2 (2015-2020)
 - Latest commit: *2020-09-18 - iOS 14 migration + WidgetKit* (Xcode 12, App Library metadata, iOS 14 privacy prompts, SwiftUI extension sharing the JSON cache).
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/objective-c#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-## ios
-- Link: [ios](https://github.com/AbdelKarimCI/ios)
-- Commits: 1 (2020)
-- Latest commit: *2020-09-19 - iOS 14 SwiftUI 2 billing app* (App lifecycle `@main`, LazyVGrid, ColorPicker, Combine, AppStorage/SceneStorage). 
-- Highlights: universal iPhone/iPad SwiftUI 2 UI, Combine-powered store ( `BillingStore`), full invoice editor (DatePicker, TextEditor, ColorPicker), LazyVGrid dashboard, localized settings fr/en/ar. 
-- Recent history:
- - 2020-09-19 | Initial SwiftUI 2 build (AppStorage, SceneStorage, LazyVGrid, ColorPicker, Combine)
-- Docs/API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme)
 
 ## php
 - Link: [php](https://github.com/AbdelKarimCI/php)
@@ -270,3 +278,4 @@ This portfolio lists every active repository and highlights recent activity.
   - 2016-11-15 | Migration to Vue 2
   - 2015-12-03 | Vue.js app for WebApiApp
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme)
+

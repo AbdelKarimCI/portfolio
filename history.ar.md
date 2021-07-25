@@ -175,6 +175,15 @@
   - 2021-07-10 | إنشاء النطاق والتطبيقات (console/API/web/desktop) وتحديث الوثائق متعددة اللغات
   - الوثائق/الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/go#readme)
 
+## ios
+- الرابط: [ios](https://github.com/AbdelKarimCI/ios)
+- عدد الالتزامات: 1 (2020)
+- آخر التزام: *2020-09-19 - تطبيق فوترة SwiftUI 2 لنظام iOS 14* (دورة الحياة  `@main`، LazyVGrid، ColorPicker، Combine، AppStorage/SceneStorage). 
+- أبرز المزايا: واجهة موحدة لـ iPhone/iPad عبر SwiftUI 2، مخزن حالة Combine ( `BillingStore`)، محرر فاتورة متكامل (DatePicker، TextEditor، ColorPicker)، لوحة LazyVGrid، إعدادات محلية fr/en/ar. 
+- أحدث السجل:
+  - 2020-09-19 | الإصدار الأول SwiftUI 2 (AppStorage، SceneStorage، LazyVGrid، ColorPicker، Combine)
+- Docs/API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme)
+
 ## java
 - الرابط: [java](https://github.com/AbdelKarimCI/java)
 - عدد الالتزامات: 7 (2014-2021)
@@ -218,6 +227,14 @@
 - آخر المستجدات:
   - 2021-07-21 | إنشاء الواجهة والـ API والبيانات التجريبية مع إضافة الـCLI وغلاف Electron.
 
+## nodejs
+- الرابط: [nodejs](https://github.com/AbdelKarimCI/nodejs)
+- النطاق: حزمة Node.js 2021 (TypeScript 4.3، Express 4، React 17/Vite 2، سطر أوامر Commander 7، تطبيق سطح مكتب Electron 13) تغطي تطبيقات الويب وواجهات REST والكونسول وسطح المكتب.
+- أبرز النقاط: حزمة مشتركة `@billing/domain`، واجهة REST مبنية على Express مع Zod وCORS وMorgan، لوحة React/Vite، أداة CLI `billing`، غلاف Electron مع قناة IPC.
+- أحدث التحديثات:
+  - 2021-07-25 | الإطلاق الأول للحزمة متعددة التطبيقات (دومين TypeScript، واجهة Express، واجهة React/Vite، أداة Commander، غلاف Electron).
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/nodejs#readme)## react
+
 ## objective-c
 - الرابط: [objective-c](https://github.com/AbdelKarimCI/objective-c)
 - عدد الالتزامات: 2 (2015-2020)
@@ -234,15 +251,6 @@
   - 2019-03-07 | Laravel 5.8 + PHP 7.3
   - 2018-09-19 | Laravel 5.7 (تحقق البريد)
   - 2018-03-20 | Laravel 5.5 LTS + PHP 7.2
-
-## ios
-- الرابط: [ios](https://github.com/AbdelKarimCI/ios)
-- عدد الالتزامات: 1 (2020)
-- آخر التزام: *2020-09-19 - تطبيق فوترة SwiftUI 2 لنظام iOS 14* (دورة الحياة  `@main`، LazyVGrid، ColorPicker، Combine، AppStorage/SceneStorage). 
-- أبرز المزايا: واجهة موحدة لـ iPhone/iPad عبر SwiftUI 2، مخزن حالة Combine ( `BillingStore`)، محرر فاتورة متكامل (DatePicker، TextEditor، ColorPicker)، لوحة LazyVGrid، إعدادات محلية fr/en/ar. 
-- أحدث السجل:
-  - 2020-09-19 | الإصدار الأول SwiftUI 2 (AppStorage، SceneStorage، LazyVGrid، ColorPicker، Combine)
-- Docs/API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme)
 
 ## react
 - الرابط: [react](https://github.com/AbdelKarimCI/react)
@@ -277,3 +285,4 @@
 - التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
