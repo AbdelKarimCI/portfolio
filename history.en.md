@@ -243,6 +243,15 @@ This portfolio lists every active repository and highlights recent activity.
   - 2018-03-20 | Laravel 5.5 LTS + PHP 7.2
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## python
+- Link: [python](https://github.com/AbdelKarimCI/python)
+- Commits: 1 (2021)
+- Last commit: *2021-07-28 - Python 3.9 multi-application suite* (shared domain, FastAPI, Flask, Typer, Tkinter).
+- Highlights: shared billing domain package, sample data bootstrap, Typer/FastAPI/Flask/Tkinter front-ends, multilingual docs.
+- Recent history:
+  - 2021-07-28 | Initial multi-interface release (Typer console, FastAPI API, Flask web, Tkinter desktop)
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/python#readme)
+
 ## react
 - Link: [react](https://github.com/AbdelKarimCI/react)
 - Commits: 5 (2015-2020)
@@ -278,4 +287,3 @@ This portfolio lists every active repository and highlights recent activity.
   - 2016-11-15 | Migration to Vue 2
   - 2015-12-03 | Vue.js app for WebApiApp
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme)
-

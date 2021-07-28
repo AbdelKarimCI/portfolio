@@ -262,6 +262,15 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2018-03-20 | Laravel 5.5 LTS + PHP 7.2
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## python
+- Lien : [python](https://github.com/AbdelKarimCI/python)
+- Commits : 1 (2021)
+- Dernier commit : *2021-07-28 - Suite multi-applications Python 3.9* (domaine partage, FastAPI, Flask, Typer, Tkinter).
+- Points cles : domaine commun, jeux de donnees exemples, orchestrations Typer/FastAPI/Flask/Tkinter, documentation multilingue.
+- Historique recent :
+  - 2021-07-28 | Version initiale multi-interfaces (console Typer, API FastAPI, web Flask, desktop Tkinter)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/python#readme)
+
 ## react
 - Lien : [react](https://github.com/AbdelKarimCI/react)
 - Commits : 5 (2015-2020)

@@ -252,6 +252,15 @@
   - 2018-09-19 | Laravel 5.7 (تحقق البريد)
   - 2018-03-20 | Laravel 5.5 LTS + PHP 7.2
 
+## python
+- الرابط: [python](https://github.com/AbdelKarimCI/python)
+- عدد الالتزامات: 1 (2021)
+- آخر التزام: *2021-07-28 - حزمة بايثون 3.9 متعددة الواجهات* (نطاق مشترك، FastAPI، Flask، Typer، Tkinter).
+- أبرز النقاط: نطاق فوترة مشترك، بيانات تجريبية مهيأة، واجهات Typer/FastAPI/Flask/Tkinter، توثيق متعدد اللغات.
+- التاريخ الحديث:
+  - 2021-07-28 | الإصدار الأول متعدد الواجهات (سطر أوامر Typer، واجهة FastAPI، تطبيق ويب Flask، سطح مكتب Tkinter)
+- المستندات / API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/python#readme)
+
 ## react
 - الرابط: [react](https://github.com/AbdelKarimCI/react)
 - عدد الالتزامات: 5 (2015-2020)
@@ -285,4 +294,3 @@
 - التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
