@@ -261,6 +261,15 @@
   - 2021-07-28 | الإصدار الأول متعدد الواجهات (سطر أوامر Typer، واجهة FastAPI، تطبيق ويب Flask، سطح مكتب Tkinter)
 - المستندات / API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/python#readme)
 
+## r
+- الرابط: [r](https://github.com/AbdelKarimCI/r)
+- عدد الالتزامات: 1 (2021)
+- آخر التزام: *2021-07-31 - حزمة فوترة R 4.0 متعددة التطبيقات* (أداة أوامر Rscript، لوحة Shiny، واجهة plumber API، تطبيق tcltk لسطح المكتب، تقرير R Markdown).
+- أبرز الميزات: مجموعات بيانات CSV للعملاء والمنتجات والفواتير، نماذج نطاق R6، لوحة Shiny مع plotly/DT، واجهة REST بواسطة plumber، تطبيق tcltk مكتبي، تقرير تحليلي R Markdown.
+- السجل الحديث:
+  - 2021-07-31 | الإصدار الأول (أداة سطر أوامر، نماذج R6، لوحة Shiny، واجهة plumber، تطبيق tcltk، تقرير R Markdown)
+- التوثيق / API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/r#readme) 
+
 ## react
 - الرابط: [react](https://github.com/AbdelKarimCI/react)
 - عدد الالتزامات: 5 (2015-2020)

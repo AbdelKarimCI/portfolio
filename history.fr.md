@@ -271,6 +271,15 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2021-07-28 | Version initiale multi-interfaces (console Typer, API FastAPI, web Flask, desktop Tkinter)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/python#readme)
 
+## r
+- Lien : [r](https://github.com/AbdelKarimCI/r)
+- Commits : 1 (2021)
+- Dernier commit : *2021-07-31 - Suite Facturation R 4.0 multi-applications* (console Rscript, dashboard Shiny, API plumber, bureau tcltk, rapport R Markdown).
+- Points cles : donnees clients/produits/factures en CSV, modeles domaine R6, tableau de bord Shiny avec plotly/DT, API REST plumber, GUI tcltk et rapport R Markdown.
+- Historique recent :
+  - 2021-07-31 | Version initiale (scripts console et R6, dashboard Shiny, API plumber, tcltk, R Markdown)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/r#readme)
+
 ## react
 - Lien : [react](https://github.com/AbdelKarimCI/react)
 - Commits : 5 (2015-2020)

@@ -252,6 +252,15 @@ This portfolio lists every active repository and highlights recent activity.
   - 2021-07-28 | Initial multi-interface release (Typer console, FastAPI API, Flask web, Tkinter desktop)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/python#readme)
 
+## r
+- Link: [r](https://github.com/AbdelKarimCI/r)
+- Commits: 1 (2021)
+- Last commit: *2021-07-31 - R 4.0 multi-application billing suite* (Rscript console, Shiny dashboard, plumber API, tcltk desktop, R Markdown report).
+- Highlights: CSV datasets for clients/products/invoices, R6 domain models, Shiny + plotly/DT analytics, plumber REST API, tcltk desktop UI, R Markdown reporting.
+- Recent history:
+  - 2021-07-31 | Initial release (console utility, R6 models, Shiny dashboard, plumber API, tcltk desktop, R Markdown report)
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/r#readme)
+
 ## react
 - Link: [react](https://github.com/AbdelKarimCI/react)
 - Commits: 5 (2015-2020)
