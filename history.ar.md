@@ -277,6 +277,15 @@
 - السجل الحديث: 2020-10-28 | 2018-08-22 | 2017-10-13 | 2016-06-27.
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## ruby
+- الرابط: [ruby](https://github.com/AbdelKarimCI/ruby)
+- عدد الالتزامات: 1 (2021)
+- آخر التزام: *2021-08-04 - نظام فوترة روبي 3.0 متعدد التطبيقات* (وحدة تحكم tty-prompt، ويب Sinatra/Puma، واجهة برمجة تطبيقات Roda، سطح مكتب Tk، Async/Ractors، توقيعات RBS).
+- أبرز النقاط: نموذج أعمال مشترك (عملاء، منتجات، فواتير)، عروض توضيحية للوحدة التفاعلية/الويب/API/سطح المكتب، مجدول Async وRactors في Ruby 3، قوالب Sinatra وRoda، واجهة Tk، توقيعات RBS.
+- أحدث السجل:
+  - 2021-08-04 | الإصدار الأولي (ويب Sinatra، API Roda، سطح مكتب Tk، CLI tty-prompt، Async/Ractors)
+- الوثائق/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ruby#readme)
+
 ## swift
 - الرابط: [swift](https://github.com/AbdelKarimCI/swift)
 - عدد الالتزامات: 10 (2015-2021)

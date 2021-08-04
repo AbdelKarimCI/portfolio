@@ -291,6 +291,15 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2016-06-27 | Passage a React 15.0
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## ruby
+- Lien : [ruby](https://github.com/AbdelKarimCI/ruby)
+- Commits : 1 (2021)
+- Dernier commit : *2021-08-04 - Facturation Ruby 3.0 multi-applications* (console tty-prompt, web Sinatra/Puma, API Roda, desktop Tk, Async/Ractors, signatures RBS).
+- Points clés : modèle métier partagé (clients, produits, factures), démonstrateurs console/web/API/desktop, Async scheduler et Ractors Ruby 3, templates Sinatra et Roda, interface Tk, signatures RBS.
+- Historique récent :
+  - 2021-08-04 | Version initiale (Sinatra web, Roda API, Tk desktop, CLI tty-prompt, Async/Ractors)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ruby#readme)
+
 ## swift
 - Lien : [swift](https://github.com/AbdelKarimCI/swift)
 - Commits : 10 (2015-2021)

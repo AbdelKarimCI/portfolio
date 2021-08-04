@@ -28,6 +28,7 @@
 - **python** : suite de facturation Python 3.9 (domaine partage, console Typer, API FastAPI, web Flask, desktop Tkinter) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/python#readme)
 - **r** : suite de facturation R 4.0 (console Rscript, dashboard Shiny, API plumber, desktop tcltk, rapport R Markdown) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/r#readme)
 - **react** : client React 0.13 -> 17.0 (Router DOM 5.2, nouveau transform JSX 2020, superagent, webpack 4.44) [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
+- **ruby** : suite de facturation Ruby 3.0 (console tty-prompt, web Sinatra/Puma, API Roda JSON, desktop Tk, Ractors/Async/RBS) [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ruby#readme)
 - **swift** : client iOS Swift 1.2 -> 5.4 ( `Codable`, `JSONDecoder`, `Result`, `URLSession`, wrappers 5.4 + dispatcher callAsFunction + CLI SwiftPM) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) 
 - **vue** : front Vue 1.x -> 3.0 (Vue Router 4.0.0-rc.3, Axios 0.18, Composition API + store reactif partage) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 
@@ -59,6 +60,7 @@
 - **python**: Python 3.9 billing suite (shared domain, Typer console, FastAPI REST API, Flask web UI, Tkinter desktop) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/python#readme)
 - **r**: R 4.0 billing suite (Rscript console, Shiny dashboard, plumber API, tcltk desktop, R Markdown analytics) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/r#readme)
 - **react**: React SPA 0.13 -> 17.0 (Router DOM 5.2, automatic JSX transform, webpack 4.44, superagent) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme)
+- **ruby**: Ruby 3.0 billing showcase (tty-prompt CLI, Sinatra/Puma web app, Roda JSON API, Tk desktop, Ractors/Async/RBS) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ruby#readme)
 - **swift**: iOS Swift client 1.2 -> 5.4 ( `Codable`, `JSONDecoder`, `Result`, 5.4 property wrappers + callAsFunction dispatcher + SwiftPM CLI, Bearer) [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) 
 - **vue**: Vue 1.x -> 3.0 front-end (Vue Router 4.0.0-rc.3, Axios 0.18, shared Composition API store) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 
@@ -90,5 +92,6 @@
 - **python**: حزمة فوتره بايثون 3.9 (نطاق مشترك، سطر أوامر Typer، واجهة FastAPI REST، تطبيق ويب Flask، سطح مكتب Tkinter) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/python#readme)
 - **r**: حزمة فوترة R 4.0 (أداة أوامر Rscript، لوحة Shiny، واجهة plumber API، تطبيق سطح مكتب tcltk، تقرير R Markdown) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/r#readme) 
 - **react**: واجهة React 0.13 -> 17.0 (Router DOM 5.2، تحويل JSX تلقائي 2020، webpack 4.44، superagent) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme) 
+- **ruby**: حزمة فوترة Ruby 3.0 (سطر أوامر tty-prompt، تطبيق ويب Sinatra/Puma، واجهة Roda API JSON، تطبيق مكتب Tk، تقنيات Ractors/Async/RBS) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ruby#readme) 
 - **swift**: عميل iOS Swift 1.2 -> 5.4 (Codable، JSONDecoder، Result، أغلفة خصائص 5.3، Dispatcher callAsFunction، SwiftPM CLI، Bearer) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) 
 - **vue**: واجهة Vue 1.x -> 3.0 (Vue Router 4.0.0-rc.3، Axios 0.18، تخزين Composition API مشترك) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)

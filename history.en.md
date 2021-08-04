@@ -268,6 +268,15 @@ This portfolio lists every active repository and highlights recent activity.
 - Recent history: 2020-10-28 | 2018-08-22 | 2017-10-13 | 2016-06-27.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## ruby
+- Link: [ruby](https://github.com/AbdelKarimCI/ruby)
+- Commits: 1 (2021)
+- Last commit: *2021-08-04 - Ruby 3.0 multi-application billing suite* (tty-prompt CLI, Sinatra/Puma web app, Roda API, Tk desktop, Async scheduler, Ractors, RBS).
+- Highlights: shared billing domain (clients/products/invoices), multi-channel demos (console/web/API/desktop), Ruby 3 Async scheduler & Ractors showcase, Sinatra templates, Roda JSON endpoints, Tk UI, RBS signatures.
+- Recent history:
+  - 2021-08-04 | Initial release (Sinatra web app, Roda API, Tk desktop, tty-prompt CLI, Async/Ractors)
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ruby#readme)
+
 ## swift
 - Link: [swift](https://github.com/AbdelKarimCI/swift)
 - Commits: 10 (2015-2021)
