@@ -286,6 +286,15 @@
   - 2021-08-04 | الإصدار الأولي (ويب Sinatra، API Roda، سطح مكتب Tk، CLI tty-prompt، Async/Ractors)
 - الوثائق/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ruby#readme)
 
+## rust
+- الرابط: [rust](https://github.com/AbdelKarimCI/rust)
+- عدد الالتزامات: 1 (2021)
+- آخر التزام: *2021-08-08 - حزمة فوترة متعددة التطبيقات بلغة Rust* (مكتبة مشتركة، CLI بـ Clap 2، واجهة Actix-Web 3، ويب Rocket 0.4، سطح مكتب GTK 3).
+- أبرز النقاط: خدمة داخل الذاكرة باستخدام RwLock، نماذج قابلة للتسلسل عبر serde، بيانات مثال للعملاء/المنتجات/الفواتير، تكاملات CLI/API/ويب/سطح المكتب.
+- أحدث السجل:
+  - 2021-08-08 | تهيئة مساحة العمل والتطبيقات الأربعة (وحدة تحكم، REST API، ويب Rocket، سطح مكتب GTK)
+  - الوثائق: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/rust#readme)
+
 ## swift
 - الرابط: [swift](https://github.com/AbdelKarimCI/swift)
 - عدد الالتزامات: 10 (2015-2021)

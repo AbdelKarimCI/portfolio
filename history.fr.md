@@ -300,6 +300,15 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2021-08-04 | Version initiale (Sinatra web, Roda API, Tk desktop, CLI tty-prompt, Async/Ractors)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ruby#readme)
 
+## rust
+- Lien : [rust](https://github.com/AbdelKarimCI/rust)
+- Commits : 1 (2021)
+- Dernier commit : *2021-08-08 - Suite de facturation multi-applications en Rust* (librairie partagée, CLI Clap 2, API Actix-Web 3, web Rocket 0.4, bureau GTK 3).
+- Points cles : service en mémoire RwLock, modèles sérialisables serde, données d'exemple Clients/Produits/Factures, intégrations CLI/API/web/desktop.
+- Historique recent :
+  - 2021-08-08 | Initialisation du workspace et des quatre applications (console, API REST, web Rocket, bureau GTK)
+  - Docs : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/rust#readme)
+
 ## swift
 - Lien : [swift](https://github.com/AbdelKarimCI/swift)
 - Commits : 10 (2015-2021)

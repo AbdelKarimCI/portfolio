@@ -277,6 +277,15 @@ This portfolio lists every active repository and highlights recent activity.
   - 2021-08-04 | Initial release (Sinatra web app, Roda API, Tk desktop, tty-prompt CLI, Async/Ractors)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ruby#readme)
 
+## rust
+- Link: [rust](https://github.com/AbdelKarimCI/rust)
+- Commits: 1 (2021)
+- Last commit: *2021-08-08 - Multi-application billing suite in Rust* (shared core crate, Clap 2 CLI, Actix-Web 3 REST API, Rocket 0.4 web UI, GTK 3 desktop).
+- Highlights: In-memory BillingService, serde-enabled models, curated sample data for clients/products/invoices, showcase apps across CLI/API/web/desktop.
+- Recent history:
+  - 2021-08-08 | Workspace bootstrap with CLI, REST API, Rocket web UI, GTK desktop client
+  - Docs: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/rust#readme)
+
 ## swift
 - Link: [swift](https://github.com/AbdelKarimCI/swift)
 - Commits: 10 (2015-2021)
