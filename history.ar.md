@@ -314,10 +314,7 @@
 
 ## vue
 - المستودع: [vue](https://github.com/AbdelKarimCI/vue)
-- عدد الالتزامات: 5 (2015-2020)
-- أحدث التزام: *2020-10-15 - ترقية إلى Vue 3.0 "One Piece"* (Composition API، Vue Router 4 rc، تنقل Bootstrap مخصص).
-- السجل الحديث: 2020-10-15 | 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
-- التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-- التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-- التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- عدد الالتزامات: 6 (2015-2021)
+- أحدث التزام: *2021-08-14 - ترقية Vue 3.2 \ Quintessential Quintuplets\* (Vue 3.2، Vue Router 4.0.11، effectScope، Suspense، API Express، تطبيق Electron، CLI Node).
+- السجل الحديث: 2021-08-14 | 2020-10-15 | 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
 - التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)

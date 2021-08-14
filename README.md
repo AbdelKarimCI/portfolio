@@ -31,7 +31,7 @@
 - **ruby** : suite de facturation Ruby 3.0 (console tty-prompt, web Sinatra/Puma, API Roda JSON, desktop Tk, Ractors/Async/RBS) [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ruby#readme)
 - **rust** : suite de facturation Rust (librairie partagée, CLI Clap 2, API Actix-Web 3, web Rocket 0.4, bureau GTK 3) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/rust#readme)
 - **swift** : client iOS Swift 1.2 -> 5.4 ( `Codable`, `JSONDecoder`, `Result`, `URLSession`, wrappers 5.4 + dispatcher callAsFunction + CLI SwiftPM) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) 
-- **vue** : front Vue 1.x -> 3.0 (Vue Router 4.0.0-rc.3, Axios 0.18, Composition API + store reactif partage) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
+- **vue** : suite Vue 1.x -> 3.2 (Vue Router 4.0.11, Axios 0.18, effectScope + Suspense, API Express, desktop Electron, CLI Node) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 
 ## English
 - **abp**: Billing stack (ABP 2.9, .NET Core 3.1, REST API + MVC + SPA Angular 9, Feature & Setting Management, BLOB storage for attachments, fr/en/ar localization) [ ![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme) 
@@ -64,7 +64,7 @@
 - **ruby**: Ruby 3.0 billing showcase (tty-prompt CLI, Sinatra/Puma web app, Roda JSON API, Tk desktop, Ractors/Async/RBS) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ruby#readme)
 - **rust**: Rust billing suite (shared library, Clap 2 CLI, Actix-Web 3 REST API, Rocket 0.4 web UI, GTK 3 desktop client) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/rust#readme)
 - **swift**: iOS Swift client 1.2 -> 5.4 ( `Codable`, `JSONDecoder`, `Result`, 5.4 property wrappers + callAsFunction dispatcher + SwiftPM CLI, Bearer) [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) 
-- **vue**: Vue 1.x -> 3.0 front-end (Vue Router 4.0.0-rc.3, Axios 0.18, shared Composition API store) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
+- **vue**: Vue 1.x -> 3.2 suite (Vue Router 4.0.11, Axios 0.18, effectScope/Suspense, Express API, Electron desktop, Node CLI) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 
 ## العربية
 - **abp**: حزمة فوترة (ABP 2.9، .NET Core 3.1، REST API + MVC + SPA Angular 9، إدارة الميزات والإعدادات، تخزين BLOB للمرفقات، تعريب fr/en/ar) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme) 
@@ -97,4 +97,4 @@
 - **ruby**: حزمة فوترة Ruby 3.0 (سطر أوامر tty-prompt، تطبيق ويب Sinatra/Puma، واجهة Roda API JSON، تطبيق مكتب Tk، تقنيات Ractors/Async/RBS) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ruby#readme) 
 - **rust**: حزمة فوترة Rust (مكتبة مشتركة، واجهة سطر أوامر Clap 2، واجهة برمجة تطبيقات Actix-Web 3، واجهة ويب Rocket 0.4، تطبيق مكتبي GTK 3) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/rust#readme)
 - **swift**: عميل iOS Swift 1.2 -> 5.4 (Codable، JSONDecoder، Result، أغلفة خصائص 5.3، Dispatcher callAsFunction، SwiftPM CLI، Bearer) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) 
-- **vue**: واجهة Vue 1.x -> 3.0 (Vue Router 4.0.0-rc.3، Axios 0.18، تخزين Composition API مشترك) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
+- **vue**: حزمة Vue 1.x -> 3.2 (Vue Router 4.0.11، Axios 0.18، effectScope + Suspense، API Express، تطبيق Electron، واجهة أوامر Node) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) 

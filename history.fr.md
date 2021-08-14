@@ -328,9 +328,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## vue
 - Lien : [vue](https://github.com/AbdelKarimCI/vue)
-- Commits : 5 (2015-2020)
-- Dernier commit : *2020-10-15 - Migration Vue 3.0 "One Piece"* (Composition API, Vue Router 4 rc, navigation Bootstrap).
+- Commits : 6 (2015-2021)
+- Dernier commit : *2021-08-14 - Suite Vue 3.2 "Quintessential Quintuplets"* (Vue 3.2, Vue Router 4.0.11, effectScope, Suspense, API Express, desktop Electron, CLI Node).
 - Historique recent :
+  - 2021-08-14 | Suite Vue 3.2 "Quintessential Quintuplets"
   - 2020-10-15 | Migration Vue 3.0 "One Piece"
   - 2019-02-07 | Passage a Vue 2.6
   - 2017-10-17 | Passage a Vue 2.5
