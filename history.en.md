@@ -175,9 +175,10 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## java
 - Link: [java](https://github.com/AbdelKarimCI/java)
-- Commits: 7 (2014-2021)
-- Latest commit: *2021-03-16 - Upgrade to Java 16* (final switch expressions, text blocks, records, sealed interface preview, pattern matching instanceof).
+- Commits: 8 (2014-2021)
+- Latest commit: *2021-09-20 - Upgrade to Java 17* (full CRUD on every UI, final sealed interface, Stream.toList, 2021 dependency refresh).
 - Recent history:
+  - 2021-09-20 | Upgrade to Java 17 (full CRUD, JavaFX TabPane UI, MVC/WebForms CRUD, Jersey 2.35, Jetty 9.4.43)
   - 2021-03-16 | Upgrade to Java 16 (switch expressions final, text blocks, records, sealed interface preview)
   - 2020-09-16 | Upgrade to Java 15 (switch expressions final, text blocks, records preview, sealed interface)
   - 2020-03-24 | Upgrade to Java 14 (switch expressions final, text blocks preview, records, pattern matching)

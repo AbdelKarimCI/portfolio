@@ -194,9 +194,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## java
 - Lien : [java](https://github.com/AbdelKarimCI/java)
-- Commits : 7 (2014-2021)
-- Dernier commit : *2021-03-16 - Passage a Java 16* (switch expressions finales, text blocks, records, sealed interface preview, pattern matching instanceof).
+- Commits : 8 (2014-2021)
+- Dernier commit : *2021-09-20 - Passage a Java 17* (CRUD complet sur tous les frontaux, sealed interface definitive, Stream.toList, dependances 2021).
 - Historique recent :
+  - 2021-09-20 | Passage a Java 17 (CRUD complet, JavaFX TabPane, MVC/WebForms CRUD, Jersey 2.35, Jetty 9.4.43)
   - 2021-03-16 | Passage a Java 16 (switch expressions finales, text blocks, records, sealed interface preview)
   - 2020-09-16 | Passage a Java 15 (switch expressions finales, text blocks, records preview, sealed interface)
   - 2020-03-24 | Passage a Java 14 (switch expressions finales, text blocks preview, records, pattern matching)
