@@ -304,11 +304,12 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## rust
 - Lien : [rust](https://github.com/AbdelKarimCI/rust)
-- Commits : 1 (2021)
-- Dernier commit : *2021-08-08 - Suite de facturation multi-applications en Rust* (librairie partagée, CLI Clap 2, API Actix-Web 3, web Rocket 0.4, bureau GTK 3).
-- Points cles : service en mémoire RwLock, modèles sérialisables serde, données d'exemple Clients/Produits/Factures, intégrations CLI/API/web/desktop.
+- Commits : 2 (2021)
+- Dernier commit : *2021-11-04 - Edition 2021 + CRUD complet* (coeur partage, CLI Clap 2 create/update/delete, API Actix-Web 3 POST/PUT/DELETE, formulaires Rocket 0.4, bureau GTK 3 actions).
+- Points cles : service en memoire RwLock, modeles serde reutilisables, donnees d'amorcage Clients/Produits/Factures, flux create/update/delete unifies.
 - Historique recent :
-  - 2021-08-08 | Initialisation du workspace et des quatre applications (console, API REST, web Rocket, bureau GTK)
+  - 2021-11-04 | Edition 2021 + CRUD complet (CLI, API REST, web Rocket, bureau GTK)
+  - 2021-08-08 | Initialisation du workspace (console, API REST, web Rocket, bureau GTK)
   - Docs : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/rust#readme)
 
 ## swift
