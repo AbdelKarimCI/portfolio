@@ -26,10 +26,21 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## angular
 - Link: [angular](https://github.com/AbdelKarimCI/angular)
-- Commits: 11 (2014-2021)
-- Latest commit: *2021-06-07 - Upgrade to Angular 12* (CLI 12.0.4, TypeScript 4.2.4, RxJS 6.6.7, Ivy, ES2020 module output).
-- Highlights: HttpClient services, RxJS 6.6.7 pipeable operators, Ivy, differential loading (ES2015/ES5), ES2020 modules, Karma 6.3, Protractor 7, `karma-coverage`, CLI 12 HMR/esbuild.
-- Recent history: 2021-06-07 | 2020-11-26 | 2020-08-07 | 2020-02-18 | 2019-06-06 | 2018-10-25 | 2018-05-30 | 2017-11-28 | 2017-04-05.
+- Commits: 12 (2014-2021)
+- Latest commit: *2021-11-08 - Angular 13 multi-platform billing suite* (CLI 13.0.4, TypeScript 4.4, RxJS 7.4, Express API, TypeScript console, Electron desktop).
+- Highlights: Angular 13 SPA with reactive forms and PWA, Node/Express API `server/` powered by `BillingDataStore`, TypeScript CLI (`tools/console`), Electron desktop shell (`desktop/`), shared models in `shared/domain`.
+- Recent history:
+  - 2021-11-08 | Angular 13 multi-platform billing suite (web/API/CLI/desktop)
+  - 2021-06-07 | Upgrade to Angular 12
+  - 2020-11-26 | Upgrade to Angular 11
+  - 2020-08-07 | Upgrade to Angular 10
+  - 2020-02-18 | Upgrade to Angular 9
+  - 2019-06-06 | Upgrade to Angular 8
+  - 2018-10-25 | Upgrade to Angular 7
+  - 2018-05-30 | Upgrade to Angular 6
+  - 2017-11-28 | Upgrade to Angular 5 (HttpClient, CLI 1.5, RxJS 5.5)
+  - 2017-04-05 | Upgrade to Angular 4 and Angular CLI
+  - 2016-09-30 | Upgrade to Angular 2
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## aspnetboilerplate

@@ -26,21 +26,22 @@
 
 ## angular
 - الرابط: [angular](https://github.com/AbdelKarimCI/angular)
-- عدد الالتزامات: 11 (2014-2021)
-- آخر التزام: *2021-06-07 - الترقية إلى Angular 12* (CLI 12.0.4، TypeScript 4.2.4، RxJS 6.6.7، محرك Ivy، وحدة ES2020).
-- أبرز الملامح: خدمات HttpClient، معاملات RxJS 6.6.7 القابلة للوصل، Ivy، التحميل التفاضلي ES2015/ES5، وحدة ES2020، Karma 6.3، Protractor 7،  `karma-coverage`، HMR CLI 12 / esbuild. 
-- السجل الحديث:
-  - 2021-06-07 | الترقية إلى Angular 12
-  - 2020-11-26 | الترقية إلى Angular 11
-  - 2020-08-07 | الترقية إلى Angular 10
-  - 2020-02-18 | الترقية إلى Angular 9
-  - 2019-06-06 | الترقية إلى Angular 8
-  - 2018-10-25 | الترقية إلى Angular 7
-  - 2018-05-30 | الترقية إلى Angular 6
-  - 2017-11-28 | الترقية إلى Angular 5 (HttpClient، CLI 1.5، RxJS 5.5)
-  - 2017-04-05 | الترقية إلى Angular 4 مع استخدام Angular CLI
-  - 2016-09-30 | الترقية إلى Angular 2
-- المستندات / الواجهات البرمجية: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp) 
+- عدد الالتزامات: 12 (2014-2021)
+- آخر التزام: *2021-11-08 - حزمة Angular 13 متعددة المنصات* (CLI 13.0.4، TypeScript 4.4، RxJS 7.4، واجهة برمجة التطبيقات Express، واجهة سطر أوامر TypeScript، تطبيق سطح مكتب Electron).
+- أبرز النقاط: تطبيق أحادي الصفحة Angular 13 مع نماذج تفاعلية وPWA، واجهة برمجة تطبيقات Node/Express ضمن `server/` تعتمد على `BillingDataStore`، واجهة سطر أوامر TypeScript (`tools/console`)، غلاف سطح مكتب Electron (`desktop/`)، نماذج مشتركة في `shared/domain`.
+- أحدث السجل:
+  - 2021-11-08 | حزمة Angular 13 متعددة المنصات (ويب/API/وحدة تحكم/سطح مكتب)
+  - 2021-06-07 | الانتقال إلى Angular 12
+  - 2020-11-26 | الانتقال إلى Angular 11
+  - 2020-08-07 | الانتقال إلى Angular 10
+  - 2020-02-18 | الانتقال إلى Angular 9
+  - 2019-06-06 | الانتقال إلى Angular 8
+  - 2018-10-25 | الانتقال إلى Angular 7
+  - 2018-05-30 | الانتقال إلى Angular 6
+  - 2017-11-28 | الانتقال إلى Angular 5 (HttpClient، CLI 1.5، RxJS 5.5)
+  - 2017-04-05 | الانتقال إلى Angular 4 واعتماد Angular CLI
+  - 2016-09-30 | الانتقال إلى Angular 2
+- الوثائق/واجهة البرمجة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## aspnetboilerplate
 - الرابط: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
