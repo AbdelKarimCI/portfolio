@@ -127,18 +127,18 @@
 
 ## dotnet core
 - الرابط: [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
-- عدد الالتزامات: 6 (2016-2020)
-- آخر التزام: *2020-11-11 - الترقية إلى .NET 5.0* (ASP.NET Core 5، ResponseCaching/Compression، EF Core 5  `AsSplitQuery`, C# 9). 
+- عدد الالتزامات: 7 (2016-2021)
+- آخر التزام: *2021-11-12 - الترقية إلى .NET 6.0* (استضافة مصغّرة لـ ASP.NET Core، EF Core 6، تطبيق WebMvcApp، تطبيق DesktopAppNet، C# 10).
 - السجل الحديث:
-  - 2020-11-11 | الترقية إلى .NET 5.0 (ضغط HTTP، EF Core 5  `AsSplitQuery`, C# 9) 
-  - 2019-12-09 | الترقية إلى .NET Core 3.1 (Generic Host، نقاط النهاية، EF Core 3.1 async)
-  - 2018-12-21 | الترقية إلى .NET Core 2.2
-  - 2018-06-13 | الترقية إلى .NET Core 2.1
-  - 2017-08-30 | الترقية إلى .NET Core 2.0
-  - 2016-12-01 | الترقية إلى .NET Core 1.1
-  - 2016-08-02 | إطلاق .NET Core 1.0
-- المستندات / الواجهات البرمجية: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp) 
-- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme)
+  - 2021-11-12 | الترقية إلى .NET 6.0 (استضافة مصغّرة، EF Core 6، واجهة MVC Razor، تطبيق سطح مكتب WPF، عميل CLI بـ C# 10)
+  - 2020-11-11 | الترقية إلى .Net 5.0 (ضغط HTTP، EF Core 5 `AsSplitQuery`, C# 9) 
+  - 2019-12-09 | الترقية إلى .Net Core 3.1 (المضيف العام، نقاط النهاية، EF Core 3.1 async)
+  - 2018-12-21 | الترقية إلى .Net Core 2.2
+  - 2018-06-13 | الترقية إلى .Net Core 2.1
+  - 2017-08-30 | الترقية إلى .Net Core 2.0
+  - 2016-12-01 | الترقية إلى .Net Core 1.1
+  - 2016-08-02 | الإصدار الأول لـ .Net Core 1.0
+- المستندات/API : [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## dotnet framework
 - الرابط: [dotnet-framework](https://github.com/AbdelKarimCI/dotnet-framework)
@@ -322,3 +322,4 @@
 - أحدث التزام: *2021-08-14 - ترقية Vue 3.2 \ Quintessential Quintuplets\* (Vue 3.2، Vue Router 4.0.11، effectScope، Suspense، API Express، تطبيق Electron، CLI Node).
 - السجل الحديث: 2021-08-14 | 2020-10-15 | 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
 - التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+

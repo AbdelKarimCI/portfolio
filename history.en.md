@@ -127,17 +127,18 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## dotnet core
 - Link: [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
-- Commits: 6 (2016-2020)
-- Latest commit: *2020-11-11 - Upgrade to .NET 5.0* (ASP.NET Core 5 with Brotli/Gzip response compression, EF Core 5  `AsSplitQuery`, C# 9). 
+- Commits: 7 (2016-2021)
+- Latest commit: *2021-11-12 - Upgrade to .NET 6.0* (minimal hosting API, EF Core 6, WebMvcApp, DesktopAppNet, C# 10).
 - Recent history:
-  - 2020-11-11 | Upgrade to .NET 5.0 (compression, EF Core 5  `AsSplitQuery`, C# 9) 
-  - 2019-12-09 | Upgrade to .NET Core 3.1 (generic host, endpoints, async EF Core 3.1)
+  - 2021-11-12 | Upgrade to .NET 6.0 (minimal hosting, EF Core 6, Razor MVC UI, WPF desktop, C# 10 CLI)
+  - 2020-11-11 | Upgrade to .NET 5.0 (HTTP compression, EF Core 5 `AsSplitQuery`, C# 9) 
+  - 2019-12-09 | Upgrade to .NET Core 3.1 (generic host, endpoint routing, async EF Core 3.1)
   - 2018-12-21 | Upgrade to .NET Core 2.2
   - 2018-06-13 | Upgrade to .NET Core 2.1
   - 2017-08-30 | Upgrade to .NET Core 2.0
   - 2016-12-01 | Migration to .NET Core 1.1
-  - 2016-08-02 | First .NET Core 1.0 release
-- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme)
+  - 2016-08-02 | Initial .NET Core 1.0 release
+- Docs/API: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## dotnet framework
 - Link: [dotnet framework](https://github.com/AbdelKarimCI/dotnet-framework)
@@ -330,3 +331,4 @@ This portfolio lists every active repository and highlights recent activity.
   - 2016-11-15 | Migration to Vue 2
   - 2015-12-03 | Vue.js app for WebApiApp
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme)
+
