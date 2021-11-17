@@ -160,11 +160,12 @@
 
 ## fsharp
 - الرابط : [fsharp](https://github.com/AbdelKarimCI/fsharp)
-- عدد الالتزامات : 1 (2021)
-- آخر التزامات : *2021-07-03 - حزمة فوترة F# 5 / .NET 5* (مكتبة مجال مشتركة، تطبيق سطر أوامر، واجهة REST، ويب MVC، سطح مكتب WPF).
-- أبرز الميزات : حل متعدد التطبيقات بلغة F# يغطي العملاء والمنتجات والفواتير على .NET 5.
+- عدد الالتزامات : 2 (2021)
+- آخر التزامات : *2021-11-16 - ترقية .NET 6 / F# 6 مع CRUD كامل* (مخزن `BillingStore` في الذاكرة، نماذج الويب، تطبيق سطح المكتب المطور).
+- أبرز الميزات : مخزن مشترك آمن، CRUD كامل عبر الطرفية/الويب/API/WPF، توسيع نقاط REST، واجهة WPF تفاعلية.
 - السجل الحديث :
-  - 2021-07-03 | إنشاء Billing.Core، وتطبيق سطر الأوامر، وواجهة ASP.NET Core MVC، وواجهة REST، وتطبيق WPF
+  - 2021-11-16 | ترقية .NET 6، نماذج MVC، توسيع REST، تحسين واجهة WPF
+  - 2021-07-03 | إنشاء الأساس (Billing.Core، تطبيقات Console / MVC / REST / WPF)
 - الوثائق / الواجهة : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/fsharp#readme)
 
 ## go
