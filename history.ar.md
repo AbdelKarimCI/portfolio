@@ -112,10 +112,11 @@
 
 ## clean architecture
 - الرابط: [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
-- عدد الالتزامات: 6 (2018-2021)
-- آخر التزام: *2021-03-03 - Ardalis Clean Architecture على .NET Core 3.1* (SharedKernel/Core/Infrastructure/Web، Autofac +  `DefaultInfrastructureModule`، حزم Ardalis.GuardClauses/Result/Specification، EF Core 3.1، Swagger `/swagger`، قائمة `/listservices`، فحوص `/health`). 
-- أبرز الملامح: نواة مشتركة  `CleanArchitecture.SharedKernel` لأحداث النطاق وقيم الكائنات، مستودع EF Core 3.1 عام مع MediatR، تهيئة Autofac معيارية، API ASP.NET Core 3.1 مكشوفة عبر Swagger وبدائل SQL Server/SQLite/InMemory. 
+- عدد الالتزامات: 7 (2018-2021)
+- آخر التزام: *2021-11-25 - Ardalis Clean Architecture على .NET 5* (تحديث Core/Infrastructure/SharedKernel، تمديد `AddBillingInfrastructure` مع EF Core 5، تسجيل Serilog موحد، seed `FacturationSeed`، واجهات REST/MVC/Console/WPF جديدة). 
+- أبرز الملامح: خدمات فوترة قابلة لإعادة الاستخدام (`GestionClients/Produits/Factures`)، تهيئة `AddBillingInfrastructure` تدعم InMemory/SqlServer/Sqlite مع وحدة عمل وساعة نظام، تكامل Serilog موحد، تعدد الواجهات (Swagger API، لوحة MVC، وحدة تحكم تفاعلية، تطبيق WPF) على نفس الطبقة المجال. 
 - السجل الحديث:
+  - 2021-11-25 | Ardalis Clean Architecture .NET 5 (AddBillingInfrastructure، EF Core 5، Serilog، واجهات REST/MVC/Console/WPF، seed `FacturationSeed`)
   - 2021-03-03 | Ardalis Clean Architecture .NET Core 3.1 (SharedKernel، Autofac، حزم Ardalis، Swagger، خياري SQL Server/SQLite/InMemory)
   - 2019-11-28 | Ardalis Clean Architecture .NET Core 3.0 (ApplicationCore/Infrastructure/Web، Generic Host،  `/health`) 
   - 2019-08-28 | Ardalis Clean Architecture .NET Core 2.2 (إعادة تسمية ApplicationCore، EF Core 2.2.6، نقطة  `/health`) 

@@ -118,10 +118,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## clean architecture
 - Lien : [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
-- Commits : 6 (2018-2021)
-- Dernier commit : *2021-03-03 - Ardalis Clean Architecture .NET Core 3.1* (SharedKernel/Core/Infrastructure/Web, Autofac + `DefaultInfrastructureModule`, Ardalis.GuardClauses/Result/Specification, EF Core 3.1, Swagger `/swagger`, liste `/listservices`, health `/health`).
-- Points cles : noyau partage `CleanArchitecture.SharedKernel` pour evenements de domaine et objets valeur, depot generique EF Core 3.1 avec MediatR, configuration Autofac modulaire, API ASP.NET Core 3.1 exposee via Swagger et options SQL Server/SQLite/InMemory.
+- Commits : 7 (2018-2021)
+- Dernier commit : *2021-11-25 - Ardalis Clean Architecture .NET 5* (Core/Infrastructure/SharedKernel mis a jour, extension `AddBillingInfrastructure` EF Core 5, Serilog console, seed `FacturationSeed`, nouvelles applications API REST/MVC/Console/WPF).
+- Points cles : ports/DTOs de facturation reutilisables (`GestionClients/Produits/Factures`), extension `AddBillingInfrastructure` (InMemory/SqlServer/Sqlite, unite de travail, horloge), frontaux multiples (Swagger API, site MVC, console, WPF) relies a la meme couche metier, configuration Serilog et seed commun.
 - Historique recent :
+  - 2021-11-25 | Ardalis Clean Architecture .NET 5 (AddBillingInfrastructure + EF Core 5, Serilog, frontaux Web API/MVC/Console/WPF, seed `FacturationSeed`)
   - 2021-03-03 | Ardalis Clean Architecture .NET Core 3.1 (SharedKernel, Autofac, packages Ardalis, Swagger, SQL Server/SQLite/InMemory)
   - 2019-11-28 | Ardalis Clean Architecture .NET Core 3.0 (ApplicationCore/Infrastructure/Web, Generic Host, `/health`)
   - 2019-08-28 | Ardalis Clean Architecture .NET Core 2.2 (renommage ApplicationCore, EF Core 2.2.6, endpoint `/health`)
