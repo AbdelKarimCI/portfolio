@@ -205,15 +205,16 @@
 
 ## kotlin
 - الرابط: [kotlin](https://github.com/AbdelKarimCI/kotlin)
-- عدد الالتزامات: 5 (2016-2021)
-- آخر التزام: *2021-05-13 - الترقية إلى Kotlin 1.5.10* (AGP 4.2.1، AndroidX 2021، coroutines 1.5، فئة قيمة  `JsonString`). 
+- عدد الالتزامات: 6 (2016-2021)
+- آخر التزام: *2021-12-02 - حزمة كوتلن 1.6 متعددة التطبيقات (Ktor، Kotlin/JS، Swing، CLI، Android)*.
 - السجل الحديث:
+  - 2021-12-02 | حزمة كوتلن 1.6 متعددة التطبيقات
   - 2021-05-13 | الترقية إلى Kotlin 1.5.10
   - 2020-09-08 | الترقية إلى Kotlin 1.4.0
   - 2018-09-05 | الترقية إلى Kotlin 1.2.70
   - 2017-11-30 | الترقية إلى Kotlin 1.2
   - 2017-03-24 | الترقية إلى Kotlin 1.1
-- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- الوثائق / الدليل: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme)
 
 ## lua
 - الرابط: [lua](https://github.com/AbdelKarimCI/lua)

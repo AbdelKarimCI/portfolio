@@ -214,15 +214,16 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## kotlin
 - Lien : [kotlin](https://github.com/AbdelKarimCI/kotlin)
-- Commits : 5 (2016-2021)
-- Dernier commit : *2021-05-13 - Migration Kotlin 1.5.10* (AGP 4.2.1, AndroidX 2021, coroutines 1.5, value class `JsonString`).
+- Commits : 6 (2016-2021)
+- Dernier commit : *2021-12-02 - Suite Kotlin 1.6 multi-applications (Ktor, Kotlin/JS, Swing, CLI, Android)*.
 - Historique recent :
+  - 2021-12-02 | Suite Kotlin 1.6 multi-applications
   - 2021-05-13 | Migration vers Kotlin 1.5.10
   - 2020-09-08 | Migration vers Kotlin 1.4.0
   - 2018-09-05 | Migration vers Kotlin 1.2.70
   - 2017-11-30 | Migration vers Kotlin 1.2
   - 2017-03-24 | Migration vers Kotlin 1.1
-- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme)
 
 ## lua
 - Lien : [lua](https://github.com/AbdelKarimCI/lua)

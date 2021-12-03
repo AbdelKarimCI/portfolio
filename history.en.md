@@ -205,15 +205,16 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## kotlin
 - Link: [kotlin](https://github.com/AbdelKarimCI/kotlin)
-- Commits: 5 (2016-2021)
-- Latest commit: *2021-05-13 - Kotlin 1.5.10 upgrade* (AGP 4.2.1, 2021 AndroidX, coroutines 1.5, `JsonString` value class).
+- Commits: 6 (2016-2021)
+- Latest commit: *2021-12-02 - Kotlin 1.6 multi-application suite (Ktor, Kotlin/JS, Swing, CLI, Android)*.
 - Recent history:
+  - 2021-12-02 | Kotlin 1.6 multi-application suite
   - 2021-05-13 | Kotlin 1.5.10 upgrade
   - 2020-09-08 | Kotlin 1.4.0 upgrade
   - 2018-09-05 | Kotlin 1.2.70 upgrade
   - 2017-11-30 | Kotlin 1.2 upgrade
   - 2017-03-24 | Kotlin 1.1 upgrade
-- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/kotlin#readme)
 
 ## lua
 - Link: [lua](https://github.com/AbdelKarimCI/lua)
