@@ -51,10 +51,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## aspnetboilerplate
 - Lien : [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
-- Commits : 2 (2018-2019)
-- Dernier commit : *2019-11-05 - Migration ASP.NET Boilerplate 5.1 / .NET Core 3.0* (EF Core 3.0, endpoint routing, MVC + Angular 8, localisation fr/en/ar).
-- Points cles : mise a niveau ABP 5.1 (Core/Application/EF/Web), generique host, `IWebHostEnvironment`, UI MVC Bootstrap 4.4 + jQuery 3.4.1, client Angular 8.3, seeds SQL Server.
-- Historique recent :
+- Commits : 3 (2018-2022)
+- Dernier commit : *2022-02-08 - Migration ASP.NET Boilerplate 6.6.1 / .NET 6, Angular 13, clients console & WPF* (EF Core 6.0, client HTTP partagé, localisation fr/en/ar).
+- Points clés : mise à niveau ABP 6.6.1 (Core/Application/EF/Web), client HTTP .NET 6 réutilisable, front Angular 13 réactif, vitrines console .NET 6 et WPF, service de détail de facture, documentation actualisée.
+- Historique récent :
+  - 2022-02-08 | Migration vers ABP 6.6.1, .NET 6, Angular 13, ajout des clients console et desktop
   - 2019-11-05 | Migration vers ABP 5.1, .NET Core 3.0, Angular 8, EF Core 3.0
   - 2018-12-15 | Publication de la solution Facturation (ABP 4.3, MVC + Angular 7, EF Core 2.1, localisation fr/en/ar)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
@@ -347,6 +348,3 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2016-11-15 | Migration vers Vue 2
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-
-

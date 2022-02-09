@@ -45,13 +45,13 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## aspnetboilerplate
 - Link: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
-- Commits: 2 (2018-2019)
-- Last commit: *2019-11-05 - Upgrade to ASP.NET Boilerplate 5.1 / .NET Core 3.0* (EF Core 3.0, endpoint routing, MVC + Angular 8, fr/en/ar localization).
-- Highlights: ABP 5.1 multi-layer stack (Core/Application/EF/Web), generic host + IWebHostEnvironment, Bootstrap 4.4 + jQuery 3.4.1 MVC UI, Angular 8.3 client, SQL Server seed.
-- Recent history:
+- Commits: 3 (2018-2022)
+- Last commit: *2022-02-08 - Upgrade ASP.NET Boilerplate 6.6.1 / .NET 6, Angular 13, console & WPF clients* (EF Core 6.0, shared HTTP client, fr/en/ar localization).
+- Highlights: ABP 6.6.1 across core/app/EF/web, reusable .NET 6 HTTP client, Angular 13 reactive UI, .NET 6 console and WPF showcases, invoice detail service, refreshed docs.
+- Recent timeline:
+  - 2022-02-08 | Upgrade to ABP 6.6.1, .NET 6, Angular 13, added console & desktop clients
   - 2019-11-05 | Upgrade to ABP 5.1, .NET Core 3.0, Angular 8, EF Core 3.0
   - 2018-12-15 | Initial Facturation solution (ABP 4.3, MVC + Angular 7, EF Core 2.1, multilingual resources)
-- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
 
 ## aws
@@ -334,4 +334,3 @@ This portfolio lists every active repository and highlights recent activity.
   - 2016-11-15 | Migration to Vue 2
   - 2015-12-03 | Vue.js app for WebApiApp
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme)
-

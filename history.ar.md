@@ -45,12 +45,13 @@
 
 ## aspnetboilerplate
 - الرابط: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
-- عدد الالتزامات: 2 (2018-2019)
-- آخر تحديث: *2019-11-05 - ترقية ASP.NET Boilerplate 5.1 / .NET Core 3.0* (EF Core 3.0، endpoint routing، واجهة MVC + Angular 8، ترجمات fr/en/ar).
-- أبرز النقاط: حزمة ABP 5.1 متعددة الطبقات (Core/Application/EF/Web)، اعتماد IWebHostEnvironment، تحسين واجهة MVC بـ Bootstrap 4.4 و jQuery 3.4.1، عميل Angular 8.3، بيانات SQL Server أولية.
-- السجل الحديث:
-  - 2019-11-05 | ترقية ABP 5.1، .NET Core 3.0، Angular 8، EF Core 3.0
-  - 2018-12-15 | إطلاق حل الفوترة (ABP 4.3، MVC + Angular 7، EF Core 2.1، ترجمات fr/en/ar)
+- عدد الالتزامات: 3 (2018-2022)
+- آخر التحديث: *2022-02-08 - ترقية ASP.NET Boilerplate 6.6.1 / ‎.NET 6‎، Angular 13، عملاء وحدة التحكم وWPF* (Entity Framework Core 6، عميل HTTP مشترك، دعم fr/en/ar).
+- أبرز النقاط: تحديث كامل إلى ABP 6.6.1، واجهة Angular 13 تفاعلية، عميل HTTP قابل لإعادة الاستخدام، تطبيقات عرض ‎.NET 6‎ (وحدة التحكم وWPF)، خدمة تفاصيل الفاتورة، توثيق محدث.
+- الجدول الزمني الحديث:
+  - 2022-02-08 | ترقية إلى ABP 6.6.1 و ‎.NET 6‎ و Angular 13 مع إضافة عملاء وحدة التحكم وWPF
+  - 2019-11-05 | ترقية إلى ABP 5.1 و ‎.NET Core 3.0‎ و Angular 8 و EF Core 3.0
+  - 2018-12-15 | إطلاق حل Facturation الأولي (ABP 4.3، MVC + Angular 7، EF Core 2.1، دعم لغات متعدد)
 - المستندات / الواجهات: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
 
 ## aws
@@ -325,4 +326,3 @@
 - أحدث التزام: *2021-08-14 - ترقية Vue 3.2 \ Quintessential Quintuplets\* (Vue 3.2، Vue Router 4.0.11، effectScope، Suspense، API Express، تطبيق Electron، CLI Node).
 - السجل الحديث: 2021-08-14 | 2020-10-15 | 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
 - التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
