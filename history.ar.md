@@ -246,11 +246,13 @@
 - عدد الالتزامات: 2 (2015-2020)
 - آخر تغيير: *2020-09-18 - ترقية iOS 14 + WidgetKit* (Xcode 12، بيانات App Library، رسائل خصوصية iOS 14، امتداد SwiftUI يشارك التخزين المؤقت JSON).
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/objective-c#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
 ## php
 - الرابط: [php](https://github.com/AbdelKarimCI/php)
-- عدد التكرارات: 11 (2015-2020)
-- آخر تحديث: *2020-09-15 - Laravel 8.0 / PHP >= 7.3* (محدد حصص RateLimiter، سر للصيانة، دفعات Bus::batch، عميل HTTP Guzzle 7، Mix 5).
+- عدد التكرارات: 12 (2015-2022)
+- آخر تحديث: *2022-03-14 - Laravel 9.0 / PHP 8.1* (حالات enum في PHP 8.1، واجهة `Route::apiResource` مع FormRequest/JsonResource، تطبيق مكتب Vue 2 SPA، أمر Artisan تفاعلي `billing:interactive`).
 - السجل الحديث:
+  - 2022-03-14 | Laravel 9.0 + PHP 8.1 (تعداد FactureStatus، تطبيق مكتب Vue، أمر Artisan تفاعلي)
   - 2020-09-15 | Laravel 8.0 + PHP >= 7.3
   - 2020-03-17 | Laravel 7.0 + PHP >= 7.2.5
   - 2019-09-13 | Laravel 6.0 LTS + PHP >= 7.2
@@ -267,6 +269,7 @@
   - 2021-10-21 | ترقية Python 3.10 مع تغطية CRUD كاملة لكل الواجهات
   - 2021-07-28 | الإصدار الأول متعدد الواجهات (سطر أوامر Typer، واجهة FastAPI، تطبيق ويب Flask، سطح مكتب Tkinter)
 - المستندات / API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/python#readme)
+
 ## r
 - الرابط: [r](https://github.com/AbdelKarimCI/r)
 - عدد الالتزامات: 1 (2021)

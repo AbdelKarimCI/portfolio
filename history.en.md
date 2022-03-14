@@ -72,6 +72,7 @@ This portfolio lists every active repository and highlights recent activity.
   - 2018-09-04 | .NET Core 2.1 & 2018 Azure services
   - 2016-12-01 | Initial ASP.NET Core 1.1 solution
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
 ## c
 - Link: [c](https://github.com/AbdelKarimCI/c)
 - Commits: 1 (2021)
@@ -248,9 +249,10 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## php
 - Link: [php](https://github.com/AbdelKarimCI/php)
-- Commits: 11 (2015-2020)
-- Latest commit: *2020-09-15 - Laravel 8.0 / PHP >= 7.3* (RateLimiter profiles, maintenance secret, Bus::batch, Guzzle 7 HTTP client, Mix 5).
+- Commits: 12 (2015-2022)
+- Latest commit: *2022-03-14 - Laravel 9.0 / PHP 8.1* (PHP 8.1 enum statuses, `Route::apiResource` + FormRequest/JsonResource API, Vue 2 desktop SPA, interactive `billing:interactive` artisan command).
 - Recent history:
+  - 2022-03-14 | Laravel 9.0 + PHP 8.1 (FactureStatus enum, Vue desktop SPA, interactive artisan CLI)
   - 2020-09-15 | Laravel 8.0 + PHP >= 7.3
   - 2020-03-17 | Laravel 7.0 + PHP >= 7.2.5
   - 2019-09-13 | Laravel 6.0 LTS + PHP >= 7.2

@@ -258,9 +258,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## php
 - Lien : [php](https://github.com/AbdelKarimCI/php)
-- Commits : 11 (2015-2020)
-- Dernier commit : *2020-09-15 - Laravel 8.0 / PHP >= 7.3* (RateLimiter dynamique, secret de maintenance, Bus::batch, client HTTP Guzzle 7, Mix 5).
+- Commits : 12 (2015-2022)
+- Dernier commit : *2022-03-14 - Laravel 9.0 / PHP 8.1* (statuts enum PHP 8.1, API `Route::apiResource` + FormRequest/JsonResource, SPA bureau Vue 2, commande artisan `billing:interactive`).
 - Historique recent :
+  - 2022-03-14 | Laravel 9.0 + PHP 8.1 (enum FactureStatus, SPA bureau Vue, artisan interactif)
   - 2020-09-15 | Laravel 8.0 + PHP >= 7.3
   - 2020-03-17 | Laravel 7.0 + PHP >= 7.2.5
   - 2019-09-13 | Laravel 6.0 LTS + PHP >= 7.2
