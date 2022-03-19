@@ -307,21 +307,22 @@
 
 ## swift
 - الرابط: [swift](https://github.com/AbdelKarimCI/swift)
-- عدد الالتزامات: 11 (2015-2021)
-- آخر التزام: *2021-10-04 - حزمة فوترة Swift 5.5* (ممثل داخل الذاكرة، خدمات async/await، واجهة سطر أوامر ArgumentParser، واجهة Vapor 4 + Leaf، سطح مكتب SwiftUI 3، عميل UIKit قديم).
-- أحدث السجل: 2021-10-04 | 2021-05-05 | 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27.
-  - 2021-10-04 | حزمة فوترة Swift 5.5 (وحدة نطاق، actor `InMemoryBillingRepository`، واجهة CLI غير متزامنة، واجهة Vapor 4/Leaf، تطبيق macOS SwiftUI 3)
-  - 2021-05-05 | الترقية إلى Swift 5.4 (CLI SwiftPM متعدد المنصات، إعداد ApiConfiguration للبيئة/الحزمة، Xcode 12.5)
-  - 2020-09-17 | الترقية إلى Swift 5.3 (SwiftPM CLI، أغلفة خصائص 5.3، Xcode 12)
-  - 2020-05-19 | الترقية إلى Swift 5.2 (Dispatcher callAsFunction، أغلفة خصائص 5.2، Xcode 11.4+)
-  - 2019-09-23 | الترقية إلى Swift 5.1 (غلافات خصائص، Xcode 11، UIActivityIndicatorView.medium)
+- عدد الالتزامات: 12 (2015-2022)
+- آخر التزام: *2022-03-15 - جناح فوترة Swift 5.6* (مركز أحداث AsyncStream، أوامر CLI للأحداث والتقارير، نقاط Vapor SSE، تطبيق SwiftUI حي، عامل دفعات، عميل UIKit تراثي).
+- السجل الحديث: 2022-03-15 | 2021-10-04 | 2021-05-05 | 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27.
+  - 2022-03-15 | جناح Swift 5.6 (AsyncStream، CLI محدّثة، تقارير Vapor SSE، تطبيق SwiftUI بزمن حقيقي، عامل دفعات)
+  - 2021-10-04 | جناح Swift 5.5 (نطاق مشترك، actor للتخزين، CLI غير متزامن، Vapor Leaf، تطبيق SwiftUI مكتبي)
+  - 2021-05-05 | الترقية إلى Swift 5.4 (SwiftPM CLI، إعداد بيئي، Xcode 12.5)
+  - 2020-09-17 | الترقية إلى Swift 5.3 (SwiftPM CLI، إعداد بيئي، Xcode 12)
+  - 2020-05-19 | الترقية إلى Swift 5.2 (`callAsFunction`، أغلفة 5.2، Xcode 11.4+)
+  - 2019-09-23 | الترقية إلى Swift 5.1 (أغلفة الخصائص، Xcode 11، مؤشر .medium)
   - 2019-04-02 | الترقية إلى Swift 5.0 (Result، محلل ISO 8601)
   - 2018-09-24 | الترقية إلى Swift 4.2 (CaseIterable، UIActivityIndicatorView(style:))
   - 2017-09-21 | الترقية إلى Swift 4.0 (Codable، JSONDecoder)
   - 2016-09-14 | الترقية إلى Swift 3.0
   - 2015-10-27 | الترقية إلى Swift 2.0
   - 2015-07-29 | عميل WebApiApp في Swift 1.2
-- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## vue
 - المستودع: [vue](https://github.com/AbdelKarimCI/vue)
@@ -329,3 +330,4 @@
 - أحدث التزام: *2021-08-14 - ترقية Vue 3.2 \ Quintessential Quintuplets\* (Vue 3.2، Vue Router 4.0.11، effectScope، Suspense، API Express، تطبيق Electron، CLI Node).
 - السجل الحديث: 2021-08-14 | 2020-10-15 | 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
 - التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
