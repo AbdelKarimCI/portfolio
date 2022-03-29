@@ -172,12 +172,13 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## go
 - Link: [go](https://github.com/AbdelKarimCI/go)
-- Commits: 1 (2021)
-- Latest commit: *2021-07-10 - Multi-application Go 1.16 billing platform* (console CLI, REST API, embedded web UI, Fyne desktop).
-- Highlights: shared `billing` domain, thread-safe service, `net/http` API, `embed` templates, Fyne 2.0.3 desktop client, unit tests.
+- Commits: 2 (2021-2022)
+- Latest commit: *2022-03-29 - Go 1.18 generics-driven billing platform* (console, REST API, web forms, Fyne 2.1 desktop).
+- Highlights: generics + context service, full REST CRUD with PUT/DELETE, embedded templates, updated desktop flows, expanded tests.
 - Recent history:
-  - 2021-07-10 | Domain setup plus console/API/web/desktop applications and multilingual docs
-  - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/go#readme)
+  - 2022-03-29 | Go 1.18 migration, CRUD expansion, documentation refresh
+  - 2021-07-10 | Initial domain setup, console/API/web/desktop apps, multilingual docs
+  - Docs: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/go#readme)
 
 ## ios
 - Link: [ios](https://github.com/AbdelKarimCI/ios)

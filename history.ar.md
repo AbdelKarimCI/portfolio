@@ -172,12 +172,13 @@
 
 ## go
 - الرابط: [go](https://github.com/AbdelKarimCI/go)
-- عدد الالتزامات: 1 (2021)
-- أحدث التزام: *2021-07-10 - منصة فوترة Go 1.16 متعددة التطبيقات* (تطبيق سطر أوامر، واجهة net/http REST، لوحة ويب بقوالب مضمنة، تطبيق سطح مكتب Fyne).
-- أبرز النقاط: نطاق مشترك billing، خدمة آمنة للخيوط، استخدام embed للقوالب، عميل Fyne 2.0.3، اختبار وحدات.
+- عدد الالتزامات: 2 (2021-2022)
+- أحدث التزام: *2022-03-29 - منصة فوترة Go 1.18 بالقوالب العامة والسياقات* (سطر أوامر، واجهة REST، نماذج ويب، تطبيق Fyne 2.1).
+- أبرز النقاط: خدمة تعتمد السياقات والقوالب العامة، REST CRUD مع PUT/DELETE، قوالب مضمنة، تحسينات سطح المكتب، اختبارات موسعة.
 - السجل الحديث:
-  - 2021-07-10 | إنشاء النطاق والتطبيقات (console/API/web/desktop) وتحديث الوثائق متعددة اللغات
-  - الوثائق/الواجهة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/go#readme)
+  - 2022-03-29 | ترقية Go 1.18، دعم CRUD الكامل، تحديث الوثائق
+  - 2021-07-10 | إطلاق أولي (console/API/web/desktop) وتوثيق متعدد اللغات
+  - الوثائق: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/go#readme)
 
 ## ios
 - الرابط: [ios](https://github.com/AbdelKarimCI/ios)

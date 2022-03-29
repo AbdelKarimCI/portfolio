@@ -181,13 +181,13 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## go
 - Lien : [go](https://github.com/AbdelKarimCI/go)
-- Commits : 1 (2021)
-- Dernier commit : *2021-07-10 - Plateforme de facturation multi-applications Go 1.16* (console, API REST, web templates, desktop Fyne).
-- Points cles : domaine `billing` partage, service thread-safe, API `net/http`, templates `embed`, client Fyne 2.0.3, tests unitaires.
+- Commits : 2 (2021-2022)
+- Dernier commit : *2022-03-29 - Plateforme Go 1.18 generics/contexts et CRUD complet* (console, API REST, web formulaires, desktop Fyne 2.1.3).
+- Points cles : service `billing` generics, contexts, REST PUT/DELETE, formulaires web `embed`, client desktop Fyne 2.1.3, nouveaux tests.
 - Historique recent :
+  - 2022-03-29 | Migration Go 1.18, CRUD complet, docs mises a jour
   - 2021-07-10 | Initialisation (console/API/web/desktop) et documentation multilingue
-  - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/go#readme)
-
+  - Docs : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/go#readme)
 ## ios
 - Lien : [ios](https://github.com/AbdelKarimCI/ios)
 - Commits : 1 (2020)
