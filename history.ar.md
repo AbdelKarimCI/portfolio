@@ -152,13 +152,14 @@
 
 ## flutter
 - الرابط: [flutter](https://github.com/AbdelKarimCI/flutter)
-- عدد الإيداعات: 2 (2019-2021)
-- آخر إيداع: *2021-04-26 - ترقية Flutter 2.0* (تفعيل null safety، تحسين ColorScheme، استخدام ScaffoldMessenger، تحديث محرر الفواتير).
-- النقاط البارزة: Flutter 2.0، نماذج وخدمات null safety، تهيئة ألوان ColorScheme، إشعارات ScaffoldMessenger، تجربة تحرير محسّنة.
+- عدد الالتزامات: 3 (2019-2022)
+- آخر التحديث: *2022-05-23 - ترقية Flutter 3.0 للفوترة* (واجهات Material 3، تنقل متكيف، تكرار الفواتير وتتبع حالتها، CRUD كامل للعملاء والمنتجات والفواتير).
+- أبرز النقاط: Flutter 3.0، تصميم Material 3، شريط تنقل متكيف (NavigationBar/Rail)، نماذج CRUD للعملاء والمنتجات والفواتير، تكرار الفواتير وحالات (مسودة/مرسلة/مدفوعة/متأخرة).
 - السجل الحديث:
-  - 2021-04-26 | ترقية Flutter 2.0 (null safety، تهيئة حديثة، تحسينات في واجهة التحرير)
-  - 2019-01-04 | إنشاء تطبيق Flutter للفوترة بواجهة متعددة الألسنة
-- المستندات / الواجهة البرمجية: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
+  - 2022-05-23 | ترقية Flutter 3.0 (Material 3، تنقل متكيف، CRUD كامل، تكرار/حالات)
+  - 2021-04-26 | ترقية Flutter 2.0 (null safety، تحسين ColorScheme، نموذج حديث)
+  - 2019-01-04 | إطلاق حل الفوترة Flutter (واجهة تبويبات للهواتف)
+- مستندات / واجهة برمجة التطبيقات: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
 
 ## fsharp
 - الرابط : [fsharp](https://github.com/AbdelKarimCI/fsharp)

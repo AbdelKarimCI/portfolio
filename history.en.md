@@ -152,13 +152,14 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## flutter
 - Link: [flutter](https://github.com/AbdelKarimCI/flutter)
-- Commits: 2 (2019-2021)
-- Latest commit: *2021-04-26 - Flutter 2.0 upgrade* (Dart null safety, ColorScheme theming, ScaffoldMessenger, refreshed invoice editor).
-- Highlights: Flutter 2.0, null-safe models/services, ColorScheme driven theme, ScaffoldMessenger and modern form experience.
+- Commits: 3 (2019-2022)
+- Latest commit: *2022-05-23 - Flutter 3.0 billing refresh* (Material 3, responsive navigation, duplication and status workflows, full clients/products/invoices CRUD).
+- Highlights: Flutter 3.0, Material 3 theming, adaptive NavigationBar/Rail, CRUD forms for clients/products/invoices, invoice duplication and status tracking (draft/sent/paid/overdue).
 - Recent history:
-  - 2021-04-26 | Flutter 2.0 migration (null safety, theming refresh, invoice editor improvements)
-  - 2019-01-04 | Initial release of the cross-platform Flutter billing app
-- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
+  - 2022-05-23 | Flutter 3.0 upgrade (Material 3, responsive navigation, full CRUD, duplication/status)
+  - 2021-04-26 | Flutter 2.0 upgrade (null safety, modernised theming, responsive form)
+  - 2019-01-04 | Project bootstrap (Flutter tabs mobile invoicing)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
 
 ## fsharp
 - Link: [fsharp](https://github.com/AbdelKarimCI/fsharp)
