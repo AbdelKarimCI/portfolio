@@ -228,6 +228,15 @@
   - 2021-07-17 | تهيئة متعددة التطبيقات (وحدة تحكم، REST API عبر LuaSocket، ويب HTML، سطح مكتب IUP، مشفّر JSON مدمج)
 - الوثائق/واجهة البرمجة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/lua#readme)
 
+## maui
+- الرابط: [maui](https://github.com/AbdelKarimCI/maui)
+- عدد الالتزامات: 1 (2022)
+- آخر تحديث: *2022-06-02 - تطبيق فوترة .NET MAUI 6* (لوحة معلومات، CRUD للعملاء والمنتجات والفواتير، قاعدة SQLite محلية، نمط MVVM باستخدام CommunityToolkit.Mvvm، تنقل Shell متعدد الألسنة).
+- أبرز المزايا: هيكلية MAUI 6 مع Shell وحقن التبعيات وCommunityToolkit.Mvvm، تخزين SQLite محلي مع بيانات تجريبية، صفحات CRUD كاملة ولوحة مؤشرات تحليلية.
+- الأحداث الأخيرة:
+  - 2022-06-02 | الإصدار الأول MAUI 6 (تدفقات CRUD، بيانات SQLite تجريبية، لوحة تحكم جاهزة)
+- التوثيق: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/maui#readme)
+
 ## nextjs
 - الرابط: [nextjs](https://github.com/AbdelKarimCI/nextjs)
 - النطاق: حزمة Next.js 11 للفوترة (React 17، TypeScript 4.3) تشمل تطبيق الويب، واجهات REST، سطر أوامر ts-node وعميل سطح المكتب Electron 13 لإدارة العميل/المنتج/الفاتورة.

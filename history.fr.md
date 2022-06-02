@@ -236,6 +236,15 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2021-07-17 | Initialisation multi-applications (console, API REST LuaSocket, web HTML, desktop IUP, encodeur JSON embarque)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/lua#readme)
 
+## maui
+- Lien : [maui](https://github.com/AbdelKarimCI/maui)
+- Commits : 1 (2022)
+- Dernier commit : *2022-06-02 - Application .NET MAUI 6 de facturation* (tableau de bord, CRUD clients/produits/factures, SQLite locale, MVVM CommunityToolkit.Mvvm, Shell multi-onglets).
+- Points cles : architecture MAUI 6 moderne (Shell, DI, CommunityToolkit.Mvvm), persistance locale SQLite avec donnees de demonstration, pages CRUD completes (clients, produits, factures) et tableau de bord analytique.
+- Historique recent :
+  - 2022-06-02 | Initialisation MAUI 6 (CRUD complet, SQLite seed, Dashboard)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/maui#readme)
+
 ## nextjs
 - Lien : [nextjs](https://github.com/AbdelKarimCI/nextjs)
 - Périmètre : suite Next.js 11 (React 17, TypeScript 4.3) couvrant applicatif web, API REST, CLI `ts-node` et client desktop Electron 13 pour la facturation Client/Produit/Facture.
@@ -352,3 +361,4 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2016-11-15 | Migration vers Vue 2
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+

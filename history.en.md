@@ -228,6 +228,15 @@ This portfolio lists every active repository and highlights recent activity.
   - 2021-07-17 | Initial multi-application seed (console, LuaSocket REST API, HTML web server, IUP desktop GUI, embedded JSON encoder)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/lua#readme)
 
+## maui
+- Link: [maui](https://github.com/AbdelKarimCI/maui)
+- Commits: 1 (2022)
+- Last commit: *2022-06-02 - .NET MAUI 6 billing application* (dashboard, full clients/products/invoices CRUD, local SQLite storage, CommunityToolkit.Mvvm MVVM, multi-tab Shell navigation).
+- Highlights: MAUI 6 architecture with Shell navigation, dependency injection and CommunityToolkit.Mvvm, local SQLite persistence with demo seed data, dedicated CRUD pages and an analytics dashboard.
+- Recent history:
+  - 2022-06-02 | Initial MAUI 6 release (CRUD flows, SQLite seed, dashboard readiness)
+- Docs: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/maui#readme)
+
 ## nextjs
 - Link: [nextjs](https://github.com/AbdelKarimCI/nextjs)
 - Scope: Next.js 11 billing suite (React 17, TypeScript 4.3) spanning web app, REST API, ts-node CLI and Electron 13 desktop shell for Client/Product/Invoice flows.
