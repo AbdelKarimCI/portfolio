@@ -26,10 +26,11 @@
 
 ## angular
 - الرابط: [angular](https://github.com/AbdelKarimCI/angular)
-- عدد الالتزامات: 12 (2014-2021)
-- آخر التزام: *2021-11-08 - حزمة Angular 13 متعددة المنصات* (CLI 13.0.4، TypeScript 4.4، RxJS 7.4، واجهة برمجة التطبيقات Express، واجهة سطر أوامر TypeScript، تطبيق سطح مكتب Electron).
-- أبرز النقاط: تطبيق أحادي الصفحة Angular 13 مع نماذج تفاعلية وPWA، واجهة برمجة تطبيقات Node/Express ضمن `server/` تعتمد على `BillingDataStore`، واجهة سطر أوامر TypeScript (`tools/console`)، غلاف سطح مكتب Electron (`desktop/`)، نماذج مشتركة في `shared/domain`.
+- عدد الالتزامات: 13 (2014-2022)
+- آخر التزام: *2022-06-09 - حزمة Angular 14 متعددة المنصات* (CLI 14.0.x، TypeScript 4.7، RxJS 7.5، واجهة برمجة التطبيقات Express، واجهة سطر أوامر TypeScript، تطبيق سطح مكتب Electron, typed reactive forms, API `inject()`).
+- أبرز النقاط: Angular 14 typed reactive forms + API `inject()`, Node/Express 4.18 `server/` مع `BillingDataStore`, TypeScript CLI (`tools/console`), سطح مكتب Electron (`desktop/`).
 - أحدث السجل:
+  - 2022-06-09 | حزمة Angular 14 متعددة المنصات (typed reactive forms, API `inject()`, Express 4.18)
   - 2021-11-08 | حزمة Angular 13 متعددة المنصات (ويب/API/وحدة تحكم/سطح مكتب)
   - 2021-06-07 | الانتقال إلى Angular 12
   - 2020-11-26 | الانتقال إلى Angular 11
@@ -46,11 +47,11 @@
 ## aspnetboilerplate
 - الرابط: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
 - عدد الالتزامات: 3 (2018-2022)
-- آخر التحديث: *2022-02-08 - ترقية ASP.NET Boilerplate 6.6.1 / ‎.NET 6‎، Angular 13، عملاء وحدة التحكم وWPF* (Entity Framework Core 6، عميل HTTP مشترك، دعم fr/en/ar).
-- أبرز النقاط: تحديث كامل إلى ABP 6.6.1، واجهة Angular 13 تفاعلية، عميل HTTP قابل لإعادة الاستخدام، تطبيقات عرض ‎.NET 6‎ (وحدة التحكم وWPF)، خدمة تفاصيل الفاتورة، توثيق محدث.
+- آخر التحديث: *2022-02-08 - ترقية ASP.NET Boilerplate 6.6.1 / .NET 6، Angular 13، عملاء وحدة التحكم وWPF* (Entity Framework Core 6، عميل HTTP مشترك، دعم fr/en/ar).
+- أبرز النقاط: تحديث كامل إلى ABP 6.6.1، واجهة Angular 13 تفاعلية، عميل HTTP قابل لإعادة الاستخدام، تطبيقات عرض .NET 6 (وحدة التحكم وWPF)، خدمة تفاصيل الفاتورة، توثيق محدث.
 - الجدول الزمني الحديث:
-  - 2022-02-08 | ترقية إلى ABP 6.6.1 و ‎.NET 6‎ و Angular 13 مع إضافة عملاء وحدة التحكم وWPF
-  - 2019-11-05 | ترقية إلى ABP 5.1 و ‎.NET Core 3.0‎ و Angular 8 و EF Core 3.0
+  - 2022-02-08 | ترقية إلى ABP 6.6.1 و .NET 6 و Angular 13 مع إضافة عملاء وحدة التحكم وWPF
+  - 2019-11-05 | ترقية إلى ABP 5.1 و .NET Core 3.0 و Angular 8 و EF Core 3.0
   - 2018-12-15 | إطلاق حل Facturation الأولي (ABP 4.3، MVC + Angular 7، EF Core 2.1، دعم لغات متعدد)
 - المستندات / الواجهات: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
 
