@@ -209,9 +209,10 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## kotlin
 - Link: [kotlin](https://github.com/AbdelKarimCI/kotlin)
-- Commits: 6 (2016-2021)
-- Latest commit: *2021-12-02 - Kotlin 1.6 multi-application suite (Ktor, Kotlin/JS, Swing, CLI, Android)*.
+- Commits: 7 (2016-2022)
+- Latest commit: *2022-06-15 - Kotlin 1.7 multi-application suite (DSL issueInvoice, Ktor 2.0, Kotlin/JS, CLI, desktop, Android).*
 - Recent history:
+  - 2022-06-15 | Kotlin 1.7 multi-application suite
   - 2021-12-02 | Kotlin 1.6 multi-application suite
   - 2021-05-13 | Kotlin 1.5.10 upgrade
   - 2020-09-08 | Kotlin 1.4.0 upgrade

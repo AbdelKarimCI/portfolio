@@ -217,9 +217,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## kotlin
 - Lien : [kotlin](https://github.com/AbdelKarimCI/kotlin)
-- Commits : 6 (2016-2021)
-- Dernier commit : *2021-12-02 - Suite Kotlin 1.6 multi-applications (Ktor, Kotlin/JS, Swing, CLI, Android)*.
+- Commits : 7 (2016-2022)
+- Dernier commit : *2022-06-15 - Suite Kotlin 1.7 multi-applications (DSL issueInvoice, Ktor 2.0, Kotlin/JS typee, CLI, desktop, Android).*
 - Historique recent :
+  - 2022-06-15 | Suite Kotlin 1.7 multi-applications
   - 2021-12-02 | Suite Kotlin 1.6 multi-applications
   - 2021-05-13 | Migration vers Kotlin 1.5.10
   - 2020-09-08 | Migration vers Kotlin 1.4.0
