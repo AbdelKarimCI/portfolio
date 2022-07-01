@@ -4,17 +4,18 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## abp
 - Link: [abp](https://github.com/AbdelKarimCI/abp)
-- Commits: 6 (2019-2020)
-- Last commit: *2020-11-10 - Facturation upgraded to ABP 3.3* (.NET 5, Angular 10 SPA, client-visible settings, reinforced SQL Blob storing).
-- Highlights: ABP 3.3 modular stack (Domain/Contracts/Application/EF/HttpApi/Web), database Blob storing for attachments, client-facing settings, Angular 10 Theme.Basic SPA.
+- Commits: 7 (2019-2022)
+- Last commit: *2022-06-15 - Billing upgrade to ABP 5.3* (.NET 6, Angular 13, console & WPF clients, Facture/DetailFacture rename, refreshed docs FR/EN/AR).
+- Highlights: modular ABP 5.3 stack (Domain/Contracts/Application/EF/HttpApi/Web), REST API + MVC + Angular 13 SPA, .NET 6 console scenario and WPF dashboard, SQL Blob storing for attachments, localization fr/en/ar.
 - Recent history:
-  - 2020-11-10 | ABP 3.3, Angular 10, Blob storing SQL, client settings
-  - 2020-06-24 | ABP 2.9, Angular 9, Blob storing, attachments
+  - 2022-06-15 | ABP 5.3 (.NET 6, Angular 13, console + WPF clients, Facture rename)
+  - 2020-11-10 | ABP 3.3, Angular 10, SQL blob storing, client settings
+  - 2020-06-24 | ABP 2.9, Angular 9, blob storing, attachments
   - 2019-10-25 | ABP 1.0, stable Feature/Setting Management, dynamic notes
   - 2019-09-28 | ABP 0.21, Setting Management, Angular 8.2 SPA
   - 2019-08-23 | ABP 0.19 (Feature Management, quotas, preview 8)
-  - 2019-07-20 | Complete rebuild on ABP 0.18 (.NET Core 3.0 preview, Domain/Application/EF/HttpApi/Web modules)
-  - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
+  - 2019-07-20 | Full billing rebuild (ABP 0.18, .NET Core 3.0 preview, Domain/Application/EF/HttpApi/Web)
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
 
 ## android
 - Link: [android](https://github.com/AbdelKarimCI/android)
@@ -350,3 +351,4 @@ This portfolio lists every active repository and highlights recent activity.
   - 2016-11-15 | Migration to Vue 2
   - 2015-12-03 | Vue.js app for WebApiApp
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme)
+

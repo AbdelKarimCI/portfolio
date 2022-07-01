@@ -4,17 +4,18 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## abp
 - Lien : [abp](https://github.com/AbdelKarimCI/abp)
-- Commits : 6 (2019-2020)
-- Dernier commit : *2020-11-10 - Migration Facturation ABP 3.3* (.NET 5, Angular 10, paramètres client-visibles, Blob storing SQL renforcé).
-- Points cles : architecture ABP 3.3 modulaire (Domain/Contracts/Application/EF/HttpApi/Web), stockage Blob base SQL pour les pièces jointes, paramètres visibles côté client, SPA Angular 10 Theme.Basic.
-- Historique recent :
+- Commits : 7 (2019-2022)
+- Dernier commit : *2022-06-15 - Migration Facturation ABP 5.3* (.NET 6, Angular 13, clients console & WPF, renommage Facture/DetailFacture, documentation fr/en/ar).
+- Points clés : plateforme ABP 5.3 modulaire (Domain/Contracts/Application/EF/HttpApi/Web), API REST + MVC + SPA Angular 13, démonstrateurs console .NET 6 et WPF, stockage Blob SQL pour les pièces jointes, localisation fr/en/ar.
+- Historique récent :
+  - 2022-06-15 | ABP 5.3 (.NET 6, Angular 13, clients console + WPF, renommage Facture/DetailFacture)
   - 2020-11-10 | ABP 3.3, Angular 10, Blob storing SQL, settings client
   - 2020-06-24 | ABP 2.9, Angular 9, Blob storing, pièces jointes
   - 2019-10-25 | ABP 1.0, Feature/Setting Management stables, notes dynamiques
   - 2019-09-28 | ABP 0.21, Setting Management, SPA Angular 8.2
   - 2019-08-23 | ABP 0.19 (Feature Management, quotas, preview 8)
   - 2019-07-20 | Refonte complète Facturation (ABP 0.18, .NET Core 3.0 preview, modules Domain/Application/EF/HttpApi/Web)
-  - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
 
 ## android
 - Lien : [android](https://github.com/AbdelKarimCI/android)
@@ -363,4 +364,6 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2016-11-15 | Migration vers Vue 2
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+
 

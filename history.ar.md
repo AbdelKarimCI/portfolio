@@ -3,18 +3,19 @@
 يعرض هذا الملف جميع المستودعات النشطة (بها التزام واحد على الأقل) ويسلط الضوء على أحدث التغييرات.
 
 ## abp
-- الرابط : [abp](https://github.com/AbdelKarimCI/abp)
-- عدد الالتزامات : 6 (2019-2020)
-- آخر تحديث : *2020-11-10 - ترقية مشروع Facturation إلى ABP 3.3* (.NET 5، Angular 10، إعدادات مرئية للعميل، تخزين Blob محسّن في SQL).
-- أبرز النقاط : حزمة ABP 3.3 المعيارية (Domain/Contracts/Application/EF/HttpApi/Web)، تخزين Blob بقاعدة البيانات للمرفقات، إعدادات ظاهرة للعميل، واجهة Angular 10 Theme.Basic.
-- السجل الحديث :
-  - 2020-11-10 | ABP 3.3، Angular 10، تخزين Blob في SQL، إعدادات العميل
-  - 2020-06-24 | ABP 2.9، Angular 9، تخزين Blob، مرفقات
-  - 2019-10-25 | ABP 1.0، استقرار إدارة الخصائص والإعدادات، ملاحظات ديناميكية
+- الرابط: [abp](https://github.com/AbdelKarimCI/abp)
+- عدد الالتزامات: 7 (2019-2022)
+- آخر تحديث: *2022-06-15 - ترقية منظومة الفوترة إلى ABP 5.3* (.NET 6، Angular 13، عملاء سطر أوامر وWPF، إعادة تسمية Facture/DetailFacture، تحديث الوثائق الفرنسية/الإنجليزية/العربية).
+- أبرز النقاط: بنية ABP 5.3 معيارية (Domain/Contracts/Application/EF/HttpApi/Web)، واجهات REST + MVC + SPA Angular 13، سيناريوهات وحدة تحكم .NET 6 ولوحة تحكم WPF، تخزين المرفقات في SQL Blob، دعم لغوي fr/en/ar.
+- السجل الحديث:
+  - 2022-06-15 | ABP 5.3 (.NET 6، Angular 13، عملاء وحدة تحكم + WPF، إعادة تسمية Facture)
+  - 2020-11-10 | ABP 3.3، Angular 10، تخزين Blob في SQL، إعدادات قابلة للرؤية من قبل العميل
+  - 2020-06-24 | ABP 2.9، Angular 9، دعم المرفقات عبر Blob
+  - 2019-10-25 | ABP 1.0، استقرار إدارة الإعدادات والخصائص، ملاحظات ديناميكية
   - 2019-09-28 | ABP 0.21، إدارة الإعدادات، واجهة Angular 8.2
-  - 2019-08-23 | ABP 0.19 (إدارة الخصائص، حصص المسودات، preview 8)
-  - 2019-07-20 | إعادة بناء مشروع الفوترة (ABP 0.18، .NET Core 3.0 preview، وحدات Domain/Application/EF/HttpApi/Web)
-  - الوثائق / الواجهة البرمجية : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
+  - 2019-08-23 | ABP 0.19 (إدارة الخصائص، حدود المسودات، الإصدار التجريبي 8)
+  - 2019-07-20 | إعادة بناء كاملة لحل الفوترة (ABP 0.18، .NET Core 3.0 preview، طبقات Domain/Application/EF/HttpApi/Web)
+- التوثيق/الواجهات: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
 
 ## android
 - الرابط: [android](https://github.com/AbdelKarimCI/android)
@@ -343,4 +344,5 @@
 - أحدث التزام: *2021-08-14 - ترقية Vue 3.2 \ Quintessential Quintuplets\* (Vue 3.2، Vue Router 4.0.11، effectScope، Suspense، API Express، تطبيق Electron، CLI Node).
 - السجل الحديث: 2021-08-14 | 2020-10-15 | 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
 - التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
 

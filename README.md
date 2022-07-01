@@ -1,7 +1,7 @@
 # Apercu du Portfolio
 
 ## Francais
-- **abp** : solution Facturation (ABP 2.9, .NET Core 3.1, REST API + MVC + SPA Angular 9, Feature & Setting Management, Blob storing SQL pour pièces jointes, localisation fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
+- **abp** : solution Facturation (ABP 5.3, .NET 6, REST API + MVC + SPA Angular 13, clients console .NET 6 et WPF, Feature & Setting Management, Blob storing SQL pour pièces jointes, localisation fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
 - **android** : client Android 10 (AndroidX, Material Components, Retrofit 2.6, HTTP clair 10.0.2.2) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - **angular** : Suite de facturation multi-plateforme Angular 14 (CLI 14.0.x, TypeScript 4.7, RxJS 7.5, formulaires reactifs types avec API `inject`, API Express 4.18 partagee, console TypeScript, desktop Electron) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme)
 - **aspnetboilerplate** : solution Facturation (ASP.NET Boilerplate 6.6.1, .NET 6, API REST + MVC + Angular 13, client console .NET 6, client WPF, localisation fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
@@ -35,7 +35,7 @@
 - **vue** : suite Vue 1.x -> 3.2 (Vue Router 4.0.11, Axios 0.18, effectScope + Suspense, API Express, desktop Electron, CLI Node) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 
 ## English
-- **abp**: Billing stack (ABP 2.9, .NET Core 3.1, REST API + MVC + SPA Angular 9, Feature & Setting Management, BLOB storage for attachments, fr/en/ar localization) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme) 
+- **abp**: billing solution (ABP 5.3, .NET 6, REST API + MVC + Angular 13 SPA, .NET 6 console client and WPF client, Feature & Setting Management, SQL blob storage for attachments, fr/en/ar localization) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
 - **android**: Android 5.0 client (Retrofit, CRUD, Bearer, Room cache) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme)
 - **angular**: Angular 14 multi-platform billing suite (CLI 14, TypeScript 4.7, RxJS 7.5, Express 4.18 API, TypeScript console, Electron desktop) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme)
 - **aspnetboilerplate**: Facturation stack (ASP.NET Boilerplate 6.6.1, .NET 6, REST API + MVC + Angular 13, .NET 6 console client, WPF desktop, fr/en/ar localization) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
@@ -69,7 +69,7 @@
 - **vue**: Vue 1.x -> 3.2 suite (Vue Router 4.0.11, Axios 0.18, effectScope/Suspense, Express API, Electron desktop, Node CLI) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 
 ## العربية
-- **abp**: حزمة فوترة (ABP 2.9، .NET Core 3.1، REST API + MVC + SPA Angular 9، إدارة الميزات والإعدادات، تخزين BLOB للمرفقات، تعريب fr/en/ar) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme) 
+- **abp**: حل فوترة (ABP 5.3، .NET 6، REST API + MVC + Angular 13 SPA، عميل سطر أوامر .NET 6 وعميل WPF، إدارة الخصائص والإعدادات، تخزين SQL Blob للمرفقات، توطين fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
 - **android**: تطبيق Android 5.0 باستخدام Retrofit وعمليات CRUD ومصادقة Bearer وذاكرة Room [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme)
 - **angular**: حزمة فوترة Angular 14 متعددة المنصات (CLI 14.0.x، TypeScript 4.7، RxJS 7.5، نماذج تفاعلية قوية النوع مع واجهة `inject`، واجهة Express 4.18 مشتركة، وحدة تحكم TypeScript، سطح مكتب Electron) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme)
 - **aspnetboilerplate**: حل فوترة (ASP.NET Boilerplate 6.6.1، io/badge.NET 6، REST API + MVC + Angular 13، عميل سطر أوامر io/badge.NET 6، عميل WPF، توطين fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
