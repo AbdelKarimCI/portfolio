@@ -32,7 +32,7 @@
 - **ruby** : suite de facturation Ruby 3.0 (console tty-prompt, web Sinatra/Puma, API Roda JSON, desktop Tk, Ractors/Async/RBS) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ruby#readme)
 - **rust** : suite de facturation Rust 2021 (coeur CRUD partage, CLI Clap 2 create/update/delete, API Actix-Web 3, web Rocket 0.4 formulaires, bureau GTK 3 actions) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/rust#readme)
 - **swift** : suite Swift 5.6 (centre d'evenements AsyncStream, CLI events/reports, API Vapor 4 + SSE Leaf, desktop SwiftUI live, worker batch, client UIKit legacy) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) 
-- **vue** : suite Vue 1.x -> 3.2 (Vue Router 4.0.11, Axios 0.18, effectScope + Suspense, API Express, desktop Electron, CLI Node) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
+- **vue** : suite Vue 1.x -> 2.7 (Vue Router 3.5.4, Axios 0.27, tableau de bord  `/dashboard`, API Express 4.18 + `/health`/`/meta`, desktop Electron 19, CLI Node `status`/`--json`) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) 
 
 ## English
 - **abp**: billing solution (ABP 5.3, .NET 6, REST API + MVC + Angular 13 SPA, .NET 6 console client and WPF client, Feature & Setting Management, SQL blob storage for attachments, fr/en/ar localization) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
@@ -66,7 +66,7 @@
 - **ruby**: Ruby 3.0 billing showcase (tty-prompt CLI, Sinatra/Puma web app, Roda JSON API, Tk desktop, Ractors/Async/RBS) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ruby#readme)
 - **rust**: Rust 2021 billing suite (shared CRUD core, Clap 2 CLI create/update/delete, Actix-Web 3 REST API, Rocket 0.4 web forms, GTK 3 desktop actions) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/rust#readme)
 - **swift**: Swift 5.6 suite (AsyncStream event center, CLI events/reports, Vapor SSE + reports, SwiftUI desktop live, batch worker, legacy UIKit client) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) 
-- **vue**: Vue 1.x -> 3.2 suite (Vue Router 4.0.11, Axios 0.18, effectScope/Suspense, Express API, Electron desktop, Node CLI) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
+- **vue**: Vue 1.x -> 2.7 suite (Vue Router 3.5.4, Axios 0.27,  `/dashboard` stats view, Express 4.18 API with `/health`/`/meta`, Electron 19 desktop, Node CLI `status`/`--json`) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) 
 
 ## العربية
 - **abp**: حل فوترة (ABP 5.3، .NET 6، REST API + MVC + Angular 13 SPA، عميل سطر أوامر .NET 6 وعميل WPF، إدارة الخصائص والإعدادات، تخزين SQL Blob للمرفقات، توطين fr/en/ar) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
@@ -100,4 +100,4 @@
 - **ruby**: حزمة فوترة Ruby 3.0 (سطر أوامر tty-prompt، تطبيق ويب Sinatra/Puma، واجهة Roda API JSON، تطبيق مكتب Tk، تقنيات Ractors/Async/RBS) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ruby#readme) 
 - **rust**: حزمة فوترة Rust 2021 (نواة CRUD مشتركة، أوامر CLI بـ Clap 2 للإنشاء والتحديث والحذف، واجهات REST Actix-Web 3، نماذج Rocket 0.4، تطبيق سطح مكتب GTK 3) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/rust#readme)
 - **swift**: حزمة Swift 5.6 (مركز أحداث AsyncStream، أوامر CLI للأحداث والتقارير، Vapor مع SSE، تطبيق SwiftUI حي، عامل دفعات، عميل UIKit تراثي) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) 
-- **vue**: حزمة Vue 1.x -> 3.2 (Vue Router 4.0.11، Axios 0.18، effectScope + Suspense، API Express، تطبيق Electron، واجهة أوامر Node) [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) 
+- **vue**: حزمة Vue 1.x -> 2.7 (Vue Router 3.5.4، Axios 0.27، عرض إحصاءات `/dashboard`، واجهة Express 4.18 مع `/health`/`/meta`، سطح مكتب Electron 19، CLI Node `status`/`--json`) [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) 

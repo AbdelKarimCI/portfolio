@@ -354,9 +354,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## vue
 - Lien : [vue](https://github.com/AbdelKarimCI/vue)
-- Commits : 6 (2015-2021)
-- Dernier commit : *2021-08-14 - Suite Vue 3.2 "Quintessential Quintuplets"* (Vue 3.2, Vue Router 4.0.11, effectScope, Suspense, API Express, desktop Electron, CLI Node).
+- Commits : 7 (2015-2022)
+- Dernier commit : *2022-08-12 - Suite Vue 2.7 "Naruto"* (Vue 2.7.14, Vue Router 3.5.4, dashboard /dashboard, API Express 4.18.1, desktop Electron 19, CLI Node status/--json).
 - Historique recent :
+  - 2022-08-12 | Suite Vue 2.7 "Naruto"
   - 2021-08-14 | Suite Vue 3.2 "Quintessential Quintuplets"
   - 2020-10-15 | Migration Vue 3.0 "One Piece"
   - 2019-02-07 | Passage a Vue 2.6
@@ -364,6 +365,3 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2016-11-15 | Migration vers Vue 2
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-
-

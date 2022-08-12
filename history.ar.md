@@ -340,9 +340,7 @@
 
 ## vue
 - المستودع: [vue](https://github.com/AbdelKarimCI/vue)
-- عدد الالتزامات: 6 (2015-2021)
-- أحدث التزام: *2021-08-14 - ترقية Vue 3.2 \ Quintessential Quintuplets\* (Vue 3.2، Vue Router 4.0.11، effectScope، Suspense، API Express، تطبيق Electron، CLI Node).
-- السجل الحديث: 2021-08-14 | 2020-10-15 | 2019-02-07 | 2017-10-17 | 2016-11-15 | 2015-12-03.
+- عدد الإصدارات: 7 (2015-2022)
+- آخر تحديث: *2022-08-12 - حزمة Vue 2.7 \ Naruto\* (Vue 2.7.14، Vue Router 3.5.4، صفحة `/dashboard`، واجهة Express 4.18.1، تطبيق Electron 19، سطر أوامر Node بالأمر `status` وخيار `--json`).
+- الأحداث الأخيرة: 2022-08-12 | Vue 2.7 \Naruto\، 2021-08-14 | Vue 3.2، 2020-10-15 | Vue 3.0، 2019-02-07 | Vue 2.6، 2017-10-17 | Vue 2.5، 2016-11-15 | Vue 2.0، 2015-12-03 | Vue 1.0.
 - التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-

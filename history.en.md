@@ -341,14 +341,12 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## vue
 - Link: [vue](https://github.com/AbdelKarimCI/vue)
-- Commits: 6 (2015-2021)
-- Latest commit: *2021-08-14 - Upgrade to Vue 3.2 "Quintessential Quintuplets"* (Vue 3.2, Vue Router 4.0.11, effectScope, Suspense, Express API, Electron desktop, Node CLI).
-- Recent history:
-  - 2021-08-14 | Vue 3.2 "Quintessential Quintuplets" suite
+- Commits: 7 (2015-2022)
+- Last commit: *2022-08-12 - Vue 2.7 "Naruto" suite* (Vue 2.7.14, Vue Router 3.5.4, /dashboard page, Express 4.18.1 API, Electron 19 desktop, Node CLI status/--json).
+  - 2022-08-12 | Vue 2.7 "Naruto" suite
   - 2020-10-15 | Vue 3.0 "One Piece" upgrade
   - 2019-02-07 | Upgrade to Vue 2.6
   - 2017-10-17 | Upgrade to Vue 2.5
   - 2016-11-15 | Migration to Vue 2
   - 2015-12-03 | Vue.js app for WebApiApp
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme)
-
