@@ -145,12 +145,15 @@
 - المستندات/API : [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## dotnet framework
-- الرابط: [dotnet-framework](https://github.com/AbdelKarimCI/dotnet-framework)
-- عدد الالتزامات: 28 (2005-2019)
-- آخر التزام: *2019-04-24 - الترقية إلى .NET Framework 4.8* (استهداف net48، WebApi 5.2.6، ADAL 3.19.1، تحديث الوثائق والاختبارات).
-- أبرز الملامح: تاريخ كامل لمنصة الفوترة (.NET 1.0 -> 4.8 عبر تطبيقات Console/Desktop/Web/API)، مصادقة OWIN Bearer مع ADAL 3.19.1، WebApi 5.2.6، تهيئة حساسة عبر البادئة DOTNET_.
-- السجل الحديث: 2018-06-18 | 2017-11-01 | 2017-08-14.
-- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- الرابط: [dotnet framework](https://github.com/AbdelKarimCI/dotnet-framework)
+- عدد الالتزامات: 29 (2005-2024)
+- آخر التزامات: *2024-08-30 - تحديث مجموعة فوترة .NET Framework 4.8.1* (خدمة الفوترة المشتركة، مزودو Sql/InMemory/Json، تطبيقات CRUD، واجهة Web API dashboard، خدمات WCF للتفاصيل).
+- أبرز النقاط: تغطية كاملة للتطبيقات (سطري، سطح مكتب، ويب، API)، إعداد موحد عبر `FacturationProvider`، بيانات JSON مشتركة، مجموعة اختبارات MSTest محدّثة.
+- السجل الحديث:
+  - 2024-08-30 | .NET 4.8.1، خدمة مشتركة، تحديث CRUD متعدد التطبيقات
+  - 2019-04-24 | الترحيل إلى .NET Framework 4.8
+  - 2018-06-18 | الترحيل إلى .NET Framework 4.7.2
+- الوثائق/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## flutter
 - الرابط: [flutter](https://github.com/AbdelKarimCI/flutter)

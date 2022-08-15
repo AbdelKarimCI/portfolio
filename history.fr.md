@@ -152,14 +152,14 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## dotnet framework
 - Lien : [dotnet framework](https://github.com/AbdelKarimCI/dotnet-framework)
-- Commits : 28 (2005-2019)
-- Dernier commit : *2019-04-24 - Migration vers .NET Framework 4.8* (net48, WebApi 5.2.6, ADAL 3.19.1, docs/tests mis à jour).
-- Points cles : historique complet de la suite facturation (Console, Desktop, Web, API), montées de version .NET 1.0 -> 4.8, OWIN Bearer + ADAL 3.19.1, configuration sensible via préfixe DOTNET_.
+- Commits : 29 (2005-2024)
+- Dernier commit : *2024-08-30 - Suite .NET Framework 4.8.1 modernisee* (FacturationService, providers Sql/InMemory/Json, CRUD console/WinForms/WPF/WebForms/MVC, Web API dashboard, WCF detail).
+- Points cles : historique complet de la solution (Console, Desktop, Web, API), configuration unifiee `FacturationProvider`, donnees JSON partagees, tests MSTest.
 - Historique recent :
-  - 2018-06-18 | Migration vers .Net Framework 4.7.2
-  - 2017-11-01 | Migration vers .Net Framework 4.7.1
-  - 2017-08-14 | Migration vers .Net Framework 4.7
-- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+  - 2024-08-30 | .NET 4.8.1, service metier partage, CRUD multi-applications
+  - 2019-04-24 | Migration vers .NET Framework 4.8
+  - 2018-06-18 | Migration vers .NET Framework 4.7.2
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## flutter
 - Lien : [flutter](https://github.com/AbdelKarimCI/flutter)

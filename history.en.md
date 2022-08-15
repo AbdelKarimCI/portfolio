@@ -146,11 +146,14 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## dotnet framework
 - Link: [dotnet framework](https://github.com/AbdelKarimCI/dotnet-framework)
-- Commits: 28 (2005-2019)
-- Latest commit: *2019-04-24 - Migrated to .NET Framework 4.8* (net48 alignment, WebApi 5.2.6, ADAL 3.19.1, refreshed docs/tests).
-- Highlights: full billing history (.NET 1.0 -> 4.8), OWIN Bearer + ADAL 3.19.1, WebApi 5.2.6, DOTNET_ config overrides.
-- Recent history: 2018-06-18 | 2017-11-01 | 2017-08-14.
-- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- Commits: 29 (2005-2024)
+- Last commit: *2024-08-30 - Modernised .NET Framework 4.8.1 billing suite* (FacturationService, Sql/InMemory/Json providers, CRUD console/WinForms/WPF/WebForms/MVC, Web API dashboard, WCF detail support).
+- Highlights: complete legacy coverage (Console/Desktop/Web/API), unified configuration via `FacturationProvider`, shared JSON sample data, refreshed MSTest suite.
+- Recent history:
+  - 2024-08-30 | .NET 4.8.1, shared service, multi-application CRUD refresh
+  - 2019-04-24 | Migrated to .NET Framework 4.8
+  - 2018-06-18 | Migrated to .NET Framework 4.7.2
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-framework#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## flutter
 - Link: [flutter](https://github.com/AbdelKarimCI/flutter)
