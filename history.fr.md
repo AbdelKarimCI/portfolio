@@ -121,10 +121,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## clean architecture
 - Lien : [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
-- Commits : 7 (2018-2021)
-- Dernier commit : *2021-11-25 - Ardalis Clean Architecture .NET 5* (Core/Infrastructure/SharedKernel mis a jour, extension `AddBillingInfrastructure` EF Core 5, Serilog console, seed `FacturationSeed`, nouvelles applications API REST/MVC/Console/WPF).
-- Points cles : ports/DTOs de facturation reutilisables (`GestionClients/Produits/Factures`), extension `AddBillingInfrastructure` (InMemory/SqlServer/Sqlite, unite de travail, horloge), frontaux multiples (Swagger API, site MVC, console, WPF) relies a la meme couche metier, configuration Serilog et seed commun.
+- Commits : 8 (2018-2022)
+- Dernier commit : *2022-09-12 - Ardalis Clean Architecture .NET 6* (template v6.2.8, hosting minimal + Serilog, endpoint `/api/dashboard`, console/WPF enrichis, documentation/portfolio mis à jour).
+- Points cles : ports/DTOs de facturation reutilisables (`GestionClients/Produits/Factures`), extension `AddBillingInfrastructure` (InMemory/SqlServer/Sqlite, unité de travail, horloge), hosting minimal + Serilog request logging, endpoint `/api/dashboard`, frontaux MVC/console/WPF actualisés et seed commun.
 - Historique recent :
+  - 2022-09-12 | Ardalis Clean Architecture .NET 6 (Minimal hosting, `/api/dashboard`, console/WPF enrichis, docs mises à jour)
   - 2021-11-25 | Ardalis Clean Architecture .NET 5 (AddBillingInfrastructure + EF Core 5, Serilog, frontaux Web API/MVC/Console/WPF, seed `FacturationSeed`)
   - 2021-03-03 | Ardalis Clean Architecture .NET Core 3.1 (SharedKernel, Autofac, packages Ardalis, Swagger, SQL Server/SQLite/InMemory)
   - 2019-11-28 | Ardalis Clean Architecture .NET Core 3.0 (ApplicationCore/Infrastructure/Web, Generic Host, `/health`)
@@ -133,7 +134,6 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2018-11-27 | Clean Architecture .NET Core 2.1 (solution `CleanArchitecture.sln`, separation Entities/UseCases/InterfaceAdapters/Frameworks, README/History mis a jour)
   - 2018-11-28 | Architecture Onion .NET Core 2.1 (renommage `CleanArchitecture.Onion.*`, EF Core 2.1.4, documentation, CRUD complet)
   - 2018-11-11 | Architecture hexagonale .NET Core 2.1 (Ports & Adapters, EF Core InMemory/SQL Server, API ASP.NET Core `[ApiController]`)
-- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme)
 
 ## dotnet core
 - Lien : [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)

@@ -115,17 +115,17 @@
 
 ## clean architecture
 - الرابط: [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
-- عدد الالتزامات: 7 (2018-2021)
-- آخر التزام: *2021-11-25 - Ardalis Clean Architecture على .NET 5* (تحديث Core/Infrastructure/SharedKernel، تمديد `AddBillingInfrastructure` مع EF Core 5، تسجيل Serilog موحد، seed `FacturationSeed`، واجهات REST/MVC/Console/WPF جديدة). 
-- أبرز الملامح: خدمات فوترة قابلة لإعادة الاستخدام (`GestionClients/Produits/Factures`)، تهيئة `AddBillingInfrastructure` تدعم InMemory/SqlServer/Sqlite مع وحدة عمل وساعة نظام، تكامل Serilog موحد، تعدد الواجهات (Swagger API، لوحة MVC، وحدة تحكم تفاعلية، تطبيق WPF) على نفس الطبقة المجال. 
+- عدد الالتزامات: 8 (2018-2022)
+- آخر التزام: *2022-09-12 - Ardalis Clean Architecture على .NET 6* (القالب 6.2.8، استضافة minimal مع Serilog، نقطة /api/dashboard, تحسينات وحدة التحكم/WPF، وتحديث الوثائق/الملف التعريفي).
+- أبرز الملامح: خدمات فوترة قابلة لإعادة الاستخدام (GestionClients/Produits/Factures)، تهيئة AddBillingInfrastructure تدعم InMemory/SqlServer/Sqlite مع وحدة عمل وساعة نظام، استضافة minimal + تسجيل Serilog، نقطة /api/dashboard الملخصة، وتحديث واجهات MVC/Console/WPF مع seed مشترك.
 - السجل الحديث:
-  - 2021-11-25 | Ardalis Clean Architecture .NET 5 (AddBillingInfrastructure، EF Core 5، Serilog، واجهات REST/MVC/Console/WPF، seed `FacturationSeed`)
+  - 2022-09-12 | Ardalis Clean Architecture .NET 6 (استضافة minimal، /api/dashboard, تحسينات وحدة التحكم/WPF، تحديث الوثائق)
+  - 2021-11-25 | Ardalis Clean Architecture .NET 5 (AddBillingInfrastructure، EF Core 5، Serilog، واجهات REST/MVC/Console/WPF، seed FacturationSeed)
   - 2021-03-03 | Ardalis Clean Architecture .NET Core 3.1 (SharedKernel، Autofac، حزم Ardalis، Swagger، خياري SQL Server/SQLite/InMemory)
-  - 2019-11-28 | Ardalis Clean Architecture .NET Core 3.0 (ApplicationCore/Infrastructure/Web، Generic Host،  `/health`) 
-  - 2019-08-28 | Ardalis Clean Architecture .NET Core 2.2 (إعادة تسمية ApplicationCore، EF Core 2.2.6، نقطة  `/health`) 
-  - 2018-12-04 | Ardalis Clean Architecture (دمج Core/Infrastructure/Web، حقن تبعية مركزي)
-  - 2018-11-27 | Clean Architecture .NET Core 2.1 (حل  `CleanArchitecture.sln`، فصل Entities/UseCases/InterfaceAdapters/Frameworks، تحديث README/History) 
-  - 2018-11-28 | بنية Onion على .NET Core 2.1 (إعادة تسمية  `CleanArchitecture.Onion.*`، EF Core 2.1.4، توثيق، CRUD كامل) 
+  - 2019-11-28 | Ardalis Clean Architecture .NET Core 3.0 (ApplicationCore/Infrastructure/Web، Generic Host، /health)
+  - 2019-08-28 | Ardalis Clean Architecture .NET Core 2.2 (إعادة تسمية ApplicationCore، EF Core 2.2.6، نقطة /health)
+  - 2018-12-04 | Ardalis Clean Architecture (دمج Core/Infrastructure/Web، حقن تبعية موحد)
+  - 2018-11-27 | Clean Architecture .NET Core 2.1 (حل CleanArchitecture.sln, فصل Entities/UseCases/InterfaceAdapters/Frameworks، تحديث README/History)
   - 2018-11-11 | بنية سداسية على .NET Core 2.1 (Ports & Adapters، EF Core InMemory/SQL Server، ASP.NET Core  `[ApiController]`) 
 - المستندات / الواجهات البرمجية: [ ![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme) 
 
