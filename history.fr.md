@@ -19,16 +19,17 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## android
 - Lien : [android](https://github.com/AbdelKarimCI/android)
-- Commits : 5 (2014-2019)
-- Dernier commit : *2019-09-08 - Migration Android 10 + AndroidX* (targetSdk 29, Retrofit 2.6, Material Components, HTTP clair).
-- Points cles : CRUD complet, authentification Bearer, UI Material Components, compatibilite Android 9/10 pour 10.0.2.2.
+- Commits : 6 (2014-2022)
+- Dernier commit : *2022-09-21 - Suite Android 13 + modules Java 11 (SplashScreen, sélection langue, SparkJava REST/web, console, Swing).* 
+- Points clés : Client Android 13 (SplashScreen API, Activity Result, Retrofit 2.9/OkHttp 4.10, sélection fr/en/ar) + modules `billing-api`, `billing-web`, `billing-desktop`, `billing-console`.
 - Historique recent :
+  - 2022-09-21 | Android 13, SplashScreen, modules SparkJava/console/Swing
   - 2019-09-25 | Migration GA (ASP.NET Core 3.0, Blazor WebAssembly preview9, docs mises a jour)
   - 2019-05-13 | Initialisation de la solution (modeles partages, pages Server/WebAssembly, documentation fr/en/ar)
   - 2019-09-08 | Migration Android 10 + AndroidX
-  - 2015-06-09 | Passer a Android 5.0 Lollipop
+  - 2015-06-09 | Passer à Android 5.0 Lollipop
   - 2014-10-28 | Authentification
-  - 2014-08-28 | Creation/edition d'entites + cache hors-ligne + traduction
+  - 2014-08-28 | Création/édition d'entités + cache hors-ligne + traduction
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## angular

@@ -18,11 +18,11 @@
 - التوثيق/الواجهات: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/abp#readme)
 
 ## android
-- الرابط: [android](https://github.com/AbdelKarimCI/android)
-- عدد الالتزامات: 5 (2014-2019)
-- آخر التزام: *2019-09-08 - الترحيل إلى Android 10 وAndroidX* (targetSdk 29، Retrofit 2.6، Material Components، دعم اتصالات HTTP الصريحة).
-- أبرز الملامح: CRUD كامل، مصادقة Bearer، اعتماد AndroidX وواجهة Material Components، دعم Android 9/10 لاتصالات 10.0.2.2 الصريحة.
-- السجل الحديث: 2019-09-08 | 2015-06-09 | 2014-10-28 | 2014-08-28.
+- الرابط [android](https://github.com/AbdelKarimCI/android)
+- عدد الالتزامات: 6 (2014-2022)
+- آخر تحديث: *2022-09-21 - ترقية أندرويد 13 + تطبيقات Java 11 (SplashScreen، اختيار اللغة، SparkJava REST/ويب، سطر أوامر، Swing).*
+- أبرز النقاط: عميل أندرويد 13 (SplashScreen API، Activity Result، Retrofit 2.9/OkHttp 4.10، اختيار لغة fr/en/ar) مع وحدات `billing-api`، `billing-web`، `billing-desktop`، `billing-console`.
+- السجل الحديث: 2022-09-21 | 2019-09-08 | 2015-06-09 | 2014-10-28 | 2014-08-28.
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## angular

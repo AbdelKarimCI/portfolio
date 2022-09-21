@@ -19,10 +19,10 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## android
 - Link: [android](https://github.com/AbdelKarimCI/android)
-- Commits: 5 (2014-2019)
-- Latest commit: *2019-09-08 - Android 10 + AndroidX migration* (targetSdk 29, Retrofit 2.6, Material Components, cleartext HTTP).
-- Highlights: Full CRUD, Bearer auth, AndroidX stack, Material Components UI, Android 9/10 cleartext for 10.0.2.2.
-- Recent history: 2019-09-08 | 2015-06-09 | 2014-10-28 | 2014-08-28.
+- Commits: 6 (2014-2022)
+- Latest commit: *2022-09-21 - Android 13 refresh + Java 11 demos (SplashScreen, language picker, SparkJava REST/web, console, Swing).*
+- Highlights: Android 13 client (SplashScreen API, Activity Result, Retrofit 2.9/OkHttp 4.10, fr/en/ar language picker) plus `billing-api`, `billing-web`, `billing-desktop`, `billing-console`.
+- Recent history: 2022-09-21 | 2019-09-08 | 2015-06-09 | 2014-10-28 | 2014-08-28.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## angular
@@ -354,3 +354,4 @@ This portfolio lists every active repository and highlights recent activity.
   - 2016-11-15 | Migration to Vue 2
   - 2015-12-03 | Vue.js app for WebApiApp
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme)
+
