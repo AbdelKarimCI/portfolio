@@ -326,21 +326,22 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## swift
 - Link: [swift](https://github.com/AbdelKarimCI/swift)
-- Commits: 12 (2015-2022)
-- Last commit: *2022-03-15 - Swift 5.6 billing suite* (AsyncStream event center, CLI events/reports, Vapor 4 + SSE endpoints, live SwiftUI desktop, batch worker, legacy UIKit client).
-- Recent history: 2022-03-15 | 2021-10-04 | 2021-05-05 | 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27.
-  - 2022-03-15 | Swift 5.6 billing suite (AsyncStream hub, richer CLI, Vapor SSE + reports, SwiftUI desktop timeline, batch worker)
-  - 2021-10-04 | Swift 5.5 billing suite (domain module, InMemoryBillingRepository actor, async CLI, Vapor 4/Leaf UI, macOS SwiftUI app)
-  - 2021-05-05 | Upgrade to Swift 5.4 (SwiftPM CLI, environment config, Xcode 12.5)
-  - 2020-09-17 | Upgrade to Swift 5.3 (SwiftPM CLI, environment config, Xcode 12)
-  - 2020-05-19 | Upgrade to Swift 5.2 (`callAsFunction` dispatcher, wrappers v5.2, Xcode 11.4+)
-  - 2019-09-23 | Upgrade to Swift 5.1 (property wrappers, Xcode 11, UIActivityIndicatorView .medium)
-  - 2019-04-02 | Upgrade to Swift 5.0 (Result, ISO 8601 decoder)
-  - 2018-09-24 | Upgrade to Swift 4.2 (CaseIterable, UIActivityIndicatorView(style:))
-  - 2017-09-21 | Upgrade to Swift 4.0 (Codable, JSONDecoder)
-  - 2016-09-14 | Upgrade to Swift 3.0
-  - 2015-10-27 | Upgrade to Swift 2.0
-  - 2015-07-29 | WebApiAppClient in Swift 1.2
+- Commits: 13 (2015-2024)
+- Latest commit: *2024-09-25 - Swift 5.7 billing suite* (RegexBuilder e-mail validation, CLI detail commands, Vapor detail endpoints, SwiftUI detail sheet, `Duration` worker, legacy UIKit client).
+- Recent history: 2024-09-25 | 2022-03-15 | 2021-10-04 | 2021-05-05 | 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27.
+  - 2024-09-25 | Swift 5.7 billing suite (RegexBuilder validation, CLI `factures details`, Vapor detail endpoints, SwiftUI management sheet, `Duration` worker)
+  - 2022-03-15 | Swift 5.6 billing suite (AsyncStream actor, modern CLI, Vapor SSE, live SwiftUI desktop, batch worker)
+  - 2021-10-04 | Swift 5.5 billing suite (modular core, actor-backed repository, async CLI, Vapor 4/Leaf, SwiftUI 3 desktop)
+  - 2021-05-05 | Swift 5.4 upgrade (SwiftPM CLI, environment configuration, Xcode 12.5)
+  - 2020-09-17 | Swift 5.3 upgrade (SwiftPM CLI, environment configuration, Xcode 12)
+  - 2020-05-19 | Swift 5.2 upgrade (`callAsFunction`, 5.2 wrappers, Xcode 11.4+)
+  - 2019-09-23 | Swift 5.1 upgrade (property wrappers, Xcode 11, UIActivityIndicatorView .medium)
+  - 2019-04-02 | Swift 5.0 upgrade (Result, ISO 8601 decoder)
+  - 2018-09-24 | Swift 4.2 upgrade (CaseIterable, UIActivityIndicatorView(style:))
+  - 2017-09-21 | Swift 4.0 upgrade (Codable, JSONDecoder)
+  - 2016-09-14 | Swift 3.0 upgrade
+  - 2015-10-27 | Swift 2.0 upgrade
+  - 2015-07-29 | WebApiAppClient Swift 1.2
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## vue
@@ -354,4 +355,6 @@ This portfolio lists every active repository and highlights recent activity.
   - 2016-11-15 | Migration to Vue 2
   - 2015-12-03 | Vue.js app for WebApiApp
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme)
+
+
 
