@@ -189,13 +189,13 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## ios
 - Link: [ios](https://github.com/AbdelKarimCI/ios)
-- Commits: 1 (2020)
-- Latest commit: *2020-09-19 - iOS 14 SwiftUI 2 billing app* (App lifecycle `@main`, LazyVGrid, ColorPicker, Combine, AppStorage/SceneStorage). 
-- Highlights: universal iPhone/iPad SwiftUI 2 UI, Combine-powered store ( `BillingStore`), full invoice editor (DatePicker, TextEditor, ColorPicker), LazyVGrid dashboard, localized settings fr/en/ar. 
+- Commits: 2 (2020-2022)
+- Latest commit: *2022-10-04 - iOS 16 / SwiftUI 4 multi-app suite* ( `FacturationKit` shared module, SwiftPM CLI, SwiftNIO REST API, HTML web server, macOS sample, Charts dashboard). 
+- Highlights: full iOS 16 migration (NavigationStack/SplitView, Charts), shared async/await actor repository in  `FacturationKit`, new CLI/API/Web/Desktop targets, refreshed multilingual docs. 
 - Recent history:
+ - 2022-10-04 | iOS 16 upgrade (FacturationKit, CLI, SwiftNIO API, HTML web, macOS desktop)
  - 2020-09-19 | Initial SwiftUI 2 build (AppStorage, SceneStorage, LazyVGrid, ColorPicker, Combine)
-- Docs/API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme)
-
+- Docs/API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme) 
 ## java
 - Link: [java](https://github.com/AbdelKarimCI/java)
 - Commits: 8 (2014-2021)

@@ -194,10 +194,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - Docs : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/go#readme)
 ## ios
 - Lien : [ios](https://github.com/AbdelKarimCI/ios)
-- Commits : 1 (2020)
-- Dernier commit : *2020-09-19 - Facturation SwiftUI 2 iOS 14* (cycle de vie `@main`, LazyVGrid, ColorPicker, Combine, AppStorage/SceneStorage). 
-- Points cles : application universelle iPhone/iPad en SwiftUI 2, état centralisé Combine ( `BillingStore`), éditeur de facture complet (DatePicker, TextEditor, ColorPicker), tableau de bord LazyVGrid, préférences localisées fr/en/ar. 
+- Commits : 2 (2020-2022)
+- Dernier commit : *2022-10-04 - Suite multi-applications iOS 16 / SwiftUI 4* ( `FacturationKit` partagé, CLI SwiftPM, API REST SwiftNIO, serveur HTML, exemple macOS, tableau de bord Charts). 
+- Points cles : migration complète iOS 16 (NavigationStack/SplitView, Charts), extraction du domaine dans  `FacturationKit` (actor async/await), déclinaisons CLI / API / Web / Desktop, documentation multilingue remise à jour. 
 - Historique recent :
+ - 2022-10-04 | Migration iOS 16 (FacturationKit, CLI, API SwiftNIO, Web HTML, desktop macOS)
  - 2020-09-19 | Initialisation SwiftUI 2 (AppStorage, SceneStorage, LazyVGrid, ColorPicker, Combine)
 - Docs/API : [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme)
 

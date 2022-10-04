@@ -188,13 +188,13 @@
 
 ## ios
 - الرابط: [ios](https://github.com/AbdelKarimCI/ios)
-- عدد الالتزامات: 1 (2020)
-- آخر التزام: *2020-09-19 - تطبيق فوترة SwiftUI 2 لنظام iOS 14* (دورة الحياة  `@main`، LazyVGrid، ColorPicker، Combine، AppStorage/SceneStorage). 
-- أبرز المزايا: واجهة موحدة لـ iPhone/iPad عبر SwiftUI 2، مخزن حالة Combine ( `BillingStore`)، محرر فاتورة متكامل (DatePicker، TextEditor، ColorPicker)، لوحة LazyVGrid، إعدادات محلية fr/en/ar. 
-- أحدث السجل:
+- عدد الالتزامات: 2 (2020-2022)
+- آخر تحديث: *2022-10-04 - حزمة فوترة iOS 16 / SwiftUI 4 متعددة التطبيقات* ( `FacturationKit` مشترك، أداة سطر أوامر SwiftPM، واجهة REST عبر SwiftNIO، خادم HTML، مثال macOS، لوحة Charts). 
+- أبرز المزايا: ترقية كاملة إلى iOS 16 (NavigationStack/SplitView، Charts)، استخراج المجال إلى  `FacturationKit` (actor async/await)، إضافة تطبيقات CLI / API / Web / Desktop، تحديث الوثائق بثلاث لغات. 
+- السجل الحديث:
+  - 2022-10-04 | ترقية iOS 16 (FacturationKit، CLI، واجهة SwiftNIO، خادم HTML، تطبيق macOS)
   - 2020-09-19 | الإصدار الأول SwiftUI 2 (AppStorage، SceneStorage، LazyVGrid، ColorPicker، Combine)
-- Docs/API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme)
-
+- Docs/API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme) 
 ## java
 - الرابط: [java](https://github.com/AbdelKarimCI/java)
 - عدد الالتزامات: 8 (2014-2021)
