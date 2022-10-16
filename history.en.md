@@ -4,10 +4,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## abp
 - Link: [abp](https://github.com/AbdelKarimCI/abp)
-- Commits: 7 (2019-2022)
-- Last commit: *2022-06-15 - Billing upgrade to ABP 5.3* (.NET 6, Angular 13, console & WPF clients, Facture/DetailFacture rename, refreshed docs FR/EN/AR).
-- Highlights: modular ABP 5.3 stack (Domain/Contracts/Application/EF/HttpApi/Web), REST API + MVC + Angular 13 SPA, .NET 6 console scenario and WPF dashboard, SQL Blob storing for attachments, localization fr/en/ar.
+- Commits: 8 (2019-2022)
+- Last commit: *2022-10-16 - Billing upgrade to ABP 6.0* (.NET 6, Angular 14, richer console & WPF, live Feature/Setting insights).
+- Highlights: modular ABP 6.0 stack (Domain/Contracts/Application/EF/HttpApi/Web), REST API + MVC + Angular 14 SPA, .NET 6 console scenario and WPF dashboard, SQL Blob storing, localization fr/en/ar.
 - Recent history:
+  - 2022-10-16 | ABP 6.0 (.NET 6, Angular 14, console + WPF enhancements)
   - 2022-06-15 | ABP 5.3 (.NET 6, Angular 13, console + WPF clients, Facture rename)
   - 2020-11-10 | ABP 3.3, Angular 10, SQL blob storing, client settings
   - 2020-06-24 | ABP 2.9, Angular 9, blob storing, attachments
@@ -355,6 +356,3 @@ This portfolio lists every active repository and highlights recent activity.
   - 2016-11-15 | Migration to Vue 2
   - 2015-12-03 | Vue.js app for WebApiApp
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme)
-
-
-

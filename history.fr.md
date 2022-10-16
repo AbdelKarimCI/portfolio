@@ -4,10 +4,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## abp
 - Lien : [abp](https://github.com/AbdelKarimCI/abp)
-- Commits : 7 (2019-2022)
-- Dernier commit : *2022-06-15 - Migration Facturation ABP 5.3* (.NET 6, Angular 13, clients console & WPF, renommage Facture/DetailFacture, documentation fr/en/ar).
-- Points clés : plateforme ABP 5.3 modulaire (Domain/Contracts/Application/EF/HttpApi/Web), API REST + MVC + SPA Angular 13, démonstrateurs console .NET 6 et WPF, stockage Blob SQL pour les pièces jointes, localisation fr/en/ar.
+- Commits : 8 (2019-2022)
+- Dernier commit : *2022-10-16 - Migration Facturation ABP 6.0* (.NET 6, Angular 14, clients console & WPF enrichis, Feature/Setting Management renforcé).
+- Points clés : plateforme ABP 6.0 modulaire (Domain/Contracts/Application/EF/HttpApi/Web), API REST + MVC + SPA Angular 14, démonstrateurs console .NET 6 et WPF, stockage Blob SQL, localisation fr/en/ar.
 - Historique récent :
+  - 2022-10-16 | ABP 6.0 (.NET 6, Angular 14, console + WPF enrichies)
   - 2022-06-15 | ABP 5.3 (.NET 6, Angular 13, clients console + WPF, renommage Facture/DetailFacture)
   - 2020-11-10 | ABP 3.3, Angular 10, Blob storing SQL, settings client
   - 2020-06-24 | ABP 2.9, Angular 9, Blob storing, pièces jointes
@@ -368,4 +369,3 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2016-11-15 | Migration vers Vue 2
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
