@@ -48,10 +48,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## aspnetboilerplate
 - Link: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
-- Commits: 3 (2018-2022)
-- Last commit: *2022-02-08 - Upgrade ASP.NET Boilerplate 6.6.1 / .NET 6, Angular 13, console & WPF clients* (EF Core 6.0, shared HTTP client, fr/en/ar localization).
-- Highlights: ABP 6.6.1 across core/app/EF/web, reusable .NET 6 HTTP client, Angular 13 reactive UI, .NET 6 console and WPF showcases, invoice detail service, refreshed docs.
+- Commits: 4 (2018-2022)
+- Last commit: *2022-10-24 - Upgrade to ASP.NET Boilerplate 7.4.0, Angular 14, enhanced console and WPF clients (product active/archive)*.
+- Highlights: ABP 7.4.0 across core/app/EF/web, product active/archive workflow available in every client, richer WPF invoice editor, updated console lifecycle.
 - Recent timeline:
+  - 2022-10-24 | Upgrade to ABP 7.4.0, EF Core 6.0.10, Angular 14, product active flag, MVC/WPF/console improvements
   - 2022-02-08 | Upgrade to ABP 6.6.1, .NET 6, Angular 13, added console & desktop clients
   - 2019-11-05 | Upgrade to ABP 5.1, .NET Core 3.0, Angular 8, EF Core 3.0
   - 2018-12-15 | Initial Facturation solution (ABP 4.3, MVC + Angular 7, EF Core 2.1, multilingual resources)

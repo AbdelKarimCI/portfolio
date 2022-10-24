@@ -48,14 +48,15 @@
 
 ## aspnetboilerplate
 - الرابط: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
-- عدد الالتزامات: 3 (2018-2022)
-- آخر التحديث: *2022-02-08 - ترقية ASP.NET Boilerplate 6.6.1 / .NET 6، Angular 13، عملاء وحدة التحكم وWPF* (Entity Framework Core 6، عميل HTTP مشترك، دعم fr/en/ar).
-- أبرز النقاط: تحديث كامل إلى ABP 6.6.1، واجهة Angular 13 تفاعلية، عميل HTTP قابل لإعادة الاستخدام، تطبيقات عرض .NET 6 (وحدة التحكم وWPF)، خدمة تفاصيل الفاتورة، توثيق محدث.
-- الجدول الزمني الحديث:
+- عدد الالتزامات: 4 (2018-2022)
+- أحدث التغييرات: *2022-10-24 - ترقية ASP.NET Boilerplate 7.4.0، Angular 14، تحسين عملاء وحدة التحكم وWPF (حالة المنتج نشط/مؤرشف)*.
+- أبرز النقاط: ترقية ABP 7.4.0 عبر الطبقات، تدفق حالة المنتج نشط/مؤرشف متاح في كل العملاء، محرر WPF غني لتفاصيل الفاتورة، تحديث سيناريو وحدة التحكم لدورة حياة الفاتورة.
+- الخط الزمني الحديث:
+  - 2022-10-24 | ترقية ABP 7.4.0، EF Core 6.0.10، Angular 14، دعم حالة المنتج، تحسينات MVC/WPF/Console
   - 2022-02-08 | ترقية إلى ABP 6.6.1 و .NET 6 و Angular 13 مع إضافة عملاء وحدة التحكم وWPF
   - 2019-11-05 | ترقية إلى ABP 5.1 و .NET Core 3.0 و Angular 8 و EF Core 3.0
   - 2018-12-15 | إطلاق حل Facturation الأولي (ABP 4.3، MVC + Angular 7، EF Core 2.1، دعم لغات متعدد)
-- المستندات / الواجهات: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
+- الوثائق / الواجهة البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aspnetboilerplate#readme)
 
 ## aws
 - الرابط: [aws](https://github.com/AbdelKarimCI/aws)
