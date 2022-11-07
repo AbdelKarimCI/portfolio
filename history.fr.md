@@ -254,9 +254,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## nextjs
 - Lien : [nextjs](https://github.com/AbdelKarimCI/nextjs)
-- Périmètre : suite Next.js 11 (React 17, TypeScript 4.3) couvrant applicatif web, API REST, CLI `ts-node` et client desktop Electron 13 pour la facturation Client/Produit/Facture.
-- Points clés : pages `clients/produits/factures/rapports`, routes API Next.js pour CRUD, calculs HT/TVA/TTC, stockage en mémoire, script console `billing-cli`, intégration Electron + `desktop:dev`.
-- Historique récent :
+- Périmètre : Suite Next.js 13 (app directory + pages router, React 18, TypeScript 4.8) couvrant web, API REST, CLI et desktop Electron 21 pour la facturation Client/Produit/Facture/Detail.
+- Points cles : app directory (streaming Suspense, next/font), nouveaux ecrans CRUD Next 13, routes API `/api/details`, CLI multi-ressources, Electron 21 (preload renforce, menu masque).
+- Historique recent :
+  - 2022-11-07 | Migration Next.js 13 (React 18, TypeScript 4.8), app directory, routes `/api/details`, CLI etendu, Electron 21.
   - 2021-07-21 | Création du socle Next.js 11 (pages, API, données exemples) + ajout CLI et shell Electron.
 
 ## nodejs

@@ -247,9 +247,10 @@
 
 ## nextjs
 - الرابط: [nextjs](https://github.com/AbdelKarimCI/nextjs)
-- النطاق: حزمة Next.js 11 للفوترة (React 17، TypeScript 4.3) تشمل تطبيق الويب، واجهات REST، سطر أوامر ts-node وعميل سطح المكتب Electron 13 لإدارة العميل/المنتج/الفاتورة.
-- أبرز النقاط: صفحات `clients` و`produits` و`factures` و`rapports`، مسارات API كاملة لعمليات CRUD، حساب الإجماليات HT/TVA/TTC، بيانات تجريبية داخلية، سكريبت `billing-cli`، وتدفق `desktop:dev` باستخدام concurrently وwait-on.
-- آخر المستجدات:
+- النطاق: منصة Next.js 13 (app directory + pages router، React 18، TypeScript 4.8) تدعم الويب وواجهة REST والـ CLI وسطح المكتب Electron 21 لتدفقات العميل/المنتج/الفاتورة/تفاصيل الفاتورة.
+- أبرز الميزات: واجهات app directory مع بث Suspense، مسارات `/api/details` الجديدة، توسيع CLI (list/create/update/delete)، مخزن بيانات في الذاكرة، غلاف Electron 21 مع preload محسن.
+- أحدث المستجدات:
+  - 2022-11-07 | ترقية Next.js 13 (React 18، TypeScript 4.8)، صفحات app directory، مسارات `/api/details`، CLI موسع، Electron 21.
   - 2021-07-21 | إنشاء الواجهة والـ API والبيانات التجريبية مع إضافة الـCLI وغلاف Electron.
 
 ## nodejs
