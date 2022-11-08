@@ -238,12 +238,13 @@
 
 ## maui
 - الرابط: [maui](https://github.com/AbdelKarimCI/maui)
-- عدد الالتزامات: 1 (2022)
-- آخر تحديث: *2022-06-02 - تطبيق فوترة .NET MAUI 6* (لوحة معلومات، CRUD للعملاء والمنتجات والفواتير، قاعدة SQLite محلية، نمط MVVM باستخدام CommunityToolkit.Mvvm، تنقل Shell متعدد الألسنة).
-- أبرز المزايا: هيكلية MAUI 6 مع Shell وحقن التبعيات وCommunityToolkit.Mvvm، تخزين SQLite محلي مع بيانات تجريبية، صفحات CRUD كاملة ولوحة مؤشرات تحليلية.
-- الأحداث الأخيرة:
-  - 2022-06-02 | الإصدار الأول MAUI 6 (تدفقات CRUD، بيانات SQLite تجريبية، لوحة تحكم جاهزة)
-- التوثيق: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/maui#readme)
+- عدد الالتزامات: 2 (2022)
+- آخر التزام: *2022-11-08 - ترقية BillingSuite إلى .NET 7 (MAUI 7.0.49، واجهة Minimal API، Blazor Server، سطر أوامر .NET 7، تطبيق WPF).* 
+- أبرز النقاط: ترقية MAUI إلى .NET 7، استخراج النواة المشتركة BillingSuite.Domain، إضافة مشاريع Minimal API و Blazor Server والكونسول وعميل WPF مع الحفاظ على تطبيق MAUI و SQLite و CommunityToolkit 2.0/8.0.
+- السجل الحديث:
+  - 2022-11-08 | ترقية .NET 7 وإطلاق مشاريع API/Blazor/console/WPF ومستودع الذاكرة المشتركة.
+  - 2022-06-02 | إطلاق MAUI 6 (CRUD كامل، بيانات SQLite أولية، لوحة معلومات).
+- المستندات/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/maui#readme)
 
 ## nextjs
 - الرابط: [nextjs](https://github.com/AbdelKarimCI/nextjs)

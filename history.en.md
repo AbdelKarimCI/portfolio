@@ -239,12 +239,13 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## maui
 - Link: [maui](https://github.com/AbdelKarimCI/maui)
-- Commits: 1 (2022)
-- Last commit: *2022-06-02 - .NET MAUI 6 billing application* (dashboard, full clients/products/invoices CRUD, local SQLite storage, CommunityToolkit.Mvvm MVVM, multi-tab Shell navigation).
-- Highlights: MAUI 6 architecture with Shell navigation, dependency injection and CommunityToolkit.Mvvm, local SQLite persistence with demo seed data, dedicated CRUD pages and an analytics dashboard.
+- Commits: 2 (2022)
+- Latest commit: *2022-11-08 - BillingSuite .NET 7 upgrade (MAUI 7.0.49, Minimal API, Blazor Server, .NET 7 console, WPF desktop).* 
+- Highlights: upgraded to .NET 7, introduced shared BillingSuite.Domain, added Minimal API backend, Blazor Server UI, .NET 7 console, and WPF desktop clients while keeping the MAUI shell with SQLite + CommunityToolkit 2.0/8.0.
 - Recent history:
-  - 2022-06-02 | Initial MAUI 6 release (CRUD flows, SQLite seed, dashboard readiness)
-- Docs: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/maui#readme)
+  - 2022-11-08 | .NET 7 upgrade plus new API/Blazor/console/WPF apps and in-memory repository.
+  - 2022-06-02 | Initial MAUI 6 launch (full CRUD, SQLite seed data, dashboard).
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/maui#readme)
 
 ## nextjs
 - Link: [nextjs](https://github.com/AbdelKarimCI/nextjs)

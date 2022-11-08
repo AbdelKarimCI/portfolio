@@ -245,11 +245,12 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## maui
 - Lien : [maui](https://github.com/AbdelKarimCI/maui)
-- Commits : 1 (2022)
-- Dernier commit : *2022-06-02 - Application .NET MAUI 6 de facturation* (tableau de bord, CRUD clients/produits/factures, SQLite locale, MVVM CommunityToolkit.Mvvm, Shell multi-onglets).
-- Points cles : architecture MAUI 6 moderne (Shell, DI, CommunityToolkit.Mvvm), persistance locale SQLite avec donnees de demonstration, pages CRUD completes (clients, produits, factures) et tableau de bord analytique.
+- Commits : 2 (2022)
+- Dernier commit : *2022-11-08 - Suite BillingSuite .NET 7 multi-applications (MAUI 7.0.49, API REST, Blazor Server, console .NET 7, WPF).* 
+- Points cles : migration vers .NET 7, extraction du noyau partage BillingSuite.Domain, ajout des projets Minimal API, Blazor Server, console .NET 7 et desktop WPF, maintien du client MAUI avec SQLite locale et CommunityToolkit 2.0/8.0.
 - Historique recent :
-  - 2022-06-02 | Initialisation MAUI 6 (CRUD complet, SQLite seed, Dashboard)
+  - 2022-11-08 | Upgrade .NET 7 + nouveaux projets API/Blazor/console/WPF, depot memoire partage.
+  - 2022-06-02 | Initialisation MAUI 6 (CRUD complet, SQLite seed, dashboard).
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/maui#readme)
 
 ## nextjs
