@@ -140,9 +140,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## dotnet core
 - Lien : [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
-- Commits : 7 (2016-2021)
-- Dernier commit : *2021-11-12 - Migration vers .NET 6.0* (hosting minimal ASP.NET Core, EF Core 6, WebMvcApp, DesktopAppNet, C# 10).
+- Commits : 8 (2016-2022)
+- Dernier commit : *2022-11-16 - Migration vers .NET 7.0* (records C# 11, DateOnly, EF Core 7 ExecuteUpdate/Delete, API REST + minimal API /api/summary).
 - Historique recent :
+  - 2022-11-16 | Migration vers .Net 7.0 (records immuables, DateOnly, EF Core 7, Swagger, endpoints minimal API)
   - 2021-11-12 | Migration vers .Net 6.0 (hosting minimal, EF Core 6, MVC Razor, client WPF, console C# 10)
   - 2020-11-11 | Migration vers .Net 5.0 (compression HTTP, EF Core 5  `AsSplitQuery`, C# 9) 
   - 2019-12-09 | Migration vers .Net Core 3.1 (generic host, endpoints, EF Core 3.1 async)
