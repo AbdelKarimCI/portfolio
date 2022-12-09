@@ -178,10 +178,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## fsharp
 - Lien : [fsharp](https://github.com/AbdelKarimCI/fsharp)
-- Commits : 2 (2021)
-- Dernier commit : *2021-11-16 - Migration .NET 6 / F# 6 et CRUD complet* (BillingStore en mémoire, scénarios console/web/API/WPF).
-- Points cles : domaine partagé sécurisé (`BillingStore`), CRUD complet, formulaires MVC, API élargie, application bureau interactive.
+- Commits : 3 (2021-2022)
+- Dernier commit : *2022-12-08 - Migration .NET 7 / F# 7 et tableau de bord unifié* (module Reporting, console dashboard, API summary, web cartes, WPF bandeau).
+- Points cles : domaine partagé (`BillingStore`), agrégats `Reporting` (top clients/produits, aging), console F# 7, endpoint `GET /api/reports/summary`, tableaux web et WPF synchronisés.
 - Historique recent :
+  - 2022-12-08 | Passage .NET 7 / F# 7, module Reporting, dashboard console/web/API/WPF
   - 2021-11-16 | Migration .NET 6, nouveaux formulaires MVC, API élargie, WPF interactif
   - 2021-07-03 | Création du socle (Billing.Core, Console, Web MVC, API REST, Desktop WPF)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/fsharp#readme)

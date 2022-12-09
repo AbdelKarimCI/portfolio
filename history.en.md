@@ -172,10 +172,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## fsharp
 - Link: [fsharp](https://github.com/AbdelKarimCI/fsharp)
-- Commits: 2 (2021)
-- Last commit: *2021-11-16 - .NET 6 / F# 6 upgrade with full CRUD* (in-memory BillingStore, forms, desktop improvements).
-- Highlights: shared store with guards, full CRUD across console/web/API/WPF, expanded REST surface, interactive desktop client.
+- Commits: 3 (2021-2022)
+- Last commit: *2022-12-08 - .NET 7 / F# 7 upgrade with unified dashboard* (Reporting module, console dashboard, API summary, web cards, WPF banner).
+- Highlights: shared store (`BillingStore`), new `Reporting` aggregates (top clients/products, aging), F# 7 console dashboard, `GET /api/reports/summary`, synchronized web & WPF dashboards.
 - Recent history:
+  - 2022-12-08 | Upgraded to .NET 7 / F# 7, added reporting module and dashboards across console/API/web/WPF
   - 2021-11-16 | Upgraded to .NET 6, added MVC forms, extended REST endpoints, richer WPF UI
   - 2021-07-03 | Initial Billing.Core + console/web/API/WPF foundation
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/fsharp#readme)
