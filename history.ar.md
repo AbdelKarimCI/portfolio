@@ -28,22 +28,23 @@
 
 ## angular
 - الرابط: [angular](https://github.com/AbdelKarimCI/angular)
-- عدد الالتزامات: 13 (2014-2022)
-- آخر التزام: *2022-06-09 - حزمة Angular 14 متعددة المنصات* (CLI 14.0.x، TypeScript 4.7، RxJS 7.5، واجهة برمجة التطبيقات Express، واجهة سطر أوامر TypeScript، تطبيق سطح مكتب Electron, typed reactive forms, API `inject()`).
-- أبرز النقاط: Angular 14 typed reactive forms + API `inject()`, Node/Express 4.18 `server/` مع `BillingDataStore`, TypeScript CLI (`tools/console`), سطح مكتب Electron (`desktop/`).
+- عدد الالتزامات: 14 (2014-2022)
+- آخر التزام: *2022-12-12 - حزمة Angular 15 متعددة المنصات* (CLI 15.0.x، TypeScript 4.8، مكونات مستقلة، `bootstrapApplication`، تحليلات Express 4.18، واجهة CLI TypeScript محسنة، سطح مكتب Electron).
+- أبرز النقاط: تطبيق Angular 15 مستقل (`bootstrapApplication` + `provideHttpClient/Animations/ServiceWorker`)، واجهة Node/Express 4.18 مع `/api/analytics/summary`، واجهة CLI بـ TypeScript (`factures update`، `analytics summary`)، غلاف Electron، نماذج ومستودع مشترك في `shared/`.
 - أحدث السجل:
-  - 2022-06-09 | حزمة Angular 14 متعددة المنصات (typed reactive forms, API `inject()`, Express 4.18)
-  - 2021-11-08 | حزمة Angular 13 متعددة المنصات (ويب/API/وحدة تحكم/سطح مكتب)
-  - 2021-06-07 | الانتقال إلى Angular 12
-  - 2020-11-26 | الانتقال إلى Angular 11
-  - 2020-08-07 | الانتقال إلى Angular 10
-  - 2020-02-18 | الانتقال إلى Angular 9
-  - 2019-06-06 | الانتقال إلى Angular 8
-  - 2018-10-25 | الانتقال إلى Angular 7
-  - 2018-05-30 | الانتقال إلى Angular 6
-  - 2017-11-28 | الانتقال إلى Angular 5 (HttpClient، CLI 1.5، RxJS 5.5)
-  - 2017-04-05 | الانتقال إلى Angular 4 واعتماد Angular CLI
-  - 2016-09-30 | الانتقال إلى Angular 2
+  - 2022-12-12 | حزمة Angular 15 متعددة المنصات (مكونات مستقلة، واجهة تحليلات، CLI أغنى)
+  - 2022-06-09 | حزمة Angular 14 متعددة المنصات (نماذج معنونة، `inject()`، Express 4.18)
+  - 2021-11-08 | حزمة Angular 13 متعددة المنصات (ويب/API/CLI/سطح مكتب)
+  - 2021-06-07 | الترقية إلى Angular 12
+  - 2020-11-26 | الترقية إلى Angular 11
+  - 2020-08-07 | الترقية إلى Angular 10
+  - 2020-02-18 | الترقية إلى Angular 9
+  - 2019-06-06 | الترقية إلى Angular 8
+  - 2018-10-25 | الترقية إلى Angular 7
+  - 2018-05-30 | الترقية إلى Angular 6
+  - 2017-11-28 | الترقية إلى Angular 5 (HttpClient، CLI 1.5، RxJS 5.5)
+  - 2017-04-05 | الترقية إلى Angular 4 واعتماد Angular CLI
+  - 2016-09-30 | الترقية إلى Angular 2
 - الوثائق/واجهة البرمجة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## aspnetboilerplate

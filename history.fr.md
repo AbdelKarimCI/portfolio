@@ -35,10 +35,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## angular
 - Lien : [angular](https://github.com/AbdelKarimCI/angular)
-- Commits : 13 (2014-2022)
-- Dernier commit : *2022-06-09 - Suite Angular 14 multi-plateforme* (CLI 14.0.x, TypeScript 4.7, RxJS 7.5, formulaires reactifs types, API `inject`, Express 4.18, console TypeScript, desktop Electron).
-- Points cles : SPA Angular 14 avec formulaires reactifs types et API `inject`, API Node/Express 4.18 `server/` partageant `BillingDataStore`, CLI TypeScript (`tools/console`), shell desktop Electron (`desktop/`), modeles et magasin communs dans `shared/`.
+- Commits : 14 (2014-2022)
+- Dernier commit : *2022-12-12 - Suite Angular 15 multi-plateforme* (CLI 15.0.x, TypeScript 4.8, composants standalone, bootstrapApplication, analytics Express 4.18, console TypeScript enrichie, desktop Electron).
+- Points cles : SPA Angular 15 standalone (`bootstrapApplication` + providers `provideHttpClient`, `provideAnimations`, `provideServiceWorker`), API Node/Express 4.18 avec `/api/analytics/summary`, CLI TypeScript (`tools/console` - `factures update` & `analytics summary`), shell desktop Electron (`desktop/`), modèles et magasin partagés (`shared/`).
 - Historique recent :
+  - 2022-12-12 | Suite Angular 15 multi-plateforme (standalone, analytics API, CLI enrichie)
   - 2022-06-09 | Suite Angular 14 multi-plateforme (formulaires types, API `inject`, Express 4.18)
   - 2021-11-08 | Suite Angular 13 multi-plateforme (web/API/console/desktop)
   - 2021-06-07 | Migration vers Angular 12

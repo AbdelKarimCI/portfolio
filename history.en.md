@@ -28,10 +28,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## angular
 - Link: [angular](https://github.com/AbdelKarimCI/angular)
-- Commits: 13 (2014-2022)
-- Latest commit: *2022-06-09 - Angular 14 multi-platform billing suite* (CLI 14.0.x, TypeScript 4.7, RxJS 7.5, typed reactive forms, `inject` API, Express 4.18, TypeScript console, Electron desktop).
-- Highlights: Angular 14 SPA with typed reactive forms and the `inject()` API, Node/Express 4.18 `server/` sharing `BillingDataStore`, TypeScript CLI (`tools/console`), Electron desktop shell (`desktop/`), common models/data in `shared/`.
+- Commits: 14 (2014-2022)
+- Latest commit: *2022-12-12 - Angular 15 multi-platform suite* (CLI 15.0.x, TypeScript 4.8, standalone components, bootstrapApplication, Express 4.18 analytics, enhanced TypeScript console, Electron desktop).
+- Highlights: Angular 15 standalone SPA (`bootstrapApplication` + `provideHttpClient/Animations/ServiceWorker`), Node/Express 4.18 API with `/api/analytics/summary`, TypeScript CLI (`factures update`, `analytics summary`), Electron shell, shared models/store in `shared/`.
 - Recent history:
+  - 2022-12-12 | Angular 15 multi-platform suite (standalone, analytics API, richer CLI)
   - 2022-06-09 | Angular 14 multi-platform suite (typed forms, `inject()`, Express 4.18)
   - 2021-11-08 | Angular 13 multi-platform billing suite (web/API/CLI/desktop)
   - 2021-06-07 | Upgrade to Angular 12
