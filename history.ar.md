@@ -1,4 +1,4 @@
-﻿# فهرس المستودعات
+# فهرس المستودعات
 
 يعرض هذا الملف جميع المستودعات النشطة (بها التزام واحد على الأقل) ويسلط الضوء على أحدث التغييرات.
 
@@ -333,9 +333,9 @@
 ## swift
 - الرابط: [swift](https://github.com/AbdelKarimCI/swift)
 - عدد الالتزامات: 13 (2015-2024)
-- آخر التزام: *2024-09-25 - حزمة فوترة Swift 5.7* (التحقق من البريد الإلكتروني عبر RegexBuilder، أوامر CLI للتفاصيل، تفاصيل API Vapor، ورقة SwiftUI، عامل `Duration`، عميل UIKit قديم).
+- آخر التزام: *2023-01-11 - حزمة فوترة Swift 5.8* (أمر CLI `factures details list`, واجهة Vapor 4.65 `GET /api/factures/:numero/details`, ورقة SwiftUI لإدارة السطور، عامل `ContinuousClock.sleep`, عميل UIKit تاريخي).
 - أحدث السجل: 2024-09-25 | 2022-03-15 | 2021-10-04 | 2021-05-05 | 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27.
-  - 2024-09-25 | حزمة فوترة Swift 5.7 (التحقق باستخدام RegexBuilder، أمر CLI `factures details`، تفاصيل API Vapor، ورقة SwiftUI، عامل `Duration`)
+  - 2023-01-11 | حزمة فوترة Swift 5.8 (أمر CLI `factures details list`, واجهة Vapor 4.65 `GET /api/factures/:numero/details`, ورقة SwiftUI لإدارة السطور، عامل `ContinuousClock.sleep`)
   - 2022-03-15 | جناح Swift 5.6 (AsyncStream، CLI محدّثة، تقارير Vapor SSE، تطبيق SwiftUI بزمن حقيقي، عامل دفعات)
   - 2021-10-04 | جناح Swift 5.5 (نطاق مشترك، actor للتخزين، CLI غير متزامن، Vapor Leaf، تطبيق SwiftUI مكتبي)
   - 2021-05-05 | الترقية إلى Swift 5.4 (SwiftPM CLI، إعداد بيئي، Xcode 12.5)

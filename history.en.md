@@ -335,9 +335,9 @@ This portfolio lists every active repository and highlights recent activity.
 ## swift
 - Link: [swift](https://github.com/AbdelKarimCI/swift)
 - Commits: 13 (2015-2024)
-- Latest commit: *2024-09-25 - Swift 5.7 billing suite* (RegexBuilder e-mail validation, CLI detail commands, Vapor detail endpoints, SwiftUI detail sheet, `Duration` worker, legacy UIKit client).
+- Latest commit: *2023-01-11 - Swift 5.8 billing suite* (CLI `factures details list`, Vapor 4.65 GET /api/factures/:numero/details, SwiftUI detail sheet, `ContinuousClock.sleep` worker, legacy UIKit client).
 - Recent history: 2024-09-25 | 2022-03-15 | 2021-10-04 | 2021-05-05 | 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27.
-  - 2024-09-25 | Swift 5.7 billing suite (RegexBuilder validation, CLI `factures details`, Vapor detail endpoints, SwiftUI management sheet, `Duration` worker)
+  - 2023-01-11 | Swift 5.8 billing suite (CLI `factures details list`, Vapor 4.65 GET /api/factures/:numero/details, SwiftUI management sheet, `ContinuousClock.sleep` worker)
   - 2022-03-15 | Swift 5.6 billing suite (AsyncStream actor, modern CLI, Vapor SSE, live SwiftUI desktop, batch worker)
   - 2021-10-04 | Swift 5.5 billing suite (modular core, actor-backed repository, async CLI, Vapor 4/Leaf, SwiftUI 3 desktop)
   - 2021-05-05 | Swift 5.4 upgrade (SwiftPM CLI, environment configuration, Xcode 12.5)
