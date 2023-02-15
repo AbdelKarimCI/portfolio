@@ -98,13 +98,13 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## cobol
 - Link: [cobol](https://github.com/AbdelKarimCI/cobol)
-- Commits: 1 (2021-06-27)
-- Last commit: *2021-06-27 - Multi-application COBOL billing suite* (OO repository class, SCREEN SECTION desktop, CGI web portal, REST JSON handler, batch totals).
-- Highlights: OO `BILLING-REPOSITORY`, `JSON GENERATE`, console/desktop/CGI/REST/batch flows, sample data in `data/`.
+- Commits: 2 (2021-2024)
+- Last commit: *2024-06-30 - COBOL 2023 upgrade with full CRUD and JSON state export*.
+- Highlights: unified repository/service layer, audit trail, enriched console/desktop/API/CGI flows, `Initialize-Sample-Data` seeding.
 - Recent history:
+  - 2024-06-30 | Upgrade to ISO/IEC 1989:2023, CRUD for clients/products/invoices/details, refreshed docs
   - 2021-06-27 | Initial release (COBOL 2014 OO console, SCREEN SECTION desktop, CGI web, REST JSON API, batch report)
 - Docs: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/cobol#readme)
-
 ## blazor
 - Link: [blazor](https://github.com/AbdelKarimCI/blazor)
 - Commits: 3 (2019-2020)
