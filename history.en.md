@@ -275,9 +275,10 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## php
 - Link: [php](https://github.com/AbdelKarimCI/php)
-- Commits: 12 (2015-2022)
-- Latest commit: *2022-03-14 - Laravel 9.0 / PHP 8.1* (PHP 8.1 enum statuses, `Route::apiResource` + FormRequest/JsonResource API, Vue 2 desktop SPA, interactive `billing:interactive` artisan command).
+- Commits: 13 (2015-2023)
+- Latest commit: *2023-04-18 - Laravel 10.0 / PHP 8.2* (Vite + Bootstrap 5 UI, extended `billing:interactive`, end-to-end API test, refreshed 2023 seeders).
 - Recent history:
+  - 2023-04-18 | Laravel 10.0 + PHP 8.2 (Vite + Bootstrap 5, extended artisan console, end-to-end API test)
   - 2022-03-14 | Laravel 9.0 + PHP 8.1 (FactureStatus enum, Vue desktop SPA, interactive artisan CLI)
   - 2020-09-15 | Laravel 8.0 + PHP >= 7.3
   - 2020-03-17 | Laravel 7.0 + PHP >= 7.2.5
@@ -364,3 +365,4 @@ This portfolio lists every active repository and highlights recent activity.
   - 2016-11-15 | Migration to Vue 2
   - 2015-12-03 | Vue.js app for WebApiApp
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/dotnet-core#readme)
+

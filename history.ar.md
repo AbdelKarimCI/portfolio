@@ -274,16 +274,18 @@
 
 ## php
 - الرابط: [php](https://github.com/AbdelKarimCI/php)
-- عدد التكرارات: 12 (2015-2022)
-- آخر تحديث: *2022-03-14 - Laravel 9.0 / PHP 8.1* (حالات enum في PHP 8.1، واجهة `Route::apiResource` مع FormRequest/JsonResource، تطبيق مكتب Vue 2 SPA، أمر Artisan تفاعلي `billing:interactive`).
-- السجل الحديث:
-  - 2022-03-14 | Laravel 9.0 + PHP 8.1 (تعداد FactureStatus، تطبيق مكتب Vue، أمر Artisan تفاعلي)
+- عدد الالتزامات: 13 (2015-2023)
+- آخر تحديث: *2023-04-18 - Laravel 10.0 / PHP 8.2* (واجهة Vite + Bootstrap 5، أمر `billing:interactive` موسّع، اختبار API متكامل، بيانات Seeders لعام 2023).
+- السجل الأخير:
+  - 2023-04-18 | Laravel 10.0 + PHP 8.2 (Vite + Bootstrap 5، أوامر artisan موسّعة، اختبار API متكامل)
+  - 2022-03-14 | Laravel 9.0 + PHP 8.1 (تعداد FactureStatus، تطبيق Vue للمكتب، أمر artisan تفاعلي)
   - 2020-09-15 | Laravel 8.0 + PHP >= 7.3
   - 2020-03-17 | Laravel 7.0 + PHP >= 7.2.5
   - 2019-09-13 | Laravel 6.0 LTS + PHP >= 7.2
   - 2019-03-07 | Laravel 5.8 + PHP 7.3
-  - 2018-09-19 | Laravel 5.7 (تحقق البريد)
+  - 2018-09-19 | Laravel 5.7 (تفعيل البريد الإلكتروني)
   - 2018-03-20 | Laravel 5.5 LTS + PHP 7.2
+- التوثيق/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## python
 - الرابط: [python](https://github.com/AbdelKarimCI/python)
@@ -357,3 +359,4 @@
 - آخر تحديث: *2022-08-12 - حزمة Vue 2.7 \ Naruto\* (Vue 2.7.14، Vue Router 3.5.4، صفحة `/dashboard`، واجهة Express 4.18.1، تطبيق Electron 19، سطر أوامر Node بالأمر `status` وخيار `--json`).
 - الأحداث الأخيرة: 2022-08-12 | Vue 2.7 \Naruto\، 2021-08-14 | Vue 3.2، 2020-10-15 | Vue 3.0، 2019-02-07 | Vue 2.6، 2017-10-17 | Vue 2.5، 2016-11-15 | Vue 2.0، 2015-12-03 | Vue 1.0.
 - التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+

@@ -281,15 +281,16 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## php
 - Lien : [php](https://github.com/AbdelKarimCI/php)
-- Commits : 12 (2015-2022)
-- Dernier commit : *2022-03-14 - Laravel 9.0 / PHP 8.1* (statuts enum PHP 8.1, API `Route::apiResource` + FormRequest/JsonResource, SPA bureau Vue 2, commande artisan `billing:interactive`).
-- Historique recent :
+- Commits : 13 (2015-2023)
+- Dernier commit : *2023-04-18 - Laravel 10.0 / PHP 8.2* (Vite + Bootstrap 5, commande `billing:interactive` enrichie, test API bout-en-bout, seeders 2023).
+- Historique récent :
+  - 2023-04-18 | Laravel 10.0 + PHP 8.2 (Vite + Bootstrap 5, console artisan étendue, test API bout-en-bout)
   - 2022-03-14 | Laravel 9.0 + PHP 8.1 (enum FactureStatus, SPA bureau Vue, artisan interactif)
   - 2020-09-15 | Laravel 8.0 + PHP >= 7.3
   - 2020-03-17 | Laravel 7.0 + PHP >= 7.2.5
   - 2019-09-13 | Laravel 6.0 LTS + PHP >= 7.2
   - 2019-03-07 | Laravel 5.8 + PHP 7.3
-  - 2018-09-19 | Laravel 5.7 + verification e-mail
+  - 2018-09-19 | Laravel 5.7 (vérification e-mail)
   - 2018-03-20 | Laravel 5.5 LTS + PHP 7.2
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/php#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
@@ -377,3 +378,4 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2016-11-15 | Migration vers Vue 2
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
