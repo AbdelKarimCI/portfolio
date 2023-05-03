@@ -1,4 +1,4 @@
-﻿# فهرس المستودعات
+# فهرس المستودعات
 
 يعرض هذا الملف جميع المستودعات النشطة (بها التزام واحد على الأقل) ويسلط الضوء على أحدث التغييرات.
 
@@ -260,9 +260,10 @@
 
 ## nodejs
 - الرابط: [nodejs](https://github.com/AbdelKarimCI/nodejs)
-- النطاق: حزمة Node.js 2021 (TypeScript 4.3، Express 4، React 17/Vite 2، سطر أوامر Commander 7، تطبيق سطح مكتب Electron 13) تغطي تطبيقات الويب وواجهات REST والكونسول وسطح المكتب.
+- النطاق: حزمة Node.js 20 (TypeScript 5، Express 4.18، React 18/Vite 4، Commander 10 CLI، Electron 24) تغطي الويب وواجهة REST وسطر الأوامر وسطح المكتب مع سيناريوهات CRUD كاملة.
 - أبرز النقاط: حزمة مشتركة `@billing/domain`، واجهة REST مبنية على Express مع Zod وCORS وMorgan، لوحة React/Vite، أداة CLI `billing`، غلاف Electron مع قناة IPC.
 - أحدث التحديثات:
+  - 2024-05-03 | الترقية إلى Node.js 20 وTypeScript 5 وReact 18/Vite 4، تنفيذ CRUD كامل (العملاء/المنتجات/الفواتير/الأسطر)، تحديثات CLI وسطح المكتب عبر IPC
   - 2021-07-25 | الإطلاق الأول للحزمة متعددة التطبيقات (دومين TypeScript، واجهة Express، واجهة React/Vite، أداة Commander، غلاف Electron).
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/nodejs#readme)## react
 

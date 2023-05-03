@@ -261,9 +261,10 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## nodejs
 - Link: [nodejs](https://github.com/AbdelKarimCI/nodejs)
-- Scope: Node.js 2021 suite (TypeScript 4.3, Express 4, React 17/Vite 2, Commander 7 CLI, Electron 13 desktop) covering web/API/console/desktop scenarios.
-- Key highlights: shared `@billing/domain` package, Express REST API (Zod validation, CORS, Morgan logs), React/Vite dashboard, `billing` CLI, Electron shell with IPC bridge.
+- Scope: Node.js 20 suite (TypeScript 5, Express 4.18, React 18/Vite 4, Commander 10 CLI, Electron 24 desktop) covering web/API/CLI/desktop with full CRUD demos.
+- Key highlights: shared `@billing/domain` with Zod 3.21 validation, Express CRUD endpoints (clients/products/invoices/lines), React 18 forms, enhanced CLI and Electron bridge.
 - Recent history:
+  - 2024-05-03 | Upgraded to Node.js 20, TypeScript 5, React 18/Vite 4, full CRUD (clients/products/invoices/lines), CLI and IPC desktop updates
   - 2021-07-25 | Initial multi-application release (TypeScript domain, Express API, React/Vite UI, Commander CLI, Electron shell).
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/nodejs#readme)## ios
 

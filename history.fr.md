@@ -267,7 +267,7 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## nodejs
 - Lien : [nodejs](https://github.com/AbdelKarimCI/nodejs)
-- Périmètre : suite Node.js 2021 (TypeScript 4.3, Express 4, React 17/Vite 2, CLI Commander 7, Electron 13) couvrant web, API, console et desktop.
+- Périmètre : suite Node.js 20 (TypeScript 5, Express 4.18, React 18/Vite 4, CLI Commander 10, Electron 24) couvrant web/API/console/desktop avec CRUD complet.
 - Points clés : package partagé `@billing/domain`, API Express (Zod, CORS, Morgan), UI React/Vite, CLI `billing`, client Electron avec passerelle IPC.
 - Historique récent :
   - 2021-07-25 | Publication multi-applications (domaine TypeScript, API Express, UI React/Vite, CLI Commander, client Electron).
