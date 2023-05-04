@@ -28,10 +28,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## angular
 - Link: [angular](https://github.com/AbdelKarimCI/angular)
-- Commits: 14 (2014-2022)
-- Latest commit: *2022-12-12 - Angular 15 multi-platform suite* (CLI 15.0.x, TypeScript 4.8, standalone components, bootstrapApplication, Express 4.18 analytics, enhanced TypeScript console, Electron desktop).
-- Highlights: Angular 15 standalone SPA (`bootstrapApplication` + `provideHttpClient/Animations/ServiceWorker`), Node/Express 4.18 API with `/api/analytics/summary`, TypeScript CLI (`factures update`, `analytics summary`), Electron shell, shared models/store in `shared/`.
+- Commits: 15 (2014-2023)
+- Last commit: *2023-05-04 - Angular 16 multi-platform suite* (CLI 16.0.x, TypeScript 5.0, signals + takeUntilDestroyed, API detail CRUD, desktop Electron).
+- Key points: Angular 16 standalone SPA (signals `toSignal`/`computed`, `takeUntilDestroyed`, bootstrap with `provideZoneChangeDetection`, `provideHttpClient(withFetch())`, `provideAnimationsAsync`, `provideServiceWorker`), Node/Express 4.18 API with `/api/analytics/summary` and `/api/factures/:id/details`, TypeScript CLI (`tools/console` - `factures details *` commands), Electron desktop shell, shared models/store (`shared/`).
 - Recent history:
+  - 2023-05-04 | Angular 16 (signals, takeUntilDestroyed, invoice detail CRUD, CLI `factures details *`)
   - 2022-12-12 | Angular 15 multi-platform suite (standalone, analytics API, richer CLI)
   - 2022-06-09 | Angular 14 multi-platform suite (typed forms, `inject()`, Express 4.18)
   - 2021-11-08 | Angular 13 multi-platform billing suite (web/API/CLI/desktop)

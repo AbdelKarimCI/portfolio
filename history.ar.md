@@ -1,4 +1,4 @@
-# فهرس المستودعات
+﻿# فهرس المستودعات
 
 يعرض هذا الملف جميع المستودعات النشطة (بها التزام واحد على الأقل) ويسلط الضوء على أحدث التغييرات.
 
@@ -28,10 +28,11 @@
 
 ## angular
 - الرابط: [angular](https://github.com/AbdelKarimCI/angular)
-- عدد الالتزامات: 14 (2014-2022)
-- آخر التزام: *2022-12-12 - حزمة Angular 15 متعددة المنصات* (CLI 15.0.x، TypeScript 4.8، مكونات مستقلة، `bootstrapApplication`، تحليلات Express 4.18، واجهة CLI TypeScript محسنة، سطح مكتب Electron).
-- أبرز النقاط: تطبيق Angular 15 مستقل (`bootstrapApplication` + `provideHttpClient/Animations/ServiceWorker`)، واجهة Node/Express 4.18 مع `/api/analytics/summary`، واجهة CLI بـ TypeScript (`factures update`، `analytics summary`)، غلاف Electron، نماذج ومستودع مشترك في `shared/`.
+- عدد الالتزامات: 15 (2014-2023)
+- آخر التزام: *2023-05-04 - حزمة Angular 16 متعددة المنصات* (CLI 16.0.x، TypeScript 5.0، إشارات مع `takeUntilDestroyed`، CRUD لتفاصيل الواجهة البرمجية، سطح مكتب Electron).
+- أبرز النقاط: تطبيق SPA مستقل بـ Angular 16 (إشارات `toSignal`/`computed`, الدالة `takeUntilDestroyed`, الإقلاع باستخدام `provideZoneChangeDetection`, `provideHttpClient(withFetch())`, `provideAnimationsAsync`, `provideServiceWorker`)، واجهة Node/Express 4.18 مع المسارين `/api/analytics/summary` و`/api/factures/:id/details`, واجهة CLI بـ TypeScript (`tools/console` - أوامر `factures details *`), غلاف سطح مكتب Electron، نماذج ومستودع مشترك في `shared/`.
 - أحدث السجل:
+  - 2023-05-04 | Angular 16 (الإشارات، `takeUntilDestroyed`, CRUD لتفاصيل الفاتورة، أوامر CLI `factures details *`)
   - 2022-12-12 | حزمة Angular 15 متعددة المنصات (مكونات مستقلة، واجهة تحليلات، CLI أغنى)
   - 2022-06-09 | حزمة Angular 14 متعددة المنصات (نماذج معنونة، `inject()`، Express 4.18)
   - 2021-11-08 | حزمة Angular 13 متعددة المنصات (ويب/API/CLI/سطح مكتب)
@@ -51,6 +52,7 @@
 - الرابط: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
 - عدد الالتزامات: 4 (2018-2022)
 - أحدث التغييرات: *2022-10-24 - ترقية ASP.NET Boilerplate 7.4.0، Angular 14، تحسين عملاء وحدة التحكم وWPF (حالة المنتج نشط/مؤرشف)*.
+  - 2023-05-04 | Angular 16 (??????، takeUntilDestroyed، CRUD ?????? ???????، ???? CLI `factures details *`)
 - أبرز النقاط: ترقية ABP 7.4.0 عبر الطبقات، تدفق حالة المنتج نشط/مؤرشف متاح في كل العملاء، محرر WPF غني لتفاصيل الفاتورة، تحديث سيناريو وحدة التحكم لدورة حياة الفاتورة.
 - الخط الزمني الحديث:
   - 2022-10-24 | ترقية ABP 7.4.0، EF Core 6.0.10، Angular 14، دعم حالة المنتج، تحسينات MVC/WPF/Console
