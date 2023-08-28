@@ -221,9 +221,10 @@
 
 ## kotlin
 - الرابط: [kotlin](https://github.com/AbdelKarimCI/kotlin)
-- عدد الالتزامات: 8 (2016-2023)
-- آخر التزام: *2023-01-30 - حزمة Kotlin 1.8 متعددة التطبيقات* (DSL `issueInvoice` مع context receiver، Ktor 2.2.2، نماذج Kotlin/JS، أوامر CLI لعمليات CRUD، سطح مكتب، Android).
+- عدد الالتزامات: 9 (2016-2023)
+- آخر التزام: *2023-08-28 - حزمة Kotlin 1.9 متعددة التطبيقات* (Kotlin 1.9.10، Java 17، Gradle 8/AGP 8.1، توحيد التحقق BillingResult عبر واجهة Ktor، SPA الويب، CLI، سطح المكتب، Android).
 - السجل الحديث:
+  - 2023-08-28 | حزمة Kotlin 1.9 متعددة التطبيقات (Kotlin 1.9.10، Java 17، تكامل Swagger مع Ktor 2.3.3، SPA Kotlin/JS 0.9.1، تحديثات CLI/سطح المكتب/Android)
   - 2023-01-30 | حزمة Kotlin 1.8 متعددة التطبيقات
   - 2022-06-15 | حزمة Kotlin 1.7 متعددة التطبيقات
   - 2021-12-02 | حزمة كوتلن 1.6 متعددة التطبيقات
