@@ -126,10 +126,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## clean architecture
 - Lien : [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
-- Commits : 8 (2018-2022)
-- Dernier commit : *2022-09-12 - Ardalis Clean Architecture .NET 6* (template v6.2.8, hosting minimal + Serilog, endpoint `/api/dashboard`, console/WPF enrichis, documentation/portfolio mis à jour).
-- Points cles : ports/DTOs de facturation reutilisables (`GestionClients/Produits/Factures`), extension `AddBillingInfrastructure` (InMemory/SqlServer/Sqlite, unité de travail, horloge), hosting minimal + Serilog request logging, endpoint `/api/dashboard`, frontaux MVC/console/WPF actualisés et seed commun.
+- Commits : 9 (2018-2023)
+- Dernier commit : *2023-09-18 - Ardalis Clean Architecture .NET 7* (template v8, FastEndpoints, projet CleanArchitecture.UseCases, EF Core 7/SQLite seed, MVC/Console/WPF relies aux use cases, documentation/portfolio synchronises).
+- Points cles : ports/DTOs MediatR ( `CleanArchitecture.UseCases`), SharedKernel via NuGet, infrastructure EF Core 7 (SQLite par defaut, seeds partagees), API FastEndpoints, frontaux MVC/Console/WPF solidement relies aux use cases, centralisation des packages (Directory.Build/Packages). 
 - Historique recent :
+  - 2023-09-18 | Ardalis Clean Architecture .NET 7 (template v8, FastEndpoints, use cases, EF Core 7 SQLite seed, central package management)
   - 2022-09-12 | Ardalis Clean Architecture .NET 6 (Minimal hosting, `/api/dashboard`, console/WPF enrichis, docs mises à jour)
   - 2021-11-25 | Ardalis Clean Architecture .NET 5 (AddBillingInfrastructure + EF Core 5, Serilog, frontaux Web API/MVC/Console/WPF, seed `FacturationSeed`)
   - 2021-03-03 | Ardalis Clean Architecture .NET Core 3.1 (SharedKernel, Autofac, packages Ardalis, Swagger, SQL Server/SQLite/InMemory)

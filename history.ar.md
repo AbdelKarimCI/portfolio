@@ -1,4 +1,4 @@
-# فهرس المستودعات
+﻿# فهرس المستودعات
 
 يعرض هذا الملف جميع المستودعات النشطة (بها التزام واحد على الأقل) ويسلط الضوء على أحدث التغييرات.
 
@@ -120,10 +120,11 @@
 
 ## clean architecture
 - الرابط: [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
-- عدد الالتزامات: 8 (2018-2022)
-- آخر التزام: *2022-09-12 - Ardalis Clean Architecture على .NET 6* (القالب 6.2.8، استضافة minimal مع Serilog، نقطة /api/dashboard, تحسينات وحدة التحكم/WPF، وتحديث الوثائق/الملف التعريفي).
-- أبرز الملامح: خدمات فوترة قابلة لإعادة الاستخدام (GestionClients/Produits/Factures)، تهيئة AddBillingInfrastructure تدعم InMemory/SqlServer/Sqlite مع وحدة عمل وساعة نظام، استضافة minimal + تسجيل Serilog، نقطة /api/dashboard الملخصة، وتحديث واجهات MVC/Console/WPF مع seed مشترك.
+- عدد الالتزامات: 9 (2018-2023)
+- آخر التزام: *2023-09-18 - Ardalis Clean Architecture لـ .NET 7* (القالب v8، FastEndpoints، مشروع CleanArchitecture.UseCases، EF Core 7 مع بذور SQLite، تطبيقات MVC/Console/WPF متصلة بحالات الاستخدام، توثيق ومحفظة متزامنان).
+- النقاط الرئيسية: منافذ/كائنات نقل بيانات MediatR (`CleanArchitecture.UseCases`)، SharedKernel عبر NuGet، بنية EF Core 7 (SQLite افتراضياً، بذور مشتركة)، واجهة FastEndpoints API، واجهات MVC/Console/WPF مرتبطة جيداً بحالات الاستخدام، إدارة مركزية للحزم (Directory.Build/Packages).
 - السجل الحديث:
+  - 2023-09-18 | Ardalis Clean Architecture لـ .NET 7 (القالب v8، FastEndpoints، حالات الاستخدام، EF Core 7 مع بذور SQLite، إدارة حزم مركزية)
   - 2022-09-12 | Ardalis Clean Architecture .NET 6 (استضافة minimal، /api/dashboard, تحسينات وحدة التحكم/WPF، تحديث الوثائق)
   - 2021-11-25 | Ardalis Clean Architecture .NET 5 (AddBillingInfrastructure، EF Core 5، Serilog، واجهات REST/MVC/Console/WPF، seed FacturationSeed)
   - 2021-03-03 | Ardalis Clean Architecture .NET Core 3.1 (SharedKernel، Autofac، حزم Ardalis، Swagger، خياري SQL Server/SQLite/InMemory)
