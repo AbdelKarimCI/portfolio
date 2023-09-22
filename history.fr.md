@@ -352,9 +352,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## swift
 - Lien : [swift](https://github.com/AbdelKarimCI/swift)
-- Commits : 13 (2015-2024)
-- Dernier commit : *2023-01-11 - Suite de facturation Swift 5.8* (CLI `factures details list`, API Vapor 4.65 GET /api/factures/:numero/details, feuille SwiftUI, worker `ContinuousClock.sleep`, client UIKit legacy).
-- Historique recent : 2024-09-25 | 2022-03-15 | 2021-10-04 | 2021-05-05 | 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27.
+- Commits : 14 (2015-2023)
+- Dernier commit : *2023-09-22 - Suite de facturation Swift 5.9* (CLI `clients details`/`produits details`/`factures show`, API Vapor 4.74 `AsyncStream.makeStream`, desktop SwiftUI Observation, worker `withThrowingDiscardingTaskGroup`, client UIKit legacy).
+- Historique recent : 2023-01-11 | 2023-01-11 | 2022-03-15 | 2021-10-04 | 2021-05-05 | 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27.
+  - 2023-09-22 | Suite de facturation Swift 5.9 (CLI `clients details`, `produits details`, `factures show`, API Vapor 4.74 `AsyncStream.makeStream`, desktop Observation, worker `withThrowingDiscardingTaskGroup`)
   - 2023-01-11 | Suite de facturation Swift 5.8 (CLI `factures details list`, API Vapor 4.65 GET /api/factures/:numero/details, feuille SwiftUI detail, worker `ContinuousClock.sleep`)
   - 2022-03-15 | Suite de facturation Swift 5.6 (actor d'evenements AsyncStream, CLI modernisee, API Vapor SSE, desktop SwiftUI en direct, worker batch)
   - 2021-10-04 | Suite de facturation Swift 5.5 (module domaine, actor InMemoryBillingRepository, CLI async, API Vapor 4/Leaf, app macOS SwiftUI 3)
@@ -385,3 +386,4 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
