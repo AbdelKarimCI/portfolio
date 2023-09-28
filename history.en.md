@@ -197,13 +197,15 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## ios
 - Link: [ios](https://github.com/AbdelKarimCI/ios)
-- Commits: 2 (2020-2022)
-- Latest commit: *2022-10-04 - iOS 16 / SwiftUI 4 multi-app suite* ( `FacturationKit` shared module, SwiftPM CLI, SwiftNIO REST API, HTML web server, macOS sample, Charts dashboard). 
-- Highlights: full iOS 16 migration (NavigationStack/SplitView, Charts), shared async/await actor repository in  `FacturationKit`, new CLI/API/Web/Desktop targets, refreshed multilingual docs. 
+- Commits: 3 (2020-2023)
+- Latest commit: *2023-09-28 - iOS 17 multi-app suite / Swift 5.9* (Observation store, full CRUD, enriched HTTP stack, desktop fix).
+- Highlights: iOS 17 migration (Observation, ASCII cleanup), CLI/REST/Web CRUD coverage, HTML forms, improved macOS desktop, refreshed multilingual docs.
 - Recent history:
- - 2022-10-04 | iOS 16 upgrade (FacturationKit, CLI, SwiftNIO API, HTML web, macOS desktop)
- - 2020-09-19 | Initial SwiftUI 2 build (AppStorage, SceneStorage, LazyVGrid, ColorPicker, Combine)
-- Docs/API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme) 
+ - 2023-09-28 | iOS 17 upgrade (Observation store, CLI/API/Web CRUD, HTTP routing)
+ - 2022-10-04 | iOS 16 migration (FacturationKit, CLI, SwiftNIO API, HTML web, macOS desktop)
+ - 2020-09-19 | SwiftUI 2 launch (AppStorage, SceneStorage, LazyVGrid, ColorPicker, Combine)
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme)
+
 ## java
 - Link: [java](https://github.com/AbdelKarimCI/java)
 - Commits: 8 (2014-2021)

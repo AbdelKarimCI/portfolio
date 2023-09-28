@@ -203,13 +203,14 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## ios
 - Lien : [ios](https://github.com/AbdelKarimCI/ios)
-- Commits : 2 (2020-2022)
-- Dernier commit : *2022-10-04 - Suite multi-applications iOS 16 / SwiftUI 4* ( `FacturationKit` partagé, CLI SwiftPM, API REST SwiftNIO, serveur HTML, exemple macOS, tableau de bord Charts). 
-- Points cles : migration complète iOS 16 (NavigationStack/SplitView, Charts), extraction du domaine dans  `FacturationKit` (actor async/await), déclinaisons CLI / API / Web / Desktop, documentation multilingue remise à jour. 
+- Commits : 3 (2020-2023)
+- Dernier commit : *2023-09-28 - Suite multi-applications iOS 17 / Swift 5.9* (Observation, CRUD complet CLI/API/Web, serveur HTTP enrichi, desktop macOS corrige).
+- Points cles : passage complet iOS 17 (Observation, ASCII), CLI & API REST CRUD clients/produits/factures/lignes, serveur HTML avec formulaires, desktop SwiftUI macOS corrige, documentation FR/EN/AR mise a jour.
 - Historique recent :
+ - 2023-09-28 | Migration iOS 17 (Observation, CLI/API/Web CRUD complet)
  - 2022-10-04 | Migration iOS 16 (FacturationKit, CLI, API SwiftNIO, Web HTML, desktop macOS)
  - 2020-09-19 | Initialisation SwiftUI 2 (AppStorage, SceneStorage, LazyVGrid, ColorPicker, Combine)
-- Docs/API : [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme)
 
 ## java
 - Lien : [java](https://github.com/AbdelKarimCI/java)
