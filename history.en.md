@@ -208,19 +208,20 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## java
 - Link: [java](https://github.com/AbdelKarimCI/java)
-- Commits: 8 (2014-2021)
-- Latest commit: *2021-09-20 - Upgrade to Java 17* (full CRUD on every UI, final sealed interface, Stream.toList, 2021 dependency refresh).
+- Commits: 9 (2014-2023)
+- Last commit: *2023-10-02 - Java 21 upgrade* (immutable records, Loom virtual threads, full Jakarta EE 10 migration, Swing/JavaFX dashboards,  `/catalogue` endpoint). 
 - Recent history:
-  - 2021-09-20 | Upgrade to Java 17 (full CRUD, JavaFX TabPane UI, MVC/WebForms CRUD, Jersey 2.35, Jetty 9.4.43)
-  - 2021-03-16 | Upgrade to Java 16 (switch expressions final, text blocks, records, sealed interface preview)
-  - 2020-09-16 | Upgrade to Java 15 (switch expressions final, text blocks, records preview, sealed interface)
-  - 2020-03-24 | Upgrade to Java 14 (switch expressions final, text blocks preview, records, pattern matching)
-  - 2019-09-20 | Upgrade to Java 13 (switch expressions preview, text blocks)
-  - 2019-03-26 | Upgrade to Java 12 (var, Collectors.toUnmodifiableList)
-  - 2018-10-18 | Upgrade to Java 11 (var, List.copyOf)
-  - 2018-04-30 | Upgrade to Java 10 (var, List.copyOf)
-  - 2017-09-26 | Java 9 suite (List.of, Optional.ifPresentOrElse)
-- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+  - 2023-10-02 | Java 21 upgrade (immutable records, Loom, dashboards, Jakarta Servlet 6, Jersey 3.1/Jetty 11)
+  - 2021-09-20 | Java 17 upgrade (full CRUD, JavaFX TabPane, MVC/WebForms CRUD, Jersey 2.35, Jetty 9.4.43)
+  - 2021-03-16 | Java 16 upgrade (switch expressions, text blocks, records, sealed interface preview)
+  - 2020-09-16 | Java 15 upgrade (switch expressions, text blocks, records preview, sealed interface)
+  - 2020-03-24 | Java 14 upgrade (switch expressions, text blocks preview, records, pattern matching)
+  - 2019-09-20 | Java 13 upgrade (switch expressions preview, text blocks)
+  - 2019-03-26 | Java 12 upgrade (var in lambdas, Collectors.toUnmodifiableList)
+  - 2018-10-18 | Java 11 upgrade (var, List.copyOf)
+  - 2018-04-30 | Java 10 upgrade (var, List.copyOf)
+  - 2017-09-26 | Java 9 upgrade (List.of, Optional.ifPresentOrElse)
+- Docs/API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp) 
 
 ## kotlin
 - Link: [kotlin](https://github.com/AbdelKarimCI/kotlin)

@@ -214,9 +214,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## java
 - Lien : [java](https://github.com/AbdelKarimCI/java)
-- Commits : 8 (2014-2021)
-- Dernier commit : *2021-09-20 - Passage a Java 17* (CRUD complet sur tous les frontaux, sealed interface definitive, Stream.toList, dependances 2021).
+- Commits : 9 (2014-2023)
+- Dernier commit : *2023-10-02 - Passage a Java 21* (records immuables, threads virtuels Loom, migration complete Jakarta EE 10, tableaux de bord Swing/JavaFX et endpoint  `/catalogue`). 
 - Historique recent :
+  - 2023-10-02 | Passage a Java 21 (records immuables, Loom, dashboards Swing/JavaFX, Jakarta Servlet 6, Jersey 3.1/Jetty 11)
   - 2021-09-20 | Passage a Java 17 (CRUD complet, JavaFX TabPane, MVC/WebForms CRUD, Jersey 2.35, Jetty 9.4.43)
   - 2021-03-16 | Passage a Java 16 (switch expressions finales, text blocks, records, sealed interface preview)
   - 2020-09-16 | Passage a Java 15 (switch expressions finales, text blocks, records preview, sealed interface)
@@ -226,8 +227,8 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2018-10-18 | Passage a Java 11 (var, List.copyOf)
   - 2018-04-30 | Passage a Java 10 (var, List.copyOf)
   - 2017-09-26 | Passage a Java 9 (List.of, Optional.ifPresentOrElse)
-- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
+- Docs/API : [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+ 
 ## kotlin
 - Lien : [kotlin](https://github.com/AbdelKarimCI/kotlin)
 - Commits : 9 (2016-2023)
