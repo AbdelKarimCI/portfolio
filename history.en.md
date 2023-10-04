@@ -298,10 +298,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## python
 - Link: [python](https://github.com/AbdelKarimCI/python)
-- Commits: 3 (2021-2022)
-- Last commit: *2022-10-25 - Python 3.11 multi-application suite* (Currency enum, Typer 0.7, FastAPI 0.85, Flask 2.2, Tkinter editors).
-- Highlights: shared CRUD domain, multi-currency support, invoice/line editing on web & desktop, new REST endpoints ( `/meta/currencies`, line lookup). 
+- Commits: 4 (2021-2023)
+- Last commit: *2023-10-04 - Python 3.12 multi-application refresh* (PEP 695, Typer 0.9, FastAPI 0.103, Flask 2.3, desktop analytics).
+- Highlights: analytics-ready shared domain (PEP 695 generics, revenue and currency totals), Typer 0.9 search/analytics commands, FastAPI 0.103/Pydantic 2 endpoints, Flask analytics page, Tkinter analytics tab.
 - Recent history:
+  - 2023-10-04 | Python 3.12 migration with analytics (PEP 695, Pydantic 2, Typer search, Flask analytics dashboard, Tkinter analytics tab)
   - 2022-10-25 | Python 3.11 migration with currency enum, Typer updates and new UI dialogs
   - 2021-10-21 | Python 3.10 upgrade with complete CRUD coverage across all front-ends
   - 2021-07-28 | Initial multi-interface release (Typer console, FastAPI API, Flask web, Tkinter desktop)
