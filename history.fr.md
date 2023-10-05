@@ -20,10 +20,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## android
 - Lien : [android](https://github.com/AbdelKarimCI/android)
-- Commits : 6 (2014-2022)
-- Dernier commit : *2022-09-21 - Suite Android 13 + modules Java 11 (SplashScreen, sélection langue, SparkJava REST/web, console, Swing).* 
-- Points clés : Client Android 13 (SplashScreen API, Activity Result, Retrofit 2.9/OkHttp 4.10, sélection fr/en/ar) + modules `billing-api`, `billing-web`, `billing-desktop`, `billing-console`.
+- Commits : 7 (2014-2023)
+- Dernier commit : *2023-10-05 - Suite Android 14 + démos Java 17 (AGP 8.1.1, Gradle 8.2.1, console CLI, bureau Swing 3 colonnes, portail SparkJava CRUD).* 
+- Points clés : Client Android 14 (compileSdk 34, predictive back, Retrofit 2.9/OkHttp 4.11, selection fr/en/ar) + modules `billing-api`, `billing-web`, `billing-desktop`, `billing-console` modernisés.
 - Historique recent :
+  - 2023-10-05 | Android 14, Java 17, console interactive, bureau Swing 3 colonnes
   - 2022-09-21 | Android 13, SplashScreen, modules SparkJava/console/Swing
   - 2019-09-25 | Migration GA (ASP.NET Core 3.0, Blazor WebAssembly preview9, docs mises a jour)
   - 2019-05-13 | Initialisation de la solution (modeles partages, pages Server/WebAssembly, documentation fr/en/ar)
@@ -389,4 +390,3 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-

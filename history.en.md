@@ -20,12 +20,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## android
 - Link: [android](https://github.com/AbdelKarimCI/android)
-- Commits: 6 (2014-2022)
-- Latest commit: *2022-09-21 - Android 13 refresh + Java 11 demos (SplashScreen, language picker, SparkJava REST/web, console, Swing).*
-- Highlights: Android 13 client (SplashScreen API, Activity Result, Retrofit 2.9/OkHttp 4.10, fr/en/ar language picker) plus `billing-api`, `billing-web`, `billing-desktop`, `billing-console`.
-- Recent history: 2022-09-21 | 2019-09-08 | 2015-06-09 | 2014-10-28 | 2014-08-28.
+- Commits: 7 (2014-2023)
+- Latest commit: *2023-10-05 - Android 14 refresh + Java 17 demos (AGP 8.1.1, Gradle 8.2.1, interactive CLI, three-pane Swing UI, SparkJava CRUD portal).*
+- Highlights: Android 14 client (compileSdk 34, predictive back, Retrofit 2.9/OkHttp 4.11) plus `billing-api`, `billing-web`, `billing-desktop`, `billing-console`.
+- Recent history: 2023-10-05 | 2022-09-21 | 2019-09-08 | 2015-06-09 | 2014-10-28 | 2014-08-28.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
 ## angular
 - Link: [angular](https://github.com/AbdelKarimCI/angular)
 - Commits: 15 (2014-2023)

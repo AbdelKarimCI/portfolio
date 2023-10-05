@@ -20,10 +20,18 @@
 
 ## android
 - الرابط [android](https://github.com/AbdelKarimCI/android)
-- عدد الالتزامات: 6 (2014-2022)
-- آخر تحديث: *2022-09-21 - ترقية أندرويد 13 + تطبيقات Java 11 (SplashScreen، اختيار اللغة، SparkJava REST/ويب، سطر أوامر، Swing).*
-- أبرز النقاط: عميل أندرويد 13 (SplashScreen API، Activity Result، Retrofit 2.9/OkHttp 4.10، اختيار لغة fr/en/ar) مع وحدات `billing-api`، `billing-web`، `billing-desktop`، `billing-console`.
-- السجل الحديث: 2022-09-21 | 2019-09-08 | 2015-06-09 | 2014-10-28 | 2014-08-28.
+- عدد الالتزامات: 7 (2014-2023)
+- آخر التزام: *2023-10-05 - مجموعة Android 14 مع عروض Java 17* (AGP 8.1.1، Gradle 8.2.1، واجهة CLI، تطبيق Swing بواجهة ثلاثية الأعمدة، بوابة SparkJava CRUD).
+- النقاط الرئيسية: عميل Android 14 (compileSdk 34، الاسترجاع التنبؤي، Retrofit 2.9/OkHttp 4.11، اختيار fr/en/ar) إلى جانب تحديث وحدات `billing-api`، `billing-web`، `billing-desktop`، `billing-console`.
+- التاريخ الحديث:
+  - 2023-10-05 | Android 14، Java 17، واجهة CLI تفاعلية، تطبيق Swing بثلاثة أعمدة
+  - 2022-09-21 | Android 13، شاشة بدء، وحدات SparkJava/الواجهة الطرفية/Swing
+  - 2019-09-25 | ترحيل GA (ASP.NET Core 3.0، Blazor WebAssembly preview9، تحديث الوثائق)
+  - 2019-05-13 | تهيئة الحل (نماذج مشتركة، صفحات Server/WebAssembly، توثيق fr/en/ar)
+  - 2019-09-08 | ترحيل Android 10 + AndroidX
+  - 2015-06-09 | الترقية إلى Android 5.0 Lollipop
+  - 2014-10-28 | المصادقة
+  - 2014-08-28 | إنشاء/تعديل الكيانات + ذاكرة مؤقتة دون اتصال + ترجمة
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## angular
@@ -369,3 +377,4 @@
 - آخر تحديث: *2023-08-08 - حزمة Vue 3.3 "Rurouni Kenshin"* (Vite 4.3، Vue 3.3.4 + Router 4.2، Pinia 2.1، واجهة Express 4.18.2 مع Helmet 6، تطبيق Electron 24، سطر أوامر Node status/--json).
 - الأحداث الأخيرة: 2023-08-08 | Vue 3.3 "Rurouni Kenshin" | 2022-08-12 | Vue 2.7 "Naruto" | 2021-08-14 | Vue 3.2 | 2020-10-15 | Vue 3.0 | 2019-02-07 | Vue 2.6 | 2017-10-17 | Vue 2.5 | 2016-11-15 | Vue 2.0 | 2015-12-03 | Vue 1.0.
 - التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
