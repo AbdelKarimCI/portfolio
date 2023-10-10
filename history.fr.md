@@ -58,10 +58,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## aspnetboilerplate
 - Lien : [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
-- Commits : 4 (2018-2022)
-- Dernier commit : *2022-10-24 - Migration ASP.NET Boilerplate 7.4.0, Angular 14, clients console et WPF renforces (produits actifs/archives)*.
-- Points clés : upgrade ABP 7.4.0 (Core/Application/EF/Web), statut produit actif/archives expose dans tous les clients, édition détaillée cote WPF, workflow console facture.
+- Commits : 5 (2018-2024)
+- Dernier commit : *2023-10-10 - Migration ASP.NET Boilerplate 8.4.0 / .NET 7 avec tableau de bord unifie*.
+- Points cles : upgrade ABP 8.4.0 (Core/Application/EF/Web), tableau de bord unifie (MVC/Angular/console/WPF), client HTTP partage, localisation fr/en/ar.
 - Historique recent :
+  - 2023-10-10 | Upgrade ABP 8.4.0, .NET 7, tableau de bord unifie MVC/Angular/console/WPF
   - 2022-10-24 | Upgrade ABP 7.4.0, EF Core 6.0.10, Angular 14, statut produit actif, ameliorations MVC/WPF/console
   - 2022-02-08 | Migration vers ABP 6.6.1, .NET 6, Angular 13, ajout des clients console et desktop
   - 2019-11-05 | Migration vers ABP 5.1, .NET Core 3.0, Angular 8, EF Core 3.0

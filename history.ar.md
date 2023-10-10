@@ -1,13 +1,14 @@
-# فهرس المستودعات
+﻿# فهرس المستودعات
 
 يعرض هذا الملف جميع المستودعات النشطة (بها التزام واحد على الأقل) ويسلط الضوء على أحدث التغييرات.
 
 ## abp
 - الرابط: [abp](https://github.com/AbdelKarimCI/abp)
-- عدد الالتزامات: 8 (2019-2022)
-- آخر تحديث: *2022-10-16 - ترقية منظومة الفوترة إلى ABP 6.0* (.NET 6، Angular 14، تحسين تطبيقات سطر الأوامر وWPF، إبراز إدارة المزايا والإعدادات).
-- أبرز النقاط: بنية ABP 6.0 معيارية (Domain/Contracts/Application/EF/HttpApi/Web)، واجهات REST + MVC + SPA Angular 14، سيناريوهات وحدة تحكم .NET 6 ولوحة WPF، تخزين المرفقات في SQL، دعم لغوي fr/en/ar.
-- السجل الحديث :
+- عدد الالتزامات: 5 (2018-2024)
+- آخر التزام: *2023-10-10 - الترقية إلى ASP.NET Boilerplate 8.4.0 / .NET 7 مع لوحات موحدة*.
+- أبرز المزايا: ABP 8.4.0 عبر الطبقات الأساسية/التطبيق/EF/الويب، لوحة فوترة موحدة (MVC/Angular/واجهة سطر الأوامر/WPF)، عميل HTTP مشترك، دعم لغات fr/en/ar.
+- التسلسل الزمني الحديث:
+  - 2023-10-10 | ترقية إلى ABP 8.4.0، .NET 7، لوحة موحدة عبر MVC/Angular/واجهة سطر الأوامر/WPF
   - 2022-10-16 | ABP 6.0 (.NET 6، Angular 14، تحسين وحدة التحكم وWPF)
   - 2022-06-15 | ABP 5.3 (.NET 6، Angular 13، عملاء وحدة تحكم + WPF، إعادة تسمية Facture)
   - 2020-11-10 | ABP 3.3، Angular 10، تخزين Blob في SQL، إعدادات قابلة للرؤية من قبل العميل
@@ -377,4 +378,3 @@
 - آخر تحديث: *2023-08-08 - حزمة Vue 3.3 "Rurouni Kenshin"* (Vite 4.3، Vue 3.3.4 + Router 4.2، Pinia 2.1، واجهة Express 4.18.2 مع Helmet 6، تطبيق Electron 24، سطر أوامر Node status/--json).
 - الأحداث الأخيرة: 2023-08-08 | Vue 3.3 "Rurouni Kenshin" | 2022-08-12 | Vue 2.7 "Naruto" | 2021-08-14 | Vue 3.2 | 2020-10-15 | Vue 3.0 | 2019-02-07 | Vue 2.6 | 2017-10-17 | Vue 2.5 | 2016-11-15 | Vue 2.0 | 2015-12-03 | Vue 1.0.
 - التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
