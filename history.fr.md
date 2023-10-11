@@ -258,14 +258,14 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## maui
 - Lien : [maui](https://github.com/AbdelKarimCI/maui)
-- Commits : 2 (2022)
-- Dernier commit : *2022-11-08 - Suite BillingSuite .NET 7 multi-applications (MAUI 7.0.49, API REST, Blazor Server, console .NET 7, WPF).* 
-- Points cles : migration vers .NET 7, extraction du noyau partage BillingSuite.Domain, ajout des projets Minimal API, Blazor Server, console .NET 7 et desktop WPF, maintien du client MAUI avec SQLite locale et CommunityToolkit 2.0/8.0.
+- Commits : 3 (2023)
+- Dernier commit : *2023-10-11 - Suite BillingSuite .NET 7 multiplateforme (MAUI 7.0.96, Minimal API TypedResults/OutputCache/RateLimiter, Blazor Server, console .NET 7, WPF).*
+- Points cles : passage a MAUI 7.0.96 et CommunityToolkit 5.2/8.2, nouveaux endpoints CRUD des details de facture, OutputCache avec eviction par tags, validations Blazor renforcees, documentation et portfolio ajustes.
 - Historique recent :
+  - 2023-10-11 | Upgrade MAUI 7.0.96, Minimal API typed + cache/RateLimiter, CRUD detail facture, docs mises a jour.
   - 2022-11-08 | Upgrade .NET 7 + nouveaux projets API/Blazor/console/WPF, depot memoire partage.
   - 2022-06-02 | Initialisation MAUI 6 (CRUD complet, SQLite seed, dashboard).
-- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/maui#readme)
-
+- Docs/API : [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/maui#readme) 
 ## nextjs
 - Lien : [nextjs](https://github.com/AbdelKarimCI/nextjs)
 - Périmètre : Suite Next.js 13 (app directory + pages router, React 18, TypeScript 4.8) couvrant web, API REST, CLI et desktop Electron 21 pour la facturation Client/Produit/Facture/Detail.

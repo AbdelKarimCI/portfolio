@@ -259,13 +259,14 @@
 
 ## maui
 - الرابط: [maui](https://github.com/AbdelKarimCI/maui)
-- عدد الالتزامات: 2 (2022)
-- آخر التزام: *2022-11-08 - ترقية BillingSuite إلى .NET 7 (MAUI 7.0.49، واجهة Minimal API، Blazor Server، سطر أوامر .NET 7، تطبيق WPF).* 
-- أبرز النقاط: ترقية MAUI إلى .NET 7، استخراج النواة المشتركة BillingSuite.Domain، إضافة مشاريع Minimal API و Blazor Server والكونسول وعميل WPF مع الحفاظ على تطبيق MAUI و SQLite و CommunityToolkit 2.0/8.0.
+- عدد الالتزامات: 3 (2023)
+- آخر التزام: *2023-10-11 - تحديث BillingSuite .NET 7 (MAUI 7.0.96، واجهة Minimal API مع TypedResults/OutputCache/RateLimiter، Blazor Server، وحدة سطر أوامر .NET 7، تطبيق WPF).*
+- أبرز النقاط: ترقية MAUI 7.0.96 وCommunityToolkit 5.2/8.2، مسارات CRUD لسطور الفاتورة، إخراج OutputCache مع إلغاء بالوسوم، تعزيز التحقق في Blazor، تحديث الوثائق والمحفظة.
 - السجل الحديث:
-  - 2022-11-08 | ترقية .NET 7 وإطلاق مشاريع API/Blazor/console/WPF ومستودع الذاكرة المشتركة.
-  - 2022-06-02 | إطلاق MAUI 6 (CRUD كامل، بيانات SQLite أولية، لوحة معلومات).
-- المستندات/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/maui#readme)
+  - 2023-10-11 | ترقية MAUI 7.0.96 مع Minimal API مطبقة، التخزين المؤقت/محدد المعدل، CRUD لسطور الفاتورة، تحديث الوثائق.
+  - 2022-11-08 | ترقية .NET 7 مع تطبيقات API/Blazor/console/WPF جديدة ومستودع في الذاكرة.
+  - 2022-06-02 | إطلاق MAUI 6 الأولي (CRUD كامل، بيانات SQLite تجريبية، لوحة معلومات).
+- التوثيق / API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/maui#readme) 
 
 ## nextjs
 - الرابط: [nextjs](https://github.com/AbdelKarimCI/nextjs)
