@@ -4,10 +4,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## abp
 - Link: [abp](https://github.com/AbdelKarimCI/abp)
-- Commits: 8 (2019-2022)
-- Last commit: *2022-10-16 - Billing upgrade to ABP 6.0* (.NET 6, Angular 14, richer console & WPF, live Feature/Setting insights).
-- Highlights: modular ABP 6.0 stack (Domain/Contracts/Application/EF/HttpApi/Web), REST API + MVC + Angular 14 SPA, .NET 6 console scenario and WPF dashboard, SQL Blob storing, localization fr/en/ar.
+- Commits: 9 (2019-2023)
+- Last commit: *2023-10-26 - Billing upgrade to ABP 7.4* (.NET 7, Angular 16, full CRUD across API/MVC/SPA/console/desktop, DetailFacture service, refreshed UIs).
+- Highlights: ABP 7.4 modular stack (Domain/Contracts/Application/EF/HttpApi/Web), REST API + MVC + Angular 16 SPA, .NET 7 console scenario and WPF dashboard, SQL Blob storage, localization fr/en/ar.
 - Recent history:
+  - 2023-10-26 | ABP 7.4 (.NET 7, Angular 16, full CRUD multi-app, Detail service)
   - 2022-10-16 | ABP 6.0 (.NET 6, Angular 14, console + WPF enhancements)
   - 2022-06-15 | ABP 5.3 (.NET 6, Angular 13, console + WPF clients, Facture rename)
   - 2020-11-10 | ABP 3.3, Angular 10, SQL blob storing, client settings
