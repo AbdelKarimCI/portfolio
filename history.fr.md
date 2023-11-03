@@ -269,8 +269,8 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 - Docs/API : [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/maui#readme) 
 ## nextjs
 - Lien : [nextjs](https://github.com/AbdelKarimCI/nextjs)
-- Périmètre : Suite Next.js 13 (app directory + pages router, React 18, TypeScript 4.8) couvrant web, API REST, CLI et desktop Electron 21 pour la facturation Client/Produit/Facture/Detail.
-- Points cles : app directory (streaming Suspense, next/font), nouveaux ecrans CRUD Next 13, routes API `/api/details`, CLI multi-ressources, Electron 21 (preload renforce, menu masque).
+- Périmètre : Suite Next.js 14 (app router + route handlers, React 18, TypeScript 5.2) couvrant web moderne, API REST, CLI et desktop Electron 25 pour la facturation Client/Produit/Facture/Detail.
+- Points cles : server actions unifiees ( `app/actions/billing.ts`), route handlers `app/api/*`, streaming du dashboard, CLI/desktop Electron 25 mis a jour, script `npm run demo`. 
 - Historique recent :
   - 2022-11-07 | Migration Next.js 13 (React 18, TypeScript 4.8), app directory, routes `/api/details`, CLI etendu, Electron 21.
   - 2021-07-21 | Création du socle Next.js 11 (pages, API, données exemples) + ajout CLI et shell Electron.

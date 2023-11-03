@@ -1,4 +1,4 @@
-﻿# فهرس المستودعات
+# فهرس المستودعات
 
 يعرض هذا الملف جميع المستودعات النشطة (بها التزام واحد على الأقل) ويسلط الضوء على أحدث التغييرات.
 
@@ -271,8 +271,8 @@
 
 ## nextjs
 - الرابط: [nextjs](https://github.com/AbdelKarimCI/nextjs)
-- النطاق: منصة Next.js 13 (app directory + pages router، React 18، TypeScript 4.8) تدعم الويب وواجهة REST والـ CLI وسطح المكتب Electron 21 لتدفقات العميل/المنتج/الفاتورة/تفاصيل الفاتورة.
-- أبرز الميزات: واجهات app directory مع بث Suspense، مسارات `/api/details` الجديدة، توسيع CLI (list/create/update/delete)، مخزن بيانات في الذاكرة، غلاف Electron 21 مع preload محسن.
+- النطاق: منصة Next.js 14 (app router مع route handlers، React 18، TypeScript 5.2) تغطي الويب، واجهة REST، الـ CLI، وسطح المكتب Electron 25 لمسارات العميل/المنتج/الفاتورة/تفاصيل الفاتورة.
+- أهم النقاط: server actions موحدة ( `app/actions/billing.ts`)، route handlers `app/api/*`، لوحة تحكم ببث مباشر، تحديث CLI و Electron 25، وسكربت العرض `npm run demo`. 
 - أحدث المستجدات:
   - 2022-11-07 | ترقية Next.js 13 (React 18، TypeScript 4.8)، صفحات app directory، مسارات `/api/details`، CLI موسع، Electron 21.
   - 2021-07-21 | إنشاء الواجهة والـ API والبيانات التجريبية مع إضافة الـCLI وغلاف Electron.

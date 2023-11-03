@@ -261,8 +261,8 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## nextjs
 - Link: [nextjs](https://github.com/AbdelKarimCI/nextjs)
-- Scope: Next.js 13 suite (app directory + pages router, React 18, TypeScript 4.8) covering web, REST API, CLI and Electron 21 desktop for Client/Product/Invoice/Detail.
-- Highlights: app directory streaming UI, `/api/details` endpoints, expanded CLI (list/create/update/delete), in-memory store, Electron 21 shell with hardened preload.
+- Scope: Next.js 14 suite (app router + route handlers, React 18, TypeScript 5.2) covering web, REST API, CLI and Electron 25 desktop for the Client/Product/Invoice/Detail flow.
+- Highlights: unified server actions ( `app/actions/billing.ts`), new `app/api/*` route handlers, streaming dashboard, refreshed CLI/Electron 25 shell, demo script `npm run demo`. 
 - Recent history:
   - 2022-11-07 | Upgrade to Next.js 13 (React 18, TypeScript 4.8), app directory dashboards, `/api/details`, richer CLI, Electron 21.
   - 2021-07-21 | Initial commit with web UI, API routes, fixtures, CLI and Electron shell.
@@ -379,8 +379,3 @@ This portfolio lists every active repository and highlights recent activity.
   - 2016-11-15 | Migration to Vue 2
   - 2015-12-03 | Vue.js app for WebApiApp
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-
-
-
-
