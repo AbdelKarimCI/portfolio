@@ -37,13 +37,14 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## angular
 - Lien : [angular](https://github.com/AbdelKarimCI/angular)
-- Commits : 15 (2014-2023)
-- Dernier commit : *2023-05-04 - Suite Angular 16 multi-plateforme* (CLI 16.0.x, TypeScript 5.0, signaux + takeUntilDestroyed, CRUD des détails côté API/console, desktop Electron).
-- Points cles : SPA Angular 16 standalone (signaux 	oSignal/computed, 	akeUntilDestroyed, bootstrap provideZoneChangeDetection + provideHttpClient(withFetch()) + provideAnimationsAsync + provideServiceWorker), API Node/Express 4.18 /api/analytics/summary + /api/factures/:id/details, CLI TypeScript (	ools/console - commandes factures details *), shell desktop Electron (desktop/), modèles & magasin partagés (shared/).
-- Historique recent :
+- Commits : 16 (2014-2023)
+- Dernier commit : *2023-11-14 - Suite Angular 17 multi-plateforme* (CLI 17, TypeScript 5.2, magasin de signaux, nouveau contrôle de flux `@if/@switch/@for`, vues différées `@defer`, Electron 25).
+- Points clés : SPA Angular 17 standalone (magasin `signal/computed`, `@if/@switch/@for/@defer`, bootstrap `ApplicationConfig` + `provideZoneChangeDetection` + `provideHttpClient(withFetch())` + `provideAnimationsAsync` + `provideServiceWorker`), API Node/Express 4.18 (`/api/analytics/summary`, `/api/factures/:id/details`), CLI TypeScript (`tools/console` – commandes `factures details *` + analytics), shell desktop Electron 25 (`desktop/`), modèles & data store partagés (`shared/`).
+- Historique récent :
+  - 2023-11-14 | Angular 17 (magasin de signaux, nouveau contrôle de flux, `@defer`, ApplicationConfig, Electron 25)
   - 2023-05-04 | Angular 16 (signaux, takeUntilDestroyed, CRUD détails, CLI `factures details *`)
   - 2022-12-12 | Suite Angular 15 multi-plateforme (standalone, analytics API, CLI enrichie)
-  - 2022-06-09 | Suite Angular 14 multi-plateforme (formulaires types, API `inject`, Express 4.18)
+  - 2022-06-09 | Suite Angular 14 multi-plateforme (formulaires typés, API `inject`, Express 4.18)
   - 2021-11-08 | Suite Angular 13 multi-plateforme (web/API/console/desktop)
   - 2021-06-07 | Migration vers Angular 12
   - 2020-11-26 | Migration vers Angular 11

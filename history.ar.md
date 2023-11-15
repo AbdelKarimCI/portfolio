@@ -1,4 +1,4 @@
-# فهرس المستودعات
+﻿# فهرس المستودعات
 
 يعرض هذا الملف جميع المستودعات النشطة (بها التزام واحد على الأقل) ويسلط الضوء على أحدث التغييرات.
 
@@ -38,10 +38,11 @@
 
 ## angular
 - الرابط: [angular](https://github.com/AbdelKarimCI/angular)
-- عدد الالتزامات: 15 (2014-2023)
-- آخر التزام: *2023-05-04 - حزمة Angular 16 متعددة المنصات* (CLI 16.0.x، TypeScript 5.0، إشارات مع `takeUntilDestroyed`، CRUD لتفاصيل الواجهة البرمجية، سطح مكتب Electron).
-- أبرز النقاط: تطبيق SPA مستقل بـ Angular 16 (إشارات `toSignal`/`computed`, الدالة `takeUntilDestroyed`, الإقلاع باستخدام `provideZoneChangeDetection`, `provideHttpClient(withFetch())`, `provideAnimationsAsync`, `provideServiceWorker`)، واجهة Node/Express 4.18 مع المسارين `/api/analytics/summary` و`/api/factures/:id/details`, واجهة CLI بـ TypeScript (`tools/console` - أوامر `factures details *`), غلاف سطح مكتب Electron، نماذج ومستودع مشترك في `shared/`.
-- أحدث السجل:
+- عدد الالتزامات: 16 (2014-2023)
+- آخر التزام: *2023-11-14 - حزمة Angular 17 متعددة المنصات* (CLI 17، TypeScript 5.2، مخزن مبني على signals، تدفق تحكم جديد بـ `@if/@switch/@for`، الخاصية `@defer`، Electron 25).
+- أبرز المزايا: تطبيق SPA مستقل بـ Angular 17 (مخزن signal/computed، دعم `@if/@switch/@for/@defer`، الإقلاع عبر `ApplicationConfig` مع `provideZoneChangeDetection` و`provideHttpClient(withFetch())` و`provideAnimationsAsync` و`provideServiceWorker`)، واجهة Node/Express 4.18 API بمسارات `/api/analytics/summary` و`/api/factures/:id/details`، واجهة CLI بـ TypeScript (`tools/console` – أوامر `factures details *` والتحليلات)، غلاف Electron 25، ونماذج/مخزن بيانات مشتركة ضمن `shared/`.
+- التاريخ الحديث:
+  - 2023-11-14 | Angular 17 (مخزن signals، تدفق تحكم جديد، `@defer`, ApplicationConfig، Electron 25)
   - 2023-05-04 | Angular 16 (الإشارات، `takeUntilDestroyed`, CRUD لتفاصيل الفاتورة، أوامر CLI `factures details *`)
   - 2022-12-12 | حزمة Angular 15 متعددة المنصات (مكونات مستقلة، واجهة تحليلات، CLI أغنى)
   - 2022-06-09 | حزمة Angular 14 متعددة المنصات (نماذج معنونة، `inject()`، Express 4.18)

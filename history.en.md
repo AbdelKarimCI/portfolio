@@ -28,10 +28,11 @@ This portfolio lists every active repository and highlights recent activity.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 ## angular
 - Link: [angular](https://github.com/AbdelKarimCI/angular)
-- Commits: 15 (2014-2023)
-- Last commit: *2023-05-04 - Angular 16 multi-platform suite* (CLI 16.0.x, TypeScript 5.0, signals + takeUntilDestroyed, API detail CRUD, desktop Electron).
-- Key points: Angular 16 standalone SPA (signals `toSignal`/`computed`, `takeUntilDestroyed`, bootstrap with `provideZoneChangeDetection`, `provideHttpClient(withFetch())`, `provideAnimationsAsync`, `provideServiceWorker`), Node/Express 4.18 API with `/api/analytics/summary` and `/api/factures/:id/details`, TypeScript CLI (`tools/console` - `factures details *` commands), Electron desktop shell, shared models/store (`shared/`).
+- Commits: 16 (2014-2023)
+- Last commit: *2023-11-14 - Angular 17 multi-platform suite* (CLI 17, TypeScript 5.2, signal-based store, new `@if/@switch/@for` control flow, `@defer`, Electron 25).
+- Key points: Angular 17 standalone SPA (signal/computed store, `@if/@switch/@for/@defer`, bootstrap via `ApplicationConfig` + `provideZoneChangeDetection`, `provideHttpClient(withFetch())`, `provideAnimationsAsync`, `provideServiceWorker`), Node/Express 4.18 API with `/api/analytics/summary` and `/api/factures/:id/details`, TypeScript CLI (`tools/console` – `factures details *` + analytics), Electron 25 shell, shared models/data store (`shared/`).
 - Recent history:
+  - 2023-11-14 | Angular 17 (signal store, new control flow, `@defer`, ApplicationConfig, Electron 25)
   - 2023-05-04 | Angular 16 (signals, takeUntilDestroyed, invoice detail CRUD, CLI `factures details *`)
   - 2022-12-12 | Angular 15 multi-platform suite (standalone, analytics API, richer CLI)
   - 2022-06-09 | Angular 14 multi-platform suite (typed forms, `inject()`, Express 4.18)
