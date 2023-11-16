@@ -139,9 +139,10 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## dotnet core
 - Link: [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
-- Commits: 8 (2016-2022)
-- Latest commit: *2022-11-16 - Upgrade to .NET 7.0* (C# 11 records, DateOnly, EF Core 7 ExecuteUpdate/Delete, REST + minimal API /api/summary).
+- Commits: 9 (2016-2023)
+- Latest commit: *2023-11-15 - Upgrade to .NET 8 LTS* (C# 12 primary constructors, collection expressions, EF Core 8, REST + typed minimal API /api/summary).
 - Recent history:
+  - 2023-11-15 | Upgrade to .NET 8.0 (C# 12 records, EF Core 8 ExecuteUpdate/Delete, typed minimal API `TypedResults`, MVC/WPF/CLI on .NET 8)
   - 2022-11-16 | Upgrade to .NET 7.0 (immutable records, DateOnly, EF Core 7, Swagger, minimal API endpoints)
   - 2021-11-12 | Upgrade to .NET 6.0 (minimal hosting, EF Core 6, Razor MVC UI, WPF desktop, C# 10 CLI)
   - 2020-11-11 | Upgrade to .NET 5.0 (HTTP compression, EF Core 5 `AsSplitQuery`, C# 9) 

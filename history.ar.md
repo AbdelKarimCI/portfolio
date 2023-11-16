@@ -148,8 +148,10 @@
 
 ## dotnet core
 - الرابط: [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
-- عدد الالتزامات: 8 (2016-2022)
-- آخر التحديثات: *2022-11-16 - ترقية إلى .NET 7.0* (سجلات C# 11، DateOnly، EF Core 7 ExecuteUpdate/Delete، REST + Minimal API /api/summary).
+- عدد الالتزامات: 9 (2016-2023)
+- آخر التحديثات: *2023-11-15 - ترقية إلى .NET 8 LTS* (سجلات C# 12، تعبيرات المجموعات، EF Core 8، REST + Minimal API قوية الكتابة /api/summary).
+- السجل الحديث:
+  - 2023-11-15 | ترقية إلى .NET 8.0 (سجلات C# 12، EF Core 8 ExecuteUpdate/Delete، Minimal API قوية الكتابة، MVC/WPF/CLI على .NET 8)
   - 2022-11-16 | ترقية إلى .NET 7.0 (سجلات غير قابلة للتغيير، DateOnly، EF Core 7، Swagger، نقاط Minimal API جديدة)
 - السجل الحديث:
   - 2021-11-12 | الترقية إلى .NET 6.0 (استضافة مصغّرة، EF Core 6، واجهة MVC Razor، تطبيق سطح مكتب WPF، عميل CLI بـ C# 10)
