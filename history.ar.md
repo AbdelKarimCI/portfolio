@@ -118,16 +118,18 @@
   - 2024-06-30 | ترقية ISO/IEC 1989:2023، CRUD كامل، توثيق محدّث
   - 2021-06-27 | الإصدار الأولي (COBOL 2014 للتطبيقات الطرفية، SCREEN SECTION، CGI، REST، batch)
 - الوثائق: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/cobol#readme)
+
 ## blazor
 - الرابط: [blazor](https://github.com/AbdelKarimCI/blazor)
-- عدد الالتزامات: 3 (2019-2020)
-- آخر التزام: *2020-06-05 - ASP.NET Core 3.1 GA + Blazor WebAssembly 3.2 GA* (.NET Standard 2.1، C# 8، واجهات Bootstrap 4).
-- أبرز الملامح: نماذج مشتركة .NET Standard 2.1، مستودع داخل الذاكرة، حقن HttpClient في WebAssembly 3.2، نماذج  `EditForm`، تصفية ديناميكية على جانب العميل، قالب Blazor Server GA. 
-- السجل الحديث:
-  - 2020-06-05 | ترقية ASP.NET Core 3.1 / Blazor WebAssembly 3.2 مع تحديث الوثائق
-  - 2019-09-25 | الترقية الرسمية (ASP.NET Core 3.0، Blazor WebAssembly preview9، تحديث الوثائق)
-  - 2019-05-13 | إطلاق الحل التجريبي (نماذج مشتركة، صفحات Server/WebAssembly، وثائق fr/en/ar)
-- المستندات / الواجهات البرمجية: [ ![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
+- عدد الالتزامات: 4 (2019-2023)
+- آخر التزامات: *2023-11-18 - ترقية .NET 8 / Blazor 8 متعددة التطبيقات* (واجهة REST مصغرة مشتركة، عميل WebAssembly محدث، تطبيق سطح مكتب WPF BlazorWebView، وسيناريو وحدة تحكم).
+- أبرز النقاط: مستودع في الذاكرة آمن للخيوط، نقاط نهاية `/api/v1` مشتركة، عملاء WebAssembly/Server/سطح المكتب/وحدة التحكم متزامنون، وثائق متعددة اللغات محدثة.
+- التسلسل الزمني الحديث:
+  - 2023-11-18 | ترقية .NET 8 / Blazor 8 (واجهة REST مصغرة، عميل WebAssembly حديث، تطبيق WPF BlazorWebView، عرض وحدة تحكم)
+  - 2020-06-05 | إصدار ASP.NET Core 3.1 GA + Blazor WebAssembly 3.2 GA وتحديث الوثائق
+  - 2019-09-25 | إصدار ASP.NET Core 3.0 GA / Blazor WebAssembly preview9 وتحديث الوثائق
+  - 2019-05-13 | الإطلاق الأولي (نماذج مشتركة، تطبيقات Server/WebAssembly، وثائق fr/en/ar)
+- الوثائق / الواجهة البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
 
 ## clean architecture
 - الرابط: [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)

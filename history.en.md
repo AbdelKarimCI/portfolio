@@ -108,15 +108,17 @@ This portfolio lists every active repository and highlights recent activity.
   - 2024-06-30 | Upgrade to ISO/IEC 1989:2023, CRUD for clients/products/invoices/details, refreshed docs
   - 2021-06-27 | Initial release (COBOL 2014 OO console, SCREEN SECTION desktop, CGI web, REST JSON API, batch report)
 - Docs: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/cobol#readme)
+
 ## blazor
 - Link: [blazor](https://github.com/AbdelKarimCI/blazor)
-- Commits: 3 (2019-2020)
-- Latest commit: *2020-06-05 - ASP.NET Core 3.1 GA + Blazor WebAssembly 3.2 GA* (.NET Standard 2.1, C# 8, Bootstrap 4 dashboards).
-- Highlights: shared .NET Standard 2.1 models, in-memory repository, WebAssembly 3.2 HttpClient DI, EditForm usage, client-side filtering, Blazor Server GA host.
+- Commits: 4 (2019-2023)
+- Last commit: *2023-11-18 - .NET 8 / Blazor 8 multi-application upgrade* (shared minimal REST API, refreshed WebAssembly client, WPF BlazorWebView desktop app, console demo).
+- Highlights: thread-safe in-memory repository, shared `/api/v1` endpoints, WebAssembly/Server/desktop/console clients kept in sync, refreshed multilingual docs.
 - Recent history:
-  - 2020-06-05 | ASP.NET Core 3.1 / Blazor WebAssembly 3.2 GA upgrade, docs refreshed
-  - 2019-09-25 | GA migration (ASP.NET Core 3.0, Blazor WebAssembly preview9, docs refreshed)
-  - 2019-05-13 | Initial preview (shared models, server + WebAssembly demos, multilingual docs)
+  - 2023-11-18 | Upgraded to .NET 8 / Blazor 8 (minimal REST API, modern WebAssembly client, WPF BlazorWebView app, console showcase)
+  - 2020-06-05 | ASP.NET Core 3.1 GA + Blazor WebAssembly 3.2 GA, docs refreshed
+  - 2019-09-25 | ASP.NET Core 3.0 GA / Blazor WebAssembly preview9, docs updated
+  - 2019-05-13 | Initial preview (shared models, Server/WebAssembly apps, docs fr/en/ar)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
 
 ## clean architecture

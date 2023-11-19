@@ -117,15 +117,17 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2024-06-30 | Upgrade ISO/IEC 1989:2023, CRUD total, documentation mise à jour
   - 2021-06-27 | Initialisation complète (COBOL 2014 OO, console, desktop SCREEN SECTION, CGI, REST, batch)
 - Docs : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/cobol#readme)
+
 ## blazor
 - Lien : [blazor](https://github.com/AbdelKarimCI/blazor)
-- Commits : 3 (2019-2020)
-- Dernier commit : *2020-06-05 - ASP.NET Core 3.1 GA + Blazor WebAssembly 3.2 GA* (.NET Standard 2.1, C# 8, Bootstrap 4).
-- Points cles : modeles partages .NET Standard 2.1, depot en memoire, injection HttpClient WebAssembly 3.2, formulaires EditForm, filtrage dynamique cote client, gabarit Blazor Server GA.
+- Commits : 4 (2019-2023)
+- Dernier commit : *2023-11-18 - .NET 8 / Blazor 8 multi-applications* (API REST minimale /api/v1, client WebAssembly modernisé, application WPF BlazorWebView, démonstrateur console).
+- Points cles : dépôt en mémoire thread-safe partagé, endpoints REST `/api/v1`, clients WebAssembly/Server/desktop/console alignés, documentation multilingue synchronisée.
 - Historique recent :
-  - 2020-06-05 | Upgrade ASP.NET Core 3.1 / Blazor WebAssembly 3.2, documentation mise a jour
-  - 2019-09-25 | Migration GA (ASP.NET Core 3.0, Blazor WebAssembly preview9, documentation mise a jour)
-  - 2019-05-13 | Initialisation de la solution (modeles partages, pages Server/WebAssembly, documentation fr/en/ar)
+  - 2023-11-18 | Migration .NET 8 / Blazor 8 (API REST minimale, client WebAssembly modernisé, app WPF BlazorWebView, console de démonstration)
+  - 2020-06-05 | Upgrade ASP.NET Core 3.1 / Blazor WebAssembly 3.2, documentation mise à jour
+  - 2019-09-25 | Migration GA (ASP.NET Core 3.0, Blazor WebAssembly preview9, documentation mise à jour)
+  - 2019-05-13 | Initialisation de la solution (modèles partagés, pages Server/WebAssembly, documentation fr/en/ar)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/blazor#readme)
 
 ## clean architecture
