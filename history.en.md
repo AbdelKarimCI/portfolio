@@ -1,4 +1,4 @@
-# Repository Index
+﻿# Repository Index
 
 This portfolio lists every active repository and highlights recent activity.
 
@@ -255,12 +255,14 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## maui
 - Link: [maui](https://github.com/AbdelKarimCI/maui)
-- Commits: 3 (2023)
-- Latest commit: *2023-10-11 - BillingSuite .NET 7 refresh (MAUI 7.0.96, Minimal API TypedResults/OutputCache/RateLimiter, Blazor Server, .NET 7 console, WPF desktop).*
-- Highlights: upgrade to MAUI 7.0.96 + CommunityToolkit 5.2/8.2, dedicated invoice-detail CRUD endpoints, OutputCache tag eviction, reinforced Blazor validations, synced documentation/portfolio.
+- Commits: 4 (2023)
+- Latest commit: *2023-11-23 - BillingSuite .NET 8 refresh (MAUI 8.0.3, Minimal API health checks, TimeProvider worker, Blazor Server, .NET 8 console, WPF desktop).*
+- Highlights: upgrade to .NET 8/MAUI 8.0.3, CommunityToolkit.Maui 6.0.0, added background worker (TimeProvider), `/health` endpoint, refreshed documentation/portfolio.
 - Recent history:
+  - 2023-11-23 | .NET 8 upgrade (MAUI 8.0.3, health check endpoint, TimeProvider worker, docs refresh).
   - 2023-10-11 | MAUI 7.0.96 upgrade with typed Minimal API, cache/RateLimiter, invoice detail CRUD, docs update.
   - 2022-11-08 | .NET 7 upgrade plus new API/Blazor/console/WPF apps and in-memory repository.
+  - 2022-06-02 | Initial MAUI 6 release (full CRUD, SQLite seed, dashboard).
 - Docs/API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/maui#readme) 
 
 ## nextjs
