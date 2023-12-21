@@ -1,4 +1,4 @@
-﻿# فهرس المستودعات
+# فهرس المستودعات
 
 يعرض هذا الملف جميع المستودعات النشطة (بها التزام واحد على الأقل) ويسلط الضوء على أحدث التغييرات.
 
@@ -58,6 +58,14 @@
   - 2017-04-05 | الترقية إلى Angular 4 واعتماد Angular CLI
   - 2016-09-30 | الترقية إلى Angular 2
 - الوثائق/واجهة البرمجة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+## arcgis
+- الرابط: [arcgis](https://github.com/AbdelKarimCI/arcgis)
+- آخر تحديث: *2023-12-21 - حزمة ArcGIS للفوترة واللوجستيات (API .NET 9، GeoBlazor، WPF، MAUI، وحدة تحكم TSP، لوحة ArcGIS JS).*
+- أبرز النقاط: واجهة CRUD مصغرة (عملاء/منتجات/فواتير)، تحسين المسارات عبر ArcGIS Route + خوارزمية محلية، SignalR لتتبع الشاحنات، عملاء GeoBlazor/WPF/MAUI، وحدة تحكم .NET ولوحة ArcGIS JavaScript.
+- التاريخ الحديث:
+  - 2023-12-21 | تهيئة متعددة المنصات + توثيق FR/EN/AR (API، وحدة تحكم، WPF، GeoBlazor، MAUI، لوحة ArcGIS JS).
+- الوثائق: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/arcgis#readme)
 
 ## aspnetboilerplate
 - الرابط: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)

@@ -49,6 +49,13 @@ This portfolio lists every active repository and highlights recent activity.
   - 2016-09-30 | Upgrade to Angular 2
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## arcgis
+- Link: [arcgis](https://github.com/AbdelKarimCI/arcgis)
+- Last update: *2023-12-21 - ArcGIS billing & logistics suite (ASP.NET Core minimal API, ArcGIS JS dashboard, .NET TSP console, WPF desktop, GeoBlazor WASM, .NET MAUI mobile).*
+- Highlights: Shared REST CRUD (clients/products/invoices), ArcGIS Route optimisation with local fallback heuristic, SignalR truck telemetry, GeoBlazor/WPF/MAUI clients plus standalone console & JavaScript dashboard, multilingual docs.
+- Recent history:
+  - 2023-12-21 | Multi-surface bootstrap with documentation (API, console, WPF, GeoBlazor, MAUI, ArcGIS JS dashboard).
+- Docs: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/arcgis#readme)
 ## aspnetboilerplate
 - Link: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
 - Commits: 5 (2018-2024)

@@ -58,6 +58,14 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2016-09-30 | Migration Angular 2
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## arcgis
+- Lien : [arcgis](https://github.com/AbdelKarimCI/arcgis)
+- Derniere mise a jour : *2023-12-21 - Suite ArcGIS facturation & logistique (API .NET 9, GeoBlazor, WPF, MAUI, console TSP, dashboard ArcGIS JS).*
+- Points cles : API minimale CRUD (clients/produits/factures), optimisation de tournee via ArcGIS Route + heuristique locale, SignalR pour le suivi camions, clients GeoBlazor/WPF/MAUI, console .NET et dashboard ArcGIS JavaScript.
+- Historique recent :
+  - 2023-12-21 | Initialisation multi-plateforme + documentation FR/EN/AR (API, console, WPF, GeoBlazor, MAUI, dashboard ArcGIS JS).
+- Docs : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/arcgis#readme)
+
 ## aspnetboilerplate
 - Lien : [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
 - Commits : 5 (2018-2024)
