@@ -177,10 +177,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## flutter
 - Lien : [flutter](https://github.com/AbdelKarimCI/flutter)
-- Commits : 3 (2019-2022)
-- Dernier commit : *2022-05-23 - Passage Flutter 3.0 Facturation* (Material 3, navigation responsive, duplication et suivi de statut, CRUD complet clients/produits/factures).
-- Points cles : Flutter 3.0, theming Material 3, navigation adaptative (NavigationBar/Rail), formulaires CRUD clients/produits/factures, duplication et statuts (brouillon/envoyee/payee/en retard).
+- Commits : 4 (2019-2023)
+- Dernier commit : *2023-12-21 - Flutter 3.16 multi-plateforme + API Shelf + console Dart* (Material 3, CRUD complet, API REST Shelf, console args, export JSON, historique fr/en/ar).
+- Points cles : Flutter 3.16, theming Material 3, navigation adaptative (NavigationBar/Rail), CRUD complet clients/produits/factures/details, API REST Shelf, console Dart args, serialization JSON.
 - Historique recent :
+  - 2023-12-21 | Migration Flutter 3.16 (Dart 3.2, API REST Shelf, console args, export JSON, helpers InvoiceService).
   - 2022-05-23 | Passage Flutter 3.0 (Material 3, navigation responsive, CRUD complet, duplication/statuts)
   - 2021-04-26 | Migration Flutter 2.0 (null safety, theming modernise, formulaire responsive)
   - 2019-01-04 | Initialisation de la solution de facturation Flutter (multi-onglets mobile)

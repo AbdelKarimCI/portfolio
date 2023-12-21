@@ -169,10 +169,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## flutter
 - Link: [flutter](https://github.com/AbdelKarimCI/flutter)
-- Commits: 3 (2019-2022)
-- Latest commit: *2022-05-23 - Flutter 3.0 billing refresh* (Material 3, responsive navigation, duplication and status workflows, full clients/products/invoices CRUD).
-- Highlights: Flutter 3.0, Material 3 theming, adaptive NavigationBar/Rail, CRUD forms for clients/products/invoices, invoice duplication and status tracking (draft/sent/paid/overdue).
+- Commits: 4 (2019-2023)
+- Latest commit: *2023-12-21 - Flutter 3.16 multi-platform + Shelf API + Dart console* (Material 3, full CRUD, Shelf REST API, args console, JSON export, multilingual sample data).
+- Highlights: Flutter 3.16, Material 3 theming, adaptive NavigationBar/Rail, full clients/products/invoices/details CRUD, Shelf REST API, Dart args console, JSON serialization.
 - Recent history:
+  - 2023-12-21 | Flutter 3.16 upgrade (Dart 3.2, Shelf REST API, args console, JSON export, InvoiceService helpers).
   - 2022-05-23 | Flutter 3.0 upgrade (Material 3, responsive navigation, full CRUD, duplication/status)
   - 2021-04-26 | Flutter 2.0 upgrade (null safety, modernised theming, responsive form)
   - 2019-01-04 | Project bootstrap (Flutter tabs mobile invoicing)
