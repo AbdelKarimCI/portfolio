@@ -1,4 +1,4 @@
-﻿# Repository Index
+# Repository Index
 
 This portfolio lists every active repository and highlights recent activity.
 
@@ -51,11 +51,13 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## arcgis
 - Link: [arcgis](https://github.com/AbdelKarimCI/arcgis)
-- Last update: *2023-12-21 - ArcGIS billing & logistics suite (ASP.NET Core minimal API, ArcGIS JS dashboard, .NET TSP console, WPF desktop, GeoBlazor WASM, .NET MAUI mobile).*
-- Highlights: Shared REST CRUD (clients/products/invoices), ArcGIS Route optimisation with local fallback heuristic, SignalR truck telemetry, GeoBlazor/WPF/MAUI clients plus standalone console & JavaScript dashboard, multilingual docs.
+- Last update: 2024-01-15 - cross-platform gallery (React/Angular/Vue, Android Java/Kotlin, JavaFX, SwiftUI, WPF, GeoBlazor, MAUI, ArcGIS JS dashboard).
+- Highlights: Shared REST CRUD, ArcGIS Route optimisation, SignalR telemetry, comprehensive  `samples/` coverage. 
 - Recent history:
+  - 2024-01-15 | Multi-platform expansion and documentation refresh.
   - 2023-12-21 | Multi-surface bootstrap with documentation (API, console, WPF, GeoBlazor, MAUI, ArcGIS JS dashboard).
 - Docs: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/arcgis#readme)
+
 ## aspnetboilerplate
 - Link: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
 - Commits: 5 (2018-2024)

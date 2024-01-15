@@ -61,9 +61,10 @@
 
 ## arcgis
 - الرابط: [arcgis](https://github.com/AbdelKarimCI/arcgis)
-- آخر تحديث: *2023-12-21 - حزمة ArcGIS للفوترة واللوجستيات (API .NET 9، GeoBlazor، WPF، MAUI، وحدة تحكم TSP، لوحة ArcGIS JS).*
-- أبرز النقاط: واجهة CRUD مصغرة (عملاء/منتجات/فواتير)، تحسين المسارات عبر ArcGIS Route + خوارزمية محلية، SignalR لتتبع الشاحنات، عملاء GeoBlazor/WPF/MAUI، وحدة تحكم .NET ولوحة ArcGIS JavaScript.
-- التاريخ الحديث:
+- آخر تحديث: 2024-01-15 - معرض متعدد المنصات (React/Angular/Vue، Android Java/Kotlin، JavaFX، SwiftUI، WPF، GeoBlazor، MAUI، لوحة ArcGIS JS).
+- أبرز المزايا: CRUD مشترك، تحسين مسار ArcGIS، بث SignalR، أمثلة  `samples/` تغطي الويب والهواتف وسطح المكتب. 
+- السجل الحديث:
+  - 2024-01-15 | توسعة متعددة المنصات وتحديث التوثيق.
   - 2023-12-21 | تهيئة متعددة المنصات + توثيق FR/EN/AR (API، وحدة تحكم، WPF، GeoBlazor، MAUI، لوحة ArcGIS JS).
 - الوثائق: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/arcgis#readme)
 

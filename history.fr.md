@@ -60,9 +60,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## arcgis
 - Lien : [arcgis](https://github.com/AbdelKarimCI/arcgis)
-- Derniere mise a jour : *2023-12-21 - Suite ArcGIS facturation & logistique (API .NET 9, GeoBlazor, WPF, MAUI, console TSP, dashboard ArcGIS JS).*
-- Points cles : API minimale CRUD (clients/produits/factures), optimisation de tournee via ArcGIS Route + heuristique locale, SignalR pour le suivi camions, clients GeoBlazor/WPF/MAUI, console .NET et dashboard ArcGIS JavaScript.
+- Derniere mise a jour : 2024-01-15 - galerie multi-technologies (React/Angular/Vue, Android Java/Kotlin, JavaFX, SwiftUI, WPF, GeoBlazor, MAUI, dashboard ArcGIS JS).
+- Points cles : API minimale, optimisation de tournee, suivi temps reel, dossiers  `samples/` couvrant web/mobile/desktop. 
 - Historique recent :
+  - 2024-01-15 | Extension multi-plateforme, documentation et portfolio alignes.
   - 2023-12-21 | Initialisation multi-plateforme + documentation FR/EN/AR (API, console, WPF, GeoBlazor, MAUI, dashboard ArcGIS JS).
 - Docs : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/arcgis#readme)
 
