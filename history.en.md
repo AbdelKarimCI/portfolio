@@ -343,10 +343,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## ruby
 - Link: [ruby](https://github.com/AbdelKarimCI/ruby)
-- Commits: 1 (2021)
-- Last commit: *2021-08-04 - Ruby 3.0 multi-application billing suite* (tty-prompt CLI, Sinatra/Puma web app, Roda API, Tk desktop, Async scheduler, Ractors, RBS).
-- Highlights: shared billing domain (clients/products/invoices), multi-channel demos (console/web/API/desktop), Ruby 3 Async scheduler & Ractors showcase, Sinatra templates, Roda JSON endpoints, Tk UI, RBS signatures.
+- Commits: 2 (2021-2024)
+- Last commit: *2024-02-06 - Ruby 3.3 upgrade and full CRUD rollout* (unified services, Sinatra forms, RESTful Roda API, richer analytics, enhanced Tk desktop).
+- Highlights: Ruby 3.3 billing suite with `Billing::Services` and `Billing::Result` (Data), complete CRUD in every channel (tty-prompt CLI, Sinatra web app, Roda REST API, Tk desktop), new analytics (status overview, monthly revenue, top products), Async/Ractors/RBS still showcased.
 - Recent history:
+  - 2024-02-06 | Ruby 3.3 upgrade, services layer, full CRUD coverage, new analytics and docs refresh.
   - 2021-08-04 | Initial release (Sinatra web app, Roda API, Tk desktop, tty-prompt CLI, Async/Ractors)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ruby#readme)
 

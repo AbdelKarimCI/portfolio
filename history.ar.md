@@ -353,10 +353,11 @@
 
 ## ruby
 - الرابط: [ruby](https://github.com/AbdelKarimCI/ruby)
-- عدد الالتزامات: 1 (2021)
-- آخر التزام: *2021-08-04 - نظام فوترة روبي 3.0 متعدد التطبيقات* (وحدة تحكم tty-prompt، ويب Sinatra/Puma، واجهة برمجة تطبيقات Roda، سطح مكتب Tk، Async/Ractors، توقيعات RBS).
-- أبرز النقاط: نموذج أعمال مشترك (عملاء، منتجات، فواتير)، عروض توضيحية للوحدة التفاعلية/الويب/API/سطح المكتب، مجدول Async وRactors في Ruby 3، قوالب Sinatra وRoda، واجهة Tk، توقيعات RBS.
+- عدد الالتزامات: 2 (2021-2024)
+- آخر تحديث: *2024-02-06 - ترقية Ruby 3.3 وتغطية CRUD كاملة* (خدمات موحدة، نماذج Sinatra محسّنة، واجهة Roda REST، تحليلات أوسع، تطبيق Tk مطوّر).
+- أهم النقاط: حزمة Ruby 3.3 مع خدمات  `Billing::Services` ونتيجة `Billing::Result` (Data)، تغطية CRUD كاملة في كل قناة (tty-prompt CLI، تطبيق ويب Sinatra/Puma، واجهة Roda REST، تطبيق Tk)، تحليلات جديدة لحالات الفواتير والإيرادات الشهرية وأفضل المنتجات، واستمرار عرض Async/Ractors/RBS. 
 - أحدث السجل:
+  - 2024-02-06 | ترقية Ruby 3.3، إضافة الخدمات، تغطية CRUD كاملة وتحليلات موسعة.
   - 2021-08-04 | الإصدار الأولي (ويب Sinatra، API Roda، سطح مكتب Tk، CLI tty-prompt، Async/Ractors)
 - الوثائق/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ruby#readme)
 
