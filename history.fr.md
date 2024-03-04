@@ -397,9 +397,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## vue
 - Lien : [vue](https://github.com/AbdelKarimCI/vue)
-- Commits : 8 (2015-2023)
-- Dernier commit : *2023-08-08 - Suite Vue 3.3 "Rurouni Kenshin"* (Vite 4.3, Vue 3.3.4 + Router 4.2, Pinia 2.1, API Express 4.18.2 + Helmet 6, desktop Electron 24, CLI Node status/--json).
+- Commits : 9 (2015-2024)
+- Dernier commit : *2024-03-04 - Suite Vue 3.4 "Slam Dunk"* (Vite 5.1, Vue Router 4.3, Pinia 2.1.7, formulaires `v-model`/`v-model:dirty`, API Express 4.18.3 + Helmet 6, desktop Electron 28, CLI Node status/--json).
 - Historique recent :
+  - 2024-03-04 | Suite Vue 3.4 "Slam Dunk"
   - 2023-08-08 | Suite Vue 3.3 "Rurouni Kenshin"
   - 2022-08-12 | Suite Vue 2.7 "Naruto"
   - 2021-08-14 | Suite Vue 3.2 "Quintessential Quintuplets"
@@ -408,5 +409,4 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2017-10-17 | Passage a Vue 2.5
   - 2016-11-15 | Migration vers Vue 2
   - 2015-12-03 | Application Vue.js pour WebApiApp
-- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)

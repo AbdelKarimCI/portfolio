@@ -393,7 +393,18 @@
 
 ## vue
 - المستودع: [vue](https://github.com/AbdelKarimCI/vue)
-- عدد الإصدارات: 8 (2015-2023)
-- آخر تحديث: *2023-08-08 - حزمة Vue 3.3 "Rurouni Kenshin"* (Vite 4.3، Vue 3.3.4 + Router 4.2، Pinia 2.1، واجهة Express 4.18.2 مع Helmet 6، تطبيق Electron 24، سطر أوامر Node status/--json).
-- الأحداث الأخيرة: 2023-08-08 | Vue 3.3 "Rurouni Kenshin" | 2022-08-12 | Vue 2.7 "Naruto" | 2021-08-14 | Vue 3.2 | 2020-10-15 | Vue 3.0 | 2019-02-07 | Vue 2.6 | 2017-10-17 | Vue 2.5 | 2016-11-15 | Vue 2.0 | 2015-12-03 | Vue 1.0.
-- التوثيق / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- عدد الالتزامات: 9 (2015-2024)
+- آخر التحديث: *2024-03-04 - حزمة Vue 3.4 "Slam Dunk"* (Vite 5.1، Vue Router 4.3، Pinia 2.1.7، نماذج `v-model/v-model:dirty`, واجهة Express 4.18.3 مع Helmet 6، تطبيق Electron 28، أداة CLI status/--json).
+- أبرز المحطات:
+  - 2024-03-04 | حزمة Vue 3.4 "Slam Dunk"
+  - 2023-08-08 | حزمة Vue 3.3 "Rurouni Kenshin"
+  - 2022-08-12 | حزمة Vue 2.7 "Naruto"
+  - 2021-08-14 | حزمة Vue 3.2 "Quintessential Quintuplets"
+  - 2020-10-15 | ترقية Vue 3.0 "One Piece"
+  - 2019-02-07 | ترقية إلى Vue 2.6
+  - 2017-10-17 | ترقية إلى Vue 2.5
+  - 2016-11-15 | انتقال إلى Vue 2
+  - 2015-12-03 | تطبيق Vue.js لـWebApiApp
+- الوثائق / الواجهات:
+[![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
+- [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)

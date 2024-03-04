@@ -384,9 +384,10 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## vue
 - Link: [vue](https://github.com/AbdelKarimCI/vue)
-- Commits: 8 (2015-2023)
-- Last commit: *2023-08-08 - Vue 3.3 "Rurouni Kenshin" suite* (Vite 4.3, Vue 3.3.4 + Router 4.2, Pinia 2.1, Express 4.18.2 + Helmet 6 API, Electron 24 desktop, Node CLI status/--json).
+- Commits: 9 (2015-2024)
+- Last commit: *2024-03-04 - Vue 3.4 "Slam Dunk" suite* (Vite 5.1, Vue Router 4.3, Pinia 2.1.7, `v-model`/`v-model:dirty` forms, Express 4.18.3 + Helmet 6 API, Electron 28 desktop, Node CLI status/--json).
 - Recent highlights:
+  - 2024-03-04 | Vue 3.4 "Slam Dunk" suite
   - 2023-08-08 | Vue 3.3 "Rurouni Kenshin" suite
   - 2022-08-12 | Vue 2.7 "Naruto" suite
   - 2021-08-14 | Vue 3.2 "Quintessential Quintuplets" suite
