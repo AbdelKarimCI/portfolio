@@ -201,10 +201,11 @@ This portfolio lists every active repository and highlights recent activity.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/fsharp#readme)
 ## go
 - Link: [go](https://github.com/AbdelKarimCI/go)
-- Commits: 3 (2021-2023)
-- Latest commit: *2023-08-22 - Go 1.21 generics/maps/slices billing suite* (interactive console, invoice-line REST API, editable web/desktop).
-- Highlights: enriched `billing.Service` (full invoice-line CRUD, validations, `maps.Values`/`slices.SortFunc`), endpoints `/api/invoices/{id}/lines`, interactive CLI (`--action interactive`), refreshed web forms and Fyne 2.3 desktop, updated docs/tests.
+- Commits: 4 (2021-2024)
+- Latest commit: *2024-03-12 - Go 1.22 iteration & reporting upgrade* (ServeMux patterns, report-status CLI, HT/VAT/TTC summary dashboards).
+- Highlights: `billing.Service` now ships `Iterate*` helpers and `SummarizeInvoices`, extended seed data, new `/api/reports/invoices/status`, console `--action report-status`, refreshed web/desktop dashboards with HT/VAT/TTC summary, updated docs/tests.
 - Recent history:
+  - 2024-03-12 | Go 1.22 upgrade (iter.Seq iterators, ServeMux patterns, invoice summary)
   - 2023-08-22 | Go 1.21 upgrade, invoice-line CRUD, interactive console, docs refreshed
   - 2022-03-29 | Go 1.18 migration, CRUD expansion, documentation refresh
   - 2021-07-10 | Initial domain setup, console/API/web/desktop apps, multilingual docs

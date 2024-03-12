@@ -212,13 +212,13 @@
 
 ## go
 - الرابط: [go](https://github.com/AbdelKarimCI/go)
-- عدد الالتزامات: 3 (2021-2023)
-- أحدث التزام: *2023-08-22 - جناح الفوترة في Go 1.21 باستخدام generics/maps/slices* (وحدة تحكم تفاعلية، واجهة REST لسطور الفاتورة، واجهات ويب وسطح مكتب قابلة للتحرير).
-- أبرز المستجدات: تعزيز `billing.Service` (عمليات CRUD كاملة لسطور الفاتورة، تحقق من صحة البيانات، استخدام `maps.Values` و`slices.SortFunc`)، نقاط النهاية `/api/invoices/{id}/lines`، واجهة أوامر تفاعلية (`--action interactive`)، تحديث نماذج الويب وتطبيق Fyne 2.3 لسطح المكتب، تحديث الوثائق والاختبارات.
-- السجل الحديث:
-  - 2023-08-22 | ترقية Go 1.21، CRUD لسطور الفاتورة، وحدة تحكم تفاعلية، تحديث الوثائق
-  - 2022-03-29 | ترقية Go 1.18، دعم CRUD الكامل، تحديث الوثائق
-  - 2021-07-10 | إطلاق أولي (console/API/web/desktop) وتوثيق متعدد اللغات
+- عدد الالتزامات: 4 (2021-2024)
+- آخر تحديث: *2024-03-12 - منصة Go 1.22 بمكررات iter.Seq + SummarizeInvoices* (ServeMux بنمط، report-status، HT/VAT/TTC).
+- تطوير billing.Service بدوال Iterate* و SummarizeInvoices، بيانات محدثة، /api/reports/invoices/status، CLI --action report-status، واجهات ويب وسطحة مكتب بملخص HT/VAT/TTC، تطوير و اختبار.
+- احدث السجل:
+  - 2024-03-12 | Go 1.22 المكررات, ServeMux, SummarizeInvoices
+  - 2023-08-22 | Go 1.21 خطوط CRUD للخطوط
+  - 2022-03-29 | Go 1.18 توسيع CRUD
   - الوثائق: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/go#readme)
 
 ## ios
