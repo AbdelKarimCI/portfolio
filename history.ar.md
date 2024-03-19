@@ -372,9 +372,11 @@
   - التوثيق: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/rust#readme)
 
 ## swift
-- عدد الالتزامات: 14 (2015-2023)
-- آخر التزام: *2023-09-22 - مجموعة الفوترة Swift 5.9* (واجهة CLI `clients details`/`produits details`/`factures show`, واجهة Vapor 4.74 مع `AsyncStream.makeStream`, تطبيق سطح مكتب SwiftUI Observation، عامل `withThrowingDiscardingTaskGroup`, عميل UIKit قديم).
-- التاريخ الحديث: 2023-01-11 | 2023-01-11 | 2022-03-15 | 2021-10-04 | 2021-05-05 | 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27.
+- الرابط: [swift](https://github.com/AbdelKarimCI/swift)
+- عدد الالتزامات: 15 (2015-2024)
+- آخر التزام: *2024-03-19 - حزمة الفوترة Swift 5.10* (ملخص FactureTotals، واجهة CLI  `factures totals --tva`, واجهة API `GET /api/factures/:numero/totals`, منزلق TVA في SwiftUI، عامل `--tva`, اختبارات موسعة). 
+- التاريخ الحديث: 2024-03-19 | 2023-09-22 | 2023-01-11 | 2022-03-15 | 2021-10-04 | 2021-05-05 | 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27.
+  - 2024-03-19 | حزمة فوترة Swift 5.10 (FactureTotals، واجهة CLI  `factures totals --tva`, نقطة نهاية API totals، منزلق TVA في SwiftUI، عامل `--tva`, اختبارات للأسطر غير الصالحة) 
   - 2023-09-22 | مجموعة الفوترة Swift 5.9 (واجهة CLI `clients details`, `produits details`, `factures show`, واجهة Vapor 4.74 مع `AsyncStream.makeStream`, تطبيق Observation لسطح المكتب، عامل `withThrowingDiscardingTaskGroup`)
   - 2023-01-11 | حزمة فوترة Swift 5.8 (أمر CLI `factures details list`, واجهة Vapor 4.65 `GET /api/factures/:numero/details`, ورقة SwiftUI لإدارة السطور، عامل `ContinuousClock.sleep`)
   - 2022-03-15 | جناح Swift 5.6 (AsyncStream، CLI محدّثة، تقارير Vapor SSE، تطبيق SwiftUI بزمن حقيقي، عامل دفعات)
