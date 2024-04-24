@@ -309,9 +309,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## php
 - Lien : [php](https://github.com/AbdelKarimCI/php)
-- Commits : 13 (2015-2023)
-- Dernier commit : *2023-04-18 - Laravel 10.0 / PHP 8.2* (Vite + Bootstrap 5, commande `billing:interactive` enrichie, test API bout-en-bout, seeders 2023).
+- Commits : 14 (2015-2024)
+- Dernier commit : *2024-04-24 - Laravel 11.0 / PHP 8.3* (service FactureService mutualisé, Vite 5 + Bootstrap 5.3, commandes billing:interactive & billing:crud, endpoint /health, tests étendus).
 - Historique récent :
+  - 2024-04-24 | Laravel 11.0 + PHP 8.3 (FactureService unifié, Vite 5, commandes billing:interactive/crud, santé JSON)
   - 2023-04-18 | Laravel 10.0 + PHP 8.2 (Vite + Bootstrap 5, console artisan étendue, test API bout-en-bout)
   - 2022-03-14 | Laravel 9.0 + PHP 8.1 (enum FactureStatus, SPA bureau Vue, artisan interactif)
   - 2020-09-15 | Laravel 8.0 + PHP >= 7.3

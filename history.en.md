@@ -301,9 +301,10 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## php
 - Link: [php](https://github.com/AbdelKarimCI/php)
-- Commits: 13 (2015-2023)
-- Latest commit: *2023-04-18 - Laravel 10.0 / PHP 8.2* (Vite + Bootstrap 5 UI, extended `billing:interactive`, end-to-end API test, refreshed 2023 seeders).
+- Commits: 14 (2015-2024)
+- Latest commit: *2024-04-24 - Laravel 11.0 / PHP 8.3* (shared FactureService, Vite 5 + Bootstrap 5.3, artisan billing:interactive & billing:crud, /health endpoint, expanded tests).
 - Recent history:
+  - 2024-04-24 | Laravel 11.0 + PHP 8.3 (FactureService service, Vite 5, billing:interactive/crud commands, JSON health)
   - 2023-04-18 | Laravel 10.0 + PHP 8.2 (Vite + Bootstrap 5, extended artisan console, end-to-end API test)
   - 2022-03-14 | Laravel 9.0 + PHP 8.1 (FactureStatus enum, Vue desktop SPA, interactive artisan CLI)
   - 2020-09-15 | Laravel 8.0 + PHP >= 7.3
