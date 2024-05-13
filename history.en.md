@@ -224,9 +224,10 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## java
 - Link: [java](https://github.com/AbdelKarimCI/java)
-- Commits: 9 (2014-2023)
-- Last commit: *2023-10-02 - Java 21 upgrade* (immutable records, Loom virtual threads, full Jakarta EE 10 migration, Swing/JavaFX dashboards,  `/catalogue` endpoint). 
+- Commits: 10 (2014-2024)
+- Last commit: *2024-05-13 - Java 22 upgrade (preview)* (StructuredTaskScope, String Templates, `SequencedCollection` dashboards, REST Jersey 3.1.6/Jetty 12, SOAP `getDernieresFactures`). 
 - Recent history:
+  - 2024-05-13 | Java 22 upgrade (structured concurrency, String Templates, Jetty 12, SOAP `getDernieresFactures`)
   - 2023-10-02 | Java 21 upgrade (immutable records, Loom, dashboards, Jakarta Servlet 6, Jersey 3.1/Jetty 11)
   - 2021-09-20 | Java 17 upgrade (full CRUD, JavaFX TabPane, MVC/WebForms CRUD, Jersey 2.35, Jetty 9.4.43)
   - 2021-03-16 | Java 16 upgrade (switch expressions, text blocks, records, sealed interface preview)

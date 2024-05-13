@@ -234,9 +234,10 @@
 
 ## java
 - الرابط: [java](https://github.com/AbdelKarimCI/java)
-- عدد الالتزامات: 9 (2014-2023)
-- آخر التزام: *2023-10-02 - الترقية إلى Java 21* (سجلات غير قابلة للتغيير، خيوط افتراضية Loom، ترحيل كامل إلى Jakarta EE 10، لوحات معلومات Swing/JavaFX، نقطة نهاية `/catalogue`).
+- عدد الالتزامات: 10 (2014-2024)
+- آخر التزام: *2024-05-13 - الانتقال إلى Java 22 preview* (StructuredTaskScope، قوالب السلاسل، لوحات  `SequencedCollection`، REST Jersey 3.1.6/Jetty 12، SOAP `getDernieresFactures`). 
 - التاريخ الحديث:
+  - 2024-05-13 | الانتقال إلى Java 22 (structured concurrency، قوالب السلاسل، Jetty 12، SOAP  `getDernieresFactures`) 
   - 2023-10-02 | الترقية إلى Java 21 (سجلات غير قابلة للتغيير، Loom، لوحات Swing/JavaFX، Jakarta Servlet 6، Jersey 3.1/Jetty 11)
   - 2021-09-20 | الانتقال إلى Java 17 (CRUD كامل، JavaFX TabPane، MVC/WebForms CRUD، Jersey 2.35، Jetty 9.4.43)
   - 2021-03-16 | الترقية إلى Java 16 (تعابير switch النهائية، text blocks، سجلات، واجهات مختومة (معاينة))
