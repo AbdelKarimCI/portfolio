@@ -296,12 +296,13 @@
 
 ## nodejs
 - الرابط: [nodejs](https://github.com/AbdelKarimCI/nodejs)
-- النطاق: حزمة Node.js 20 (TypeScript 5، Express 4.18، React 18/Vite 4، Commander 10 CLI، Electron 24) تغطي الويب وواجهة REST وسطر الأوامر وسطح المكتب مع سيناريوهات CRUD كاملة.
-- أبرز النقاط: حزمة مشتركة `@billing/domain`، واجهة REST مبنية على Express مع Zod وCORS وMorgan، لوحة React/Vite، أداة CLI `billing`، غلاف Electron مع قناة IPC.
-- أحدث التحديثات:
+- النطاق: جناح فوترة Node.js 22 (TypeScript 5.4، Express 4.19، React 18/Vite 5، سطر أوامر Commander 11 مع تحليلات، تطبيق سطح مكتب Electron 30).
+- أبرز النقاط: الحزمة المشتركة `@billing/domain` (Zod 3.22، `crypto.randomUUID`، خدمة `buildAnalyticsSummary`)، مسار `/analytics/summary`، لوحة React/Vite التحليلية، أمر CLI `billing reports`، جسر Electron `domain:analytics:summary`.
+- التاريخ الحديث:
+  - 2024-05-21 | ترقية Node.js 22 مع تحليلات فورية، Vite 5، Electron 30
   - 2024-05-03 | الترقية إلى Node.js 20 وTypeScript 5 وReact 18/Vite 4، تنفيذ CRUD كامل (العملاء/المنتجات/الفواتير/الأسطر)، تحديثات CLI وسطح المكتب عبر IPC
-  - 2021-07-25 | الإطلاق الأول للحزمة متعددة التطبيقات (دومين TypeScript، واجهة Express، واجهة React/Vite، أداة Commander، غلاف Electron).
-- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/nodejs#readme)## react
+  - 2021-07-25 | إطلاق متعدد التطبيقات (طبقة نطاق TypeScript، واجهة Express، واجهة React/Vite، سطر أوامر Commander، عميل Electron)
+- التوثيق/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/nodejs#readme)
 
 ## objective-c
 - الرابط: [objective-c](https://github.com/AbdelKarimCI/objective-c)
@@ -412,5 +413,3 @@
 - الوثائق / الواجهات:
 [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-

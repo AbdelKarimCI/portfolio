@@ -296,12 +296,12 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## nodejs
 - Lien : [nodejs](https://github.com/AbdelKarimCI/nodejs)
-- Périmètre : suite Node.js 20 (TypeScript 5, Express 4.18, React 18/Vite 4, CLI Commander 10, Electron 24) couvrant web/API/console/desktop avec CRUD complet.
-- Points clés : package partagé `@billing/domain`, API Express (Zod, CORS, Morgan), UI React/Vite, CLI `billing`, client Electron avec passerelle IPC.
+- Périmètre : suite Node.js 22 (TypeScript 5.4, Express 4.19, React 18/Vite 5, CLI Commander 11 avec analytics, Electron 30).
+- Points clés : package partagé `@billing/domain` (Zod 3.22, `crypto.randomUUID`, service `buildAnalyticsSummary`), API `/analytics/summary`, UI React/Vite tableau de bord analytics, CLI `billing` (commande `reports`), client Electron `domain:analytics:summary`.
 - Historique récent :
+  - 2024-05-21 | Migration Node.js 22, analytics temps réel, Vite 5, Electron 30
   - 2021-07-25 | Publication multi-applications (domaine TypeScript, API Express, UI React/Vite, CLI Commander, client Electron).
-- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/nodejs#readme)## ios
-
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/nodejs#readme)
 ## objective-c
 - Lien : [objective-c](https://github.com/AbdelKarimCI/objective-c)
 - Commits : 2 (2015-2020)
