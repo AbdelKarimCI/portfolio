@@ -340,10 +340,11 @@
 
 ## r
 - الرابط: [r](https://github.com/AbdelKarimCI/r)
-- عدد الالتزامات: 1 (2021)
-- آخر التزام: *2021-07-31 - حزمة فوترة R 4.0 متعددة التطبيقات* (أداة أوامر Rscript، لوحة Shiny، واجهة plumber API، تطبيق tcltk لسطح المكتب، تقرير R Markdown).
-- أبرز الميزات: مجموعات بيانات CSV للعملاء والمنتجات والفواتير، نماذج نطاق R6، لوحة Shiny مع plotly/DT، واجهة REST بواسطة plumber، تطبيق tcltk مكتبي، تقرير تحليلي R Markdown.
+- عدد الالتزامات: 2 (2021-2024)
+- آخر التزام: *2024-06-27 - ترقية R 4.4.0 وتوحيد التخزين مع CRUD كامل* (`scripts/billing_store.R`، واجهة أوامر CRUD، لوحة Shiny موسعة، واجهة plumber أوسع، تطبيق tcltk متعدد النوافذ).
+- أبرز النقاط: مخزن CSV موحد مع دعم `_` في خطوط الأنابيب، تغطية كاملة لعمليات CRUD (العملاء/المنتجات/الفواتير/تفاصيل الفاتورة)، تحليلات Shiny، واجهة REST، تطبيق سطح مكتب.
 - السجل الحديث:
+  - 2024-06-27 | ترقية R 4.4.0 مع مخزن مشترك وإعادة بناء console/API/Shiny/tcltk لدعم CRUD كامل.
   - 2021-07-31 | الإصدار الأول (أداة سطر أوامر، نماذج R6، لوحة Shiny، واجهة plumber، تطبيق tcltk، تقرير R Markdown)
 - التوثيق / API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/r#readme) 
 
