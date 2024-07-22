@@ -188,10 +188,11 @@
 
 ## flutter
 - الرابط: [flutter](https://github.com/AbdelKarimCI/flutter)
-- عدد الالتزامات: 4 (2019-2023)
-- آخر التزام: *2023-12-21 - Flutter 3.16 متعددة المنصات + API Shelf + وحدة تحكم Dart* (Material 3، CRUD كامل، REST API عبر Shelf، وسائط سطر الأوامر، تصدير JSON، تاريخ fr/en/ar).
-- أبرز النقاط: Flutter 3.16، تيمَة Material 3، تنقل متكيف (NavigationBar/Rail)، CRUD كامل للعملاء/المنتجات/الفواتير/التفاصيل، REST API عبر Shelf، وحدة تحكم Dart args، تسلسل JSON.
+- عدد الالتزامات: 5 (2019-2024)
+- أحدث التزام: *2024-07-21 - تحديث Flutter 3.22 متعدد التطبيقات (الواجهة/واجهة البرمجة/سطر الأوامر)* (Material 3، Dart 3.4، CRUD كامل للعملاء/المنتجات/الفواتير/التفاصيل، نقاط نهاية تفصيلية لـ Shelf REST API، CRUD كامل عبر سطر أوامر Dart args، تحديث وثائق fr/en/ar).
+- أبرز النقاط: Flutter 3.22، واجهة Material 3 تكيفية، خدمة InvoiceService مشتركة مع CRUD للتفاصيل، واجهة برمجة التطبيقات Shelf REST (العملاء/المنتجات/الفواتير/التفاصيل، الحالة)، سطر أوامر Dart args مع CRUD كامل، تصدير JSON.
 - التاريخ الحديث:
+  - 2024-07-21 | ترقية Flutter 3.22 (Dart 3.4، CRUD للتفاصيل، نقاط نهاية تفصيلية لـ Shelf، CRUD كامل عبر CLI، تحديث الوثائق).
   - 2023-12-21 | ترحيل Flutter 3.16 (Dart 3.2، REST API Shelf، وسائط CLI، تصدير JSON، مساعدين InvoiceService)
   - 2022-05-23 | ترقية Flutter 3.0 (Material 3، تنقل متكيف، CRUD كامل، تكرار/حالات)
   - 2021-04-26 | ترقية Flutter 2.0 (null safety، تحسين ColorScheme، نموذج حديث)

@@ -178,14 +178,15 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## flutter
 - Link: [flutter](https://github.com/AbdelKarimCI/flutter)
-- Commits: 4 (2019-2023)
-- Latest commit: *2023-12-21 - Flutter 3.16 multi-platform + Shelf API + Dart console* (Material 3, full CRUD, Shelf REST API, args console, JSON export, multilingual sample data).
-- Highlights: Flutter 3.16, Material 3 theming, adaptive NavigationBar/Rail, full clients/products/invoices/details CRUD, Shelf REST API, Dart args console, JSON serialization.
+- Commits: 5 (2019-2024)
+- Latest commit: *2024-07-21 - Flutter 3.22 multi-application refresh (UI/API/CLI)* (Material 3, Dart 3.4, full CRUD clients/products/invoices/details, Shelf REST API detail endpoints, Dart args CLI full CRUD, refreshed fr/en/ar docs).
+- Highlights: Flutter 3.22, adaptive Material 3 UI, shared InvoiceService with detail CRUD, Shelf REST API (clients/products/invoices/details, status), Dart args CLI full CRUD, JSON export.
 - Recent history:
+  - 2024-07-21 | Flutter 3.22 upgrade (Dart 3.4, detail CRUD, Shelf detail endpoints, CLI full CRUD, updated docs).
   - 2023-12-21 | Flutter 3.16 upgrade (Dart 3.2, Shelf REST API, args console, JSON export, InvoiceService helpers).
-  - 2022-05-23 | Flutter 3.0 upgrade (Material 3, responsive navigation, full CRUD, duplication/status)
-  - 2021-04-26 | Flutter 2.0 upgrade (null safety, modernised theming, responsive form)
-  - 2019-01-04 | Project bootstrap (Flutter tabs mobile invoicing)
+  - 2022-05-23 | Flutter 3.0 upgrade (Material 3, responsive navigation, full CRUD, duplication/status).
+  - 2021-04-26 | Flutter 2.0 upgrade (null safety, modernised theming, responsive form).
+  - 2019-01-04 | Project bootstrap (Flutter invoicing tabs with sample data).
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
 
 ## fsharp
@@ -403,3 +404,4 @@ This portfolio lists every active repository and highlights recent activity.
   - 2016-11-15 | Migration to Vue 2
   - 2015-12-03 | Vue.js app for WebApiApp
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
