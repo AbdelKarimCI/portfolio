@@ -252,9 +252,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
  
 ## kotlin
 - Lien : [kotlin](https://github.com/AbdelKarimCI/kotlin)
-- Commits : 9 (2016-2023)
-- Dernier commit : *2023-08-28 - Suite Kotlin 1.9 multi-applications* (Kotlin 1.9.10, Java 17, Gradle 8/AGP 8.1, validations BillingResult partagees sur API Ktor, SPA web, CLI, desktop, Android).
+- Commits : 10 (2016-2024)
+- Dernier commit : *2024-07-25 - Suite Kotlin 2.0 multi-applications* (Kotlin 2.0.0, Java 17, Gradle 8.7/AGP 8.5, validations BillingResult partagees sur API Ktor, SPA web, CLI, desktop Swing et Android).
 - Historique recent :
+  - 2024-07-25 | Suite Kotlin 2.0 multi-applications (Kotlin 2.0.0, validations BillingResult, Ktor 2.3.7 + Swagger, Kotlin/JS 0.11.0, CLI/Swing/Android alignes)
   - 2023-08-28 | Suite Kotlin 1.9 multi-applications (Java 17, validations BillingResult, Ktor 2.3.3 + Swagger, SPA Kotlin/JS 0.9.1, CLI/desktop/Android mis a jour)
   - 2023-01-30 | Suite Kotlin 1.8 multi-applications
   - 2022-06-15 | Suite Kotlin 1.7 multi-applications

@@ -243,9 +243,10 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## kotlin
 - Link: [kotlin](https://github.com/AbdelKarimCI/kotlin)
-- Commits: 9 (2016-2023)
-- Latest commit: *2023-08-28 - Kotlin 1.9 billing suite* (Kotlin 1.9.10, Java 17, Gradle 8/AGP 8.1, shared BillingResult validations across Ktor API, web SPA, CLI, desktop, Android).
+- Commits: 10 (2016-2024)
+- Latest commit: *2024-07-25 - Kotlin 2.0 billing suite* (Kotlin 2.0.0, Java 17, Gradle 8.7/AGP 8.5, shared BillingResult validations across Ktor API, web SPA, CLI, desktop Swing and Android).
 - Recent history:
+  - 2024-07-25 | Kotlin 2.0 billing suite (Kotlin 2.0.0, BillingResult validations, Ktor 2.3.7 + Swagger/OpenAPI, Kotlin/JS 0.11.0 SPA, CLI/Swing/Android updates)
   - 2023-08-28 | Kotlin 1.9 billing suite (Java 17, BillingResult validations, Swagger-enabled Ktor 2.3.3, Kotlin/JS 0.9.1 SPA, CLI/desktop/Android updates)
   - 2023-01-30 | Kotlin 1.8 multi-application suite
   - 2022-06-15 | Kotlin 1.7 multi-application suite
