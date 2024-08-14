@@ -26,12 +26,14 @@ This portfolio lists every active repository and highlights recent activity.
 - Highlights: Android 14 client (compileSdk 34, predictive back, Retrofit 2.9/OkHttp 4.11) plus `billing-api`, `billing-web`, `billing-desktop`, `billing-console`.
 - Recent history: 2023-10-05 | 2022-09-21 | 2019-09-08 | 2015-06-09 | 2014-10-28 | 2014-08-28.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
 ## angular
 - Link: [angular](https://github.com/AbdelKarimCI/angular)
-- Commits: 16 (2014-2023)
-- Last commit: *2023-11-14 - Angular 17 multi-platform suite* (CLI 17, TypeScript 5.2, signal-based store, new `@if/@switch/@for` control flow, `@defer`, Electron 25).
-- Key points: Angular 17 standalone SPA (signal/computed store, `@if/@switch/@for/@defer`, bootstrap via `ApplicationConfig` + `provideZoneChangeDetection`, `provideHttpClient(withFetch())`, `provideAnimationsAsync`, `provideServiceWorker`), Node/Express 4.18 API with `/api/analytics/summary` and `/api/factures/:id/details`, TypeScript CLI (`tools/console` – `factures details *` + analytics), Electron 25 shell, shared models/data store (`shared/`).
+- Commits: 17 (2014-2024)
+- Last commit: *2024-08-13 - Angular 18 multi-platform suite* (CLI 18, TypeScript 5.4, signal-driven forms with `effect`, view transitions, Electron 29).
+- Key points: Angular 18 standalone SPA (signal/computed/effect store, block templates `@if/@switch/@for/@defer`, builder `application`, view transitions, bootstrap via `ApplicationConfig` + `provideZoneChangeDetection`, `provideHttpClient(withFetch())`, `provideAnimationsAsync`, `provideServiceWorker`), Node/Express 4.18 API with analytics + detail CRUD, TypeScript CLI (`tools/console` – full CRUD + analytics), Electron 29 shell, shared models/data store (`shared/`) synchronised across surfaces.
 - Recent history:
+  - 2024-08-13 | Angular 18 (signal-driven forms with effect, view transitions, builder application, Electron 29)
   - 2023-11-14 | Angular 17 (signal store, new control flow, `@defer`, ApplicationConfig, Electron 25)
   - 2023-05-04 | Angular 16 (signals, takeUntilDestroyed, invoice detail CRUD, CLI `factures details *`)
   - 2022-12-12 | Angular 15 multi-platform suite (standalone, analytics API, richer CLI)

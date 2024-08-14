@@ -38,10 +38,11 @@
 
 ## angular
 - الرابط: [angular](https://github.com/AbdelKarimCI/angular)
-- عدد الالتزامات: 16 (2014-2023)
-- آخر التزام: *2023-11-14 - حزمة Angular 17 متعددة المنصات* (CLI 17، TypeScript 5.2، مخزن مبني على signals، تدفق تحكم جديد بـ `@if/@switch/@for`، الخاصية `@defer`، Electron 25).
-- أبرز المزايا: تطبيق SPA مستقل بـ Angular 17 (مخزن signal/computed، دعم `@if/@switch/@for/@defer`، الإقلاع عبر `ApplicationConfig` مع `provideZoneChangeDetection` و`provideHttpClient(withFetch())` و`provideAnimationsAsync` و`provideServiceWorker`)، واجهة Node/Express 4.18 API بمسارات `/api/analytics/summary` و`/api/factures/:id/details`، واجهة CLI بـ TypeScript (`tools/console` – أوامر `factures details *` والتحليلات)، غلاف Electron 25، ونماذج/مخزن بيانات مشتركة ضمن `shared/`.
-- التاريخ الحديث:
+- عدد الالتزامات: 17 (2014-2024)
+- أحدث التزام: *2024-08-13 - حزمة Angular 18 متعددة المنصات* (CLI 18، TypeScript 5.4، نماذج مدفوعة بالإشارات باستخدام `effect`، انتقالات العرض، Electron 29).
+- أبرز النقاط: تطبيق SPA مستقل بـ Angular 18 (مخزن signal/computed/effect، قوالب كتل `@if/@switch/@for/@defer`، منشئ `application`، انتقالات العرض، الإقلاع عبر `ApplicationConfig` مع `provideZoneChangeDetection` و`provideHttpClient(withFetch())` و`provideAnimationsAsync` و`provideServiceWorker`)، واجهة برمجة تطبيقات Node/Express 4.18 مع تحليلات وCRUD للتفاصيل، سطر أوامر TypeScript (`tools/console` – CRUD كامل + تحليلات)، غلاف Electron 29، نماذج ومخزن بيانات مشترك (`shared/`) متزامن عبر جميع الواجهات.
+- السجل الأخير:
+  - 2024-08-13 | Angular 18 (نماذج مدفوعة بالإشارات مع `effect`، انتقالات العرض، منشئ `application`، Electron 29)
   - 2023-11-14 | Angular 17 (مخزن signals، تدفق تحكم جديد، `@defer`, ApplicationConfig، Electron 25)
   - 2023-05-04 | Angular 16 (الإشارات، `takeUntilDestroyed`, CRUD لتفاصيل الفاتورة، أوامر CLI `factures details *`)
   - 2022-12-12 | حزمة Angular 15 متعددة المنصات (مكونات مستقلة، واجهة تحليلات، CLI أغنى)

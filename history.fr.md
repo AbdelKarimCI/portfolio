@@ -37,10 +37,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## angular
 - Lien : [angular](https://github.com/AbdelKarimCI/angular)
-- Commits : 16 (2014-2023)
-- Dernier commit : *2023-11-14 - Suite Angular 17 multi-plateforme* (CLI 17, TypeScript 5.2, magasin de signaux, nouveau contrôle de flux `@if/@switch/@for`, vues différées `@defer`, Electron 25).
-- Points clés : SPA Angular 17 standalone (magasin `signal/computed`, `@if/@switch/@for/@defer`, bootstrap `ApplicationConfig` + `provideZoneChangeDetection` + `provideHttpClient(withFetch())` + `provideAnimationsAsync` + `provideServiceWorker`), API Node/Express 4.18 (`/api/analytics/summary`, `/api/factures/:id/details`), CLI TypeScript (`tools/console` – commandes `factures details *` + analytics), shell desktop Electron 25 (`desktop/`), modèles & data store partagés (`shared/`).
+- Commits : 17 (2014-2024)
+- Dernier commit : *2024-08-13 - Suite Angular 18 multi-plateforme* (CLI 18, TypeScript 5.4, formulaires pilotés par signaux avec `effect`, transitions de vues, Electron 29).
+- Points clés : SPA Angular 18 autonome (magasin signal/computed/effect, gabarits de blocs `@if/@switch/@for/@defer`, builder `application`, transitions de vues, bootstrap via `ApplicationConfig` + `provideZoneChangeDetection`, `provideHttpClient(withFetch())`, `provideAnimationsAsync`, `provideServiceWorker`), API Node/Express 4.18 avec analytics et CRUD détaillé, CLI TypeScript (`tools/console` – CRUD complet + analytics), shell Electron 29, modèles et magasin de données partagés (`shared/`) synchronisés sur toutes les surfaces.
 - Historique récent :
+  - 2024-08-13 | Angular 18 (formulaires pilotés par signaux avec effect, transitions de vues, builder application, Electron 29)
   - 2023-11-14 | Angular 17 (magasin de signaux, nouveau contrôle de flux, `@defer`, ApplicationConfig, Electron 25)
   - 2023-05-04 | Angular 16 (signaux, takeUntilDestroyed, CRUD détails, CLI `factures details *`)
   - 2022-12-12 | Suite Angular 15 multi-plateforme (standalone, analytics API, CLI enrichie)
