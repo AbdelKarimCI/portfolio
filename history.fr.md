@@ -212,10 +212,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## go
 - Lien : [go](https://github.com/AbdelKarimCI/go)
-- Commits : 4 (2021-2024)
-- Dernier commit : *2024-03-12 - Plateforme Go 1.22 iterateurs + rapport factures* (ServeMux motifs, report status, synthese HT/TVA/TTC).
-- Points cles : service `billing` expose les iterateurs `Iterate*` et `SummarizeInvoices`, echantillons multi-statuts, endpoint `/api/reports/invoices/status`, console `--action report-status`, tableau web + desktop avec synthese HT/TVA/TTC, docs/tests ajoutes.
+- Commits : 5 (2021-2024)
+- Dernier commit : *2024-09-01 - Plateforme Go 1.23 + analytics d'echeances* (aging 14j, endpoint `/api/reports/invoices/aging`, console `report-aging`, dashboards HT/TVA/TTC + aging).
+- Points cles : service `billing` expose les iterateurs `Iterate*` et `SummarizeInvoices` (statuts + aging 14j), action console `report-aging`, endpoint `/api/reports/invoices/aging`, tableau web + desktop avec carte d'echeances, docs/tests multilingues mis a jour.
 - Historique recent :
+  - 2024-09-01 | Migration Go 1.23 (aging buckets, endpoint `/api/reports/invoices/aging`, console `report-aging`, dashboards mis a jour)
   - 2024-03-12 | Migration Go 1.22 (iterateurs `iter.Seq`, ServeMux motifs, rapport factures)
   - 2023-08-22 | Migration Go 1.21, CRUD lignes, console interactive, docs mises a jour
   - 2022-03-29 | Migration Go 1.18, CRUD complet, docs mises a jour

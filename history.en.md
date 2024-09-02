@@ -204,10 +204,11 @@ This portfolio lists every active repository and highlights recent activity.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/fsharp#readme)
 ## go
 - Link: [go](https://github.com/AbdelKarimCI/go)
-- Commits: 4 (2021-2024)
-- Latest commit: *2024-03-12 - Go 1.22 iteration & reporting upgrade* (ServeMux patterns, report-status CLI, HT/VAT/TTC summary dashboards).
-- Highlights: `billing.Service` now ships `Iterate*` helpers and `SummarizeInvoices`, extended seed data, new `/api/reports/invoices/status`, console `--action report-status`, refreshed web/desktop dashboards with HT/VAT/TTC summary, updated docs/tests.
+- Commits: 5 (2021-2024)
+- Latest commit: *2024-09-01 - Go 1.23 platform + receivables analytics* (aging horizon 14 days, `/api/reports/invoices/aging`, console `report-aging`, dashboards HT/VAT/TTC + aging).
+- Highlights: iterator-driven `billing` service with `SummarizeInvoices` (status + 14-day aging buckets), console `report-aging`, REST endpoint `/api/reports/invoices/aging`, web/desktop dashboards with aging card, refreshed docs/tests.
 - Recent history:
+  - 2024-09-01 | Go 1.23 upgrade (aging buckets, `/api/reports/invoices/aging`, console `report-aging`, dashboards updated)
   - 2024-03-12 | Go 1.22 upgrade (iter.Seq iterators, ServeMux patterns, invoice summary)
   - 2023-08-22 | Go 1.21 upgrade, invoice-line CRUD, interactive console, docs refreshed
   - 2022-03-29 | Go 1.18 migration, CRUD expansion, documentation refresh
@@ -407,4 +408,3 @@ This portfolio lists every active repository and highlights recent activity.
   - 2016-11-15 | Migration to Vue 2
   - 2015-12-03 | Vue.js app for WebApiApp
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-

@@ -214,10 +214,11 @@
 
 ## go
 - الرابط: [go](https://github.com/AbdelKarimCI/go)
-- عدد الالتزامات: 4 (2021-2024)
-- آخر تحديث: *2024-03-12 - منصة Go 1.22 بمكررات iter.Seq + SummarizeInvoices* (ServeMux بنمط، report-status، HT/VAT/TTC).
-- تطوير billing.Service بدوال Iterate* و SummarizeInvoices، بيانات محدثة، /api/reports/invoices/status، CLI --action report-status، واجهات ويب وسطحة مكتب بملخص HT/VAT/TTC، تطوير و اختبار.
-- احدث السجل:
+- عدد الالتزامات: 5 (2021-2024)
+- أحدث التزام: *2024-09-01 - منصة Go 1.23 وتحليلات الذمم المدينة* (أفق تقادم 14 يومًا، `/api/reports/invoices/aging`، أمر `report-aging` في وحدة التحكم، لوحات معلومات HT/VAT/TTC مع بطاقات التقادم).
+- أبرز النقاط: خدمة `billing` قائمة على المكررات مع `SummarizeInvoices` (الحالة + فئات تقادم كل 14 يومًا)، أمر وحدة التحكم `report-aging`، نقطة النهاية REST `/api/reports/invoices/aging`، لوحات معلومات للويب وسطح المكتب مع بطاقة تقادم، تحديث الوثائق/الاختبارات.
+- السجل الأخير:
+  - 2024-09-01 | ترقية Go 1.23 (فئات التقادم، `/api/reports/invoices/aging`، أمر `report-aging` في وحدة التحكم، تحديث اللوحات)
   - 2024-03-12 | Go 1.22 المكررات, ServeMux, SummarizeInvoices
   - 2023-08-22 | Go 1.21 خطوط CRUD للخطوط
   - 2022-03-29 | Go 1.18 توسيع CRUD
