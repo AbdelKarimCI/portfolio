@@ -351,6 +351,15 @@ This portfolio lists every active repository and highlights recent activity.
 - Recent history: 2022-05-11 | 2020-10-28 | 2018-08-22 | 2017-10-13 | 2016-06-27.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## react-native
+- Link: [react-native](https://github.com/AbdelKarimCI/react-native)
+- Commits: 0 (2024)
+- Last update: *2024-09-10 – React Native 0.75 multi-app billing suite* (Yarn workspaces monorepo, shared `@billing/core` and `@billing/ui`, seeded dataset).
+- Highlights: Android/iOS Fabric app with tabbed navigation, modal CRUD forms and Reanimated KPIs, Vite + React Native Web + React Query front-end, Electron 29 desktop shell with secure bridge, Express 5 REST API with SSE + server actions endpoint, Commander/Inquirer CLI, Zustand/Immer shared store, seeding scripts and `data/seed.json`.
+- Recent timeline:
+  - 2024-09-10 | Initial multi-platform React Native 0.75 delivery (mobile/web/desktop/API/CLI, analytics, multilingual docs)
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react-native#readme)
+
 ## ruby
 - Link: [ruby](https://github.com/AbdelKarimCI/ruby)
 - Commits: 2 (2021-2024)

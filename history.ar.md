@@ -359,6 +359,15 @@
 - أحدث الأنشطة: 2022-05-11 | 2020-10-28 | 2018-08-22 | 2017-10-13 | 2016-06-27.
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## react-native
+- الرابط: [react-native](https://github.com/AbdelKarimCI/react-native)
+- عدد الالتزامات: 0 (2024)
+- آخر تحديث: *2024-09-10 – جناح فوترة React Native 0.75 متعدد التطبيقات* (مستودع Yarn Workspaces، حزمتا `@billing/core` و`@billing/ui`، بيانات seed مشتركة).
+- أبرز المزايا: تطبيق Android/iOS مع Fabric وتبويبات ولوحات KPI متحركة عبر Reanimated، واجهة ويب Vite + React Native Web + React Query، غلاف سطح مكتب Electron 29 بجسر آمن، واجهة REST Express 5 مع بث SSE ونقطة server actions، سطر أوامر Commander/Inquirer، مخزن Zustand/Immer مشترك، سكربتات Seed وملف `data/seed.json`.
+- السجل الحديث:
+  - 2024-09-10 | الإطلاق الأولي لمجموعة React Native 0.75 (تطبيقات الجوال/الويب/سطح المكتب/API/CLI، تحليلات، توثيق متعدد اللغات)
+- التوثيق/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react-native#readme)
+
 ## ruby
 - الرابط: [ruby](https://github.com/AbdelKarimCI/ruby)
 - عدد الالتزامات: 2 (2021-2024)

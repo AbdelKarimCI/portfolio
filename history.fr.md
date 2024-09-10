@@ -362,6 +362,15 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2016-06-27 | Passage a React 15.0
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
+## react-native
+- Lien : [react-native](https://github.com/AbdelKarimCI/react-native)
+- Commits : 0 (2024)
+- Dernière mise à jour : *2024-09-10 - Suite React Native 0.75 multi-applications* (monorepo Yarn workspaces, packages `@billing/core` et `@billing/ui`, seed partagé).
+- Points clés : application mobile iOS/Android (Fabric, Navigation 6, formulaires modaux, Reanimated 3), interface web Vite + React Native Web + React Query, shell desktop Electron 29 (pont sécurisé), API REST Express 5 + SSE + server actions, CLI Node Commander/Inquirer, store Zustand/Immer partagé, scripts de seed et dataset `data/seed.json`.
+- Historique récent :
+  - 2024-09-10 | Initialisation de la suite React Native 0.75 (mobile/web/desktop/API/CLI, seed, analytics, documentation multilingue)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react-native#readme)
+
 ## ruby
 - Lien : [ruby](https://github.com/AbdelKarimCI/ruby)
 - Commits : 2 (2021-2024)
