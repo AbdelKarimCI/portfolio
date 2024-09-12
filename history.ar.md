@@ -412,9 +412,10 @@
 
 ## vue
 - المستودع: [vue](https://github.com/AbdelKarimCI/vue)
-- عدد الالتزامات: 9 (2015-2024)
-- آخر التحديث: *2024-03-04 - حزمة Vue 3.4 "Slam Dunk"* (Vite 5.1، Vue Router 4.3، Pinia 2.1.7، نماذج `v-model/v-model:dirty`, واجهة Express 4.18.3 مع Helmet 6، تطبيق Electron 28، أداة CLI status/--json).
-- أبرز المحطات:
+- عدد الالتزامات: 10 (2015-2024)
+- أحدث التزام: *2024-09-12 - حزمة Vue 3.5 "Tengen Toppa Gurren Lagann"* (Vite 5.4، Vue Router 4.6، Pinia 3.0، تفكيك خصائص تفاعلية، تنبيهات `<Teleport defer>`, مراقبات تعتمد على `onWatcherCleanup()` و`AbortController`، واجهة برمجة تطبيقات Express 5.1، أمر CLI `meta`، تطبيق Electron 30).
+- أبرز المستجدات:
+  - 2024-09-12 | حزمة Vue 3.5 "Tengen Toppa Gurren Lagann"
   - 2024-03-04 | حزمة Vue 3.4 "Slam Dunk"
   - 2023-08-08 | حزمة Vue 3.3 "Rurouni Kenshin"
   - 2022-08-12 | حزمة Vue 2.7 "Naruto"
