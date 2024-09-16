@@ -4,10 +4,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## abp
 - Lien : [abp](https://github.com/AbdelKarimCI/abp)
-- Commits : 9 (2019-2023)
-- Dernier commit : *2023-10-26 - Migration Facturation ABP 7.4* (.NET 7, Angular 16, CRUD complet toutes applications, DetailFactureAppService, refonte console/WPF/MVC/SPA).
-- Points clés : plateforme ABP 7.4 (Domain/Contracts/Application/EF/HttpApi/Web), API REST + MVC + SPA Angular 16, démonstrateurs console .NET 7 et WPF, stockage Blob SQL, localisation fr/en/ar.
+- Commits : 10 (2019-2024)
+- Dernier commit : *2024-09-16 - Migration Facturation ABP 8.3* (.NET 8, Angular 17, tableau de bord analytique partagé, console & WPF modernisés).
+- Points clés : plateforme ABP 8.3 (Domain/Contracts/Application/EF/HttpApi/Web), API REST + MVC + SPA Angular 17, démonstrateurs console .NET 8 et WPF avec analytics, stockage Blob SQL, localisation fr/en/ar.
 - Historique récent :
+  - 2024-09-16 | ABP 8.3 (.NET 8, Angular 17, dashboard analytique partagé, console & WPF revisités)
   - 2023-10-26 | ABP 7.4 (.NET 7, Angular 16, CRUD multi-app, DetailFacture service)
   - 2022-10-16 | ABP 6.0 (.NET 6, Angular 14, console + WPF enrichies)
   - 2022-06-15 | ABP 5.3 (.NET 6, Angular 13, clients console + WPF, renommage Facture/DetailFacture)

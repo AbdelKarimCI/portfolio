@@ -4,10 +4,11 @@
 
 ## abp
 - الرابط: [abp](https://github.com/AbdelKarimCI/abp)
-- عدد الالتزامات: 9 (2019-2023)
-- آخر التزام: *2023-10-26 - ترقية الفوترة إلى ABP 7.4* (.NET 7، Angular 16، عمليات CRUD كاملة عبر API/MVC/SPA/وحدة التحكم/سطح المكتب، خدمة DetailFacture، واجهات محدثة).
-- أبرز المزايا: حزمة ABP 7.4 المعيارية (Domain/Contracts/Application/EF/HttpApi/Web)، واجهات REST API + MVC + Angular 16 SPA، سيناريو وحدة تحكم .NET 7 ولوحة معلومات WPF، تخزين ملفات Blob على SQL، دعم لغات fr/en/ar.
-- التاريخ الحديث:
+- عدد الالتزامات: 10 (2019-2024)
+- أحدث التزام: *2024-09-16 - ترحيل حل الفوترة ABP 8.3* (.NET 8، Angular 17، لوحة معلومات تحليلية مشتركة، واجهات وحدة التحكم وWPF محدّثة).
+- أبرز النقاط: منصة ABP 8.3 (Domain/Contracts/Application/EF/HttpApi/Web)، واجهة REST + MVC + تطبيق Angular 17 SPA، عروض توضيحية بوحدة تحكم .NET 8 وWPF مع تحليلات، تخزين SQL Blob، دعم لغوي fr/en/ar.
+- السجل الأخير:
+  - 2024-09-16 | ABP 8.3 (.NET 8، Angular 17، لوحة معلومات تحليلية مشتركة، وحدة تحكم وWPF محدّثتان)
   - 2023-10-26 | ABP 7.4 (.NET 7، Angular 16، CRUD كامل متعدد التطبيقات، خدمة Detail)
   - 2023-10-10 | ترقية إلى ABP 8.4.0، .NET 7، لوحة موحدة عبر MVC/Angular/واجهة سطر الأوامر/WPF
   - 2022-10-16 | ABP 6.0 (.NET 6، Angular 14، تحسين وحدة التحكم وWPF)
