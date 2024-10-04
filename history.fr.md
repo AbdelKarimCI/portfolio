@@ -394,9 +394,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## swift
 - Lien : [swift](https://github.com/AbdelKarimCI/swift)
-- Commits : 15 (2015-2024)
-- Dernier commit : *2024-03-19 - Suite de facturation Swift 5.10* (FactureTotals & resume, CLI `factures totals --tva`, API `GET /api/factures/:numero/totals`, desktop slider TVA, worker `--tva`, tests renforces).
-- Historique recent : 2024-03-19 | 2023-09-22 | 2023-01-11 | 2022-03-15 | 2021-10-04 | 2021-05-05 | 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27.
+- Commits : 16 (2015-2024)
+- Dernier commit : *2024-10-04 - Suite de facturation Swift 6.0* (recherche `clients/produits`, CLI `factures for-client` & `reports stream`, API `GET /api/reports/stream`, dashboard SwiftUI + Charts, worker `--stream-metrics`, tests swift-testing).
+- Historique recent : 2024-10-04 | 2024-03-19 | 2023-09-22 | 2023-01-11 | 2022-03-15 | 2021-10-04 | 2021-05-05 | 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27.
+  - 2024-10-04 | Suite de facturation Swift 6.0 (typed `throws(BillingError)`, recherche `searchClients`/`searchProduits`, `metricsStream`, CLI `reports stream`, desktop SwiftUI + Charts, worker `--stream-metrics`)
   - 2024-03-19 | Suite de facturation Swift 5.10 (FactureTotals, CLI `factures totals --tva`, API totals, desktop slider TVA, worker `--tva`, tests invalid detail)
   - 2023-09-22 | Suite de facturation Swift 5.9 (CLI `clients details`, `produits details`, `factures show`, API Vapor 4.74 `AsyncStream.makeStream`, desktop Observation, worker `withThrowingDiscardingTaskGroup`)
   - 2023-01-11 | Suite de facturation Swift 5.8 (CLI `factures details list`, API Vapor 4.65 GET /api/factures/:numero/details, feuille SwiftUI detail, worker `ContinuousClock.sleep`)
