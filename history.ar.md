@@ -227,15 +227,15 @@
 
 ## ios
 - الرابط: [ios](https://github.com/AbdelKarimCI/ios)
-- عدد الالتزامات: 3 (2020-2023)
-- آخر تحديث: *2023-09-28 - مجموعة iOS 17 / Swift 5.9* (Observation، CRUD كامل، تحسين خدمة HTTP، إصلاح نسخة سطح المكتب).
-- النقاط البارزة: ترقية إلى iOS 17 (Observation، نص ASCII)، استكمال عمليات CRUD لـ CLI/REST/Web، نماذج HTML، تحسين نسخة macOS، تحديث وثائق متعددة اللغات.
-- أحدث الأحداث:
- - 2023-09-28 | ترقية iOS 17 (Observation، CRUD لـ CLI/API/Web، توجيه جديد)
- - 2022-10-04 | ترقية iOS 16 (FacturationKit، CLI، واجهة SwiftNIO API، واجهة ويب HTML، نسخة macOS)
- - 2020-09-19 | الإصدار الأول من SwiftUI 2 (AppStorage، SceneStorage، LazyVGrid، ColorPicker، Combine)
+- عدد الالتزامات: 4 (2020-2024)
+- احدث التحديثات: *2024-10-05 - حزمة iOS 18 / Swift 6 متعددة التطبيقات* (BillingEvent AsyncStream، تطبيقات watchOS/tvOS/visionOS، WidgetKit، AppIntents، امر CLI `watch`).
+- ابرز الميزات: ترقية iOS 18 / Swift 6 مع تزامن صارم، تدفق الاحداث `BillingEvent` عبر AsyncStream وتحديث BillingStore التفاعلي، امر CLI `watch`، وتطبيقات watchOS/tvOS/visionOS مع WidgetKit و AppIntents.
+- السجل الحديث:
+  - 2024-10-05 | ترقية iOS 18 (BillingEvent AsyncStream، watchOS/tvOS/visionOS، WidgetKit، AppIntents، CLI `watch`)
+  - 2023-09-28 | ترقية iOS 17 (Observation، CRUD في CLI/API/Web، تحسين HTTP)
+  - 2022-10-04 | ترقية iOS 16 (FacturationKit، CLI، SwiftNIO API، موقع HTML، تطبيق macOS)
+  - 2020-09-19 | اطلاق SwiftUI 2 (AppStorage، SceneStorage، LazyVGrid، ColorPicker، Combine)
 - الوثائق: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme)
-
 ## java
 - الرابط: [java](https://github.com/AbdelKarimCI/java)
 - عدد الالتزامات: 10 (2014-2024)

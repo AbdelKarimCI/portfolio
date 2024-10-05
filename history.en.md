@@ -218,13 +218,14 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## ios
 - Link: [ios](https://github.com/AbdelKarimCI/ios)
-- Commits: 3 (2020-2023)
-- Latest commit: *2023-09-28 - iOS 17 multi-app suite / Swift 5.9* (Observation store, full CRUD, enriched HTTP stack, desktop fix).
-- Highlights: iOS 17 migration (Observation, ASCII cleanup), CLI/REST/Web CRUD coverage, HTML forms, improved macOS desktop, refreshed multilingual docs.
+- Commits: 4 (2020-2024)
+- Latest commit: *2024-10-05 - iOS 18 multi-app suite / Swift 6* (BillingEvent AsyncStream, watchOS/tvOS/visionOS apps, WidgetKit, AppIntents, CLI `watch`).
+- Highlights: iOS 18 / Swift 6 upgrade (strict concurrency), new `BillingEvent` AsyncStream bus + reactive store, CLI `watch` streaming, new watchOS/tvOS/visionOS experiences with WidgetKit and AppIntents.
 - Recent history:
- - 2023-09-28 | iOS 17 upgrade (Observation store, CLI/API/Web CRUD, HTTP routing)
- - 2022-10-04 | iOS 16 migration (FacturationKit, CLI, SwiftNIO API, HTML web, macOS desktop)
- - 2020-09-19 | SwiftUI 2 launch (AppStorage, SceneStorage, LazyVGrid, ColorPicker, Combine)
+  - 2024-10-05 | iOS 18 upgrade (BillingEvent AsyncStream, watchOS/tvOS/visionOS, WidgetKit, AppIntents, CLI `watch`)
+  - 2023-09-28 | iOS 17 upgrade (Observation store, CLI/API/Web CRUD, HTTP routing)
+  - 2022-10-04 | iOS 16 migration (FacturationKit, CLI, SwiftNIO API, HTML web, macOS desktop)
+  - 2020-09-19 | SwiftUI 2 launch (AppStorage, SceneStorage, LazyVGrid, ColorPicker, Combine)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme)
 
 ## java

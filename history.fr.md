@@ -226,13 +226,14 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## ios
 - Lien : [ios](https://github.com/AbdelKarimCI/ios)
-- Commits : 3 (2020-2023)
-- Dernier commit : *2023-09-28 - Suite multi-applications iOS 17 / Swift 5.9* (Observation, CRUD complet CLI/API/Web, serveur HTTP enrichi, desktop macOS corrige).
-- Points cles : passage complet iOS 17 (Observation, ASCII), CLI & API REST CRUD clients/produits/factures/lignes, serveur HTML avec formulaires, desktop SwiftUI macOS corrige, documentation FR/EN/AR mise a jour.
+- Commits : 4 (2020-2024)
+- Dernier commit : *2024-10-05 - Suite multi-applications iOS 18 / Swift 6* (BillingEvent AsyncStream, watchOS/tvOS/visionOS, WidgetKit, AppIntents, CLI `watch`).
+- Points cles : migration iOS 18 / Swift 6 (strict concurrency), bus d'evenements `BillingEvent` + store reactif, nouvelle commande CLI `watch`, ajouts watchOS/tvOS/visionOS + widget WidgetKit + AppIntents Raccourcis.
 - Historique recent :
- - 2023-09-28 | Migration iOS 17 (Observation, CLI/API/Web CRUD complet)
- - 2022-10-04 | Migration iOS 16 (FacturationKit, CLI, API SwiftNIO, Web HTML, desktop macOS)
- - 2020-09-19 | Initialisation SwiftUI 2 (AppStorage, SceneStorage, LazyVGrid, ColorPicker, Combine)
+  - 2024-10-05 | Migration iOS 18 (BillingEvent AsyncStream, watchOS/tvOS/visionOS, widget, AppIntents, CLI `watch`)
+  - 2023-09-28 | Migration iOS 17 (Observation, CLI/API/Web CRUD complet)
+  - 2022-10-04 | Migration iOS 16 (FacturationKit, CLI, API SwiftNIO, Web HTML, desktop macOS)
+  - 2020-09-19 | Initialisation SwiftUI 2 (AppStorage, SceneStorage, LazyVGrid, ColorPicker, Combine)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme)
 
 ## java
