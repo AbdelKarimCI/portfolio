@@ -238,9 +238,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## java
 - Lien : [java](https://github.com/AbdelKarimCI/java)
-- Commits : 10 (2014-2024)
-- Dernier commit : *2024-05-13 - Passage a Java 22 preview* (StructuredTaskScope, String Templates, dashboards `SequencedCollection`, REST Jersey 3.1.6/Jetty 12, SOAP `getDernieresFactures`). 
+- Commits : 11 (2014-2024)
+- Dernier commit : *2024-10-16 - Passage a Java 23 preview* (ServiceContext ScopedValue, tendances/cumul via Stream Gatherers, Jersey 3.1.10/Jetty 12, SOAP JAX-WS 4.0.3).
 - Historique recent :
+  - 2024-10-16 | Passage a Java 23 (ScopedValue, Gatherers, tendances/cumul, REST/SOAP ajoutes)
   - 2024-05-13 | Passage a Java 22 (structured concurrency, String Templates, Jetty 12, SOAP `getDernieresFactures`)
   - 2023-10-02 | Passage a Java 21 (records immuables, Loom, dashboards Swing/JavaFX, Jakarta Servlet 6, Jersey 3.1/Jetty 11)
   - 2021-09-20 | Passage a Java 17 (CRUD complet, JavaFX TabPane, MVC/WebForms CRUD, Jersey 2.35, Jetty 9.4.43)

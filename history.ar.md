@@ -238,16 +238,17 @@
 - الوثائق: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme)
 ## java
 - الرابط: [java](https://github.com/AbdelKarimCI/java)
-- عدد الالتزامات: 10 (2014-2024)
-- آخر التزام: *2024-05-13 - الانتقال إلى Java 22 preview* (StructuredTaskScope، قوالب السلاسل، لوحات  `SequencedCollection`، REST Jersey 3.1.6/Jetty 12، SOAP `getDernieresFactures`). 
-- التاريخ الحديث:
-  - 2024-05-13 | الانتقال إلى Java 22 (structured concurrency، قوالب السلاسل، Jetty 12، SOAP  `getDernieresFactures`) 
+- عدد الالتزامات: 11 (2014-2024)
+- آخر التزام: *2024-10-16 - الترقية إلى Java 23 (معاينة)* (خدمة ServiceContext بـ ScopedValue، اتجاهات/مجاميع الإيرادات عبر Stream Gatherers، Jersey 3.1.10/Jetty 12، SOAP JAX-WS 4.0.3).
+- السجل الحديث:
+  - 2024-10-16 | الترقية إلى Java 23 (ScopedValue، Gatherers، اتجاهات ومجاميع الإيرادات، تحسينات REST/SOAP)
+  - 2024-05-13 | الترقية إلى Java 22 (structured concurrency، String Templates، Jetty 12، عملية SOAP `getDernieresFactures`)
   - 2023-10-02 | الترقية إلى Java 21 (سجلات غير قابلة للتغيير، Loom، لوحات Swing/JavaFX، Jakarta Servlet 6، Jersey 3.1/Jetty 11)
-  - 2021-09-20 | الانتقال إلى Java 17 (CRUD كامل، JavaFX TabPane، MVC/WebForms CRUD، Jersey 2.35، Jetty 9.4.43)
-  - 2021-03-16 | الترقية إلى Java 16 (تعابير switch النهائية، text blocks، سجلات، واجهات مختومة (معاينة))
-  - 2020-09-16 | الترقية إلى Java 15 (تعابير switch النهائية، text blocks، سجلات (معاينة)، واجهات مختومة)
-  - 2020-03-24 | الترقية إلى Java 14 (تعابير switch النهائية، text blocks (معاينة)، سجلات، مطابقة أنماط)
-  - 2019-09-20 | الترقية إلى Java 13 (تعابير switch التجريبية، text blocks)
+  - 2021-09-20 | الترقية إلى Java 17 (CRUD كامل، JavaFX TabPane، MVC/WebForms CRUD، Jersey 2.35، Jetty 9.4.43)
+  - 2021-03-16 | الترقية إلى Java 16 (تعابير switch نهائية، text blocks، السجلات، sealed interface معاينة)
+  - 2020-09-16 | الترقية إلى Java 15 (تعابير switch نهائية، text blocks، سجلات معاينة، sealed interface)
+  - 2020-03-24 | الترقية إلى Java 14 (تعابير switch نهائية، text blocks معاينة، سجلات، pattern matching)
+  - 2019-09-20 | الترقية إلى Java 13 (تعابير switch معاينة، text blocks)
   - 2019-03-26 | الترقية إلى Java 12 (var في lambda، Collectors.toUnmodifiableList)
   - 2018-10-18 | الترقية إلى Java 11 (var، List.copyOf)
   - 2018-04-30 | الترقية إلى Java 10 (var، List.copyOf)

@@ -230,16 +230,17 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## java
 - Link: [java](https://github.com/AbdelKarimCI/java)
-- Commits: 10 (2014-2024)
-- Last commit: *2024-05-13 - Java 22 upgrade (preview)* (StructuredTaskScope, String Templates, `SequencedCollection` dashboards, REST Jersey 3.1.6/Jetty 12, SOAP `getDernieresFactures`). 
+- Commits: 11 (2014-2024)
+- Latest commit: *2024-10-16 - Upgrade to Java 23 preview* (ScopedValue ServiceContext, revenue trends/cumulative via Stream Gatherers, Jersey 3.1.10/Jetty 12, SOAP JAX-WS 4.0.3).
 - Recent history:
-  - 2024-05-13 | Java 22 upgrade (structured concurrency, String Templates, Jetty 12, SOAP `getDernieresFactures`)
-  - 2023-10-02 | Java 21 upgrade (immutable records, Loom, dashboards, Jakarta Servlet 6, Jersey 3.1/Jetty 11)
-  - 2021-09-20 | Java 17 upgrade (full CRUD, JavaFX TabPane, MVC/WebForms CRUD, Jersey 2.35, Jetty 9.4.43)
-  - 2021-03-16 | Java 16 upgrade (switch expressions, text blocks, records, sealed interface preview)
-  - 2020-09-16 | Java 15 upgrade (switch expressions, text blocks, records preview, sealed interface)
-  - 2020-03-24 | Java 14 upgrade (switch expressions, text blocks preview, records, pattern matching)
-  - 2019-09-20 | Java 13 upgrade (switch expressions preview, text blocks)
+  - 2024-10-16 | Upgrade to Java 23 (ScopedValue, Gatherers, trends/cumulative KPIs, REST/SOAP updates)
+  - 2024-05-13 | Upgrade to Java 22 (structured concurrency, String Templates, Jetty 12, SOAP `getDernieresFactures`)
+  - 2023-10-02 | Upgrade to Java 21 (immutable records, Loom, Swing/JavaFX dashboards, Jakarta Servlet 6, Jersey 3.1/Jetty 11)
+  - 2021-09-20 | Upgrade to Java 17 (full CRUD, JavaFX TabPane, MVC/WebForms CRUD, Jersey 2.35, Jetty 9.4.43)
+  - 2021-03-16 | Upgrade to Java 16 (final switch expressions, text blocks, records, sealed interface preview)
+  - 2020-09-16 | Upgrade to Java 15 (final switch expressions, text blocks, record preview, sealed interface)
+  - 2020-03-24 | Upgrade to Java 14 (final switch expressions, text blocks preview, records, pattern matching)
+  - 2019-09-20 | Upgrade to Java 13 (switch expression preview, text blocks)
   - 2019-03-26 | Java 12 upgrade (var in lambdas, Collectors.toUnmodifiableList)
   - 2018-10-18 | Java 11 upgrade (var, List.copyOf)
   - 2018-04-30 | Java 10 upgrade (var, List.copyOf)
