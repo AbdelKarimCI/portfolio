@@ -1,4 +1,4 @@
-# Repository Index
+﻿# Repository Index
 
 This portfolio lists every active repository and highlights recent activity.
 
@@ -135,10 +135,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## clean architecture
 - Link : [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
-- Commits: 9 (2018-2023)
-- Last commit: *2023-09-18 - Ardalis Clean Architecture .NET 7* (template v8, FastEndpoints, CleanArchitecture.UseCases project, EF Core 7/SQLite seed, MVC/Console/WPF wired to the use cases, synchronized documentation/portfolio).
-- Key points: MediatR ports/DTOs (`CleanArchitecture.UseCases`), SharedKernel via NuGet, EF Core 7 infrastructure (SQLite by default, shared seeds), FastEndpoints API, MVC/Console/WPF front ends firmly tied to the use cases, centralized package management (Directory.Build/Packages).
+- Commits: 10 (2018-2024)
+- Last commit: *2024-10-21 - Ardalis Clean Architecture .NET 8* (template v9.3.0 migration, FastEndpoints invoice-line routes, domain events with MailKit/Logging email, unified infrastructure and documentation refresh).
+- Key points: MediatR use cases (CleanArchitecture.UseCases) extended with the FactureLignes module, Ardalis.SharedKernel domain events (MailKit or logging sender), EF Core 8 infrastructure centralized via AddInfrastructure (Email options, Serilog, SMTP/logging), FastEndpoints API plus MVC/Console/WPF clients covering line-level CRUD, centralized package governance (Directory.Build/Packages).
 - Recent history:
+  - 2024-10-21 | Ardalis Clean Architecture .NET 8 (template v9.3.0, FastEndpoints /api/factures/{id}/lignes, domain events + MailKit/Logging email, unified infrastructure, docs/portfolio refresh)
   - 2023-09-18 | Ardalis Clean Architecture .NET 7 (template v8, FastEndpoints, use cases, EF Core 7 SQLite seed, central package management)
   - 2022-09-12 | Ardalis Clean Architecture on .NET 6 (minimal hosting, `/api/dashboard`, refreshed console/WPF, documentation updates)
   - 2021-11-25 | Ardalis Clean Architecture on .NET 5 (AddBillingInfrastructure, EF Core 5 storage, Serilog, REST/MVC/Console/WPF frontends, `FacturationSeed`)

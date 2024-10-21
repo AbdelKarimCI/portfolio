@@ -1,4 +1,4 @@
-# فهرس المستودعات
+﻿# فهرس المستودعات
 
 يعرض هذا الملف جميع المستودعات النشطة (بها التزام واحد على الأقل) ويسلط الضوء على أحدث التغييرات.
 
@@ -144,10 +144,11 @@
 
 ## clean architecture
 - الرابط: [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
-- عدد الالتزامات: 9 (2018-2023)
-- آخر التزام: *2023-09-18 - Ardalis Clean Architecture لـ .NET 7* (القالب v8، FastEndpoints، مشروع CleanArchitecture.UseCases، EF Core 7 مع بذور SQLite، تطبيقات MVC/Console/WPF متصلة بحالات الاستخدام، توثيق ومحفظة متزامنان).
-- النقاط الرئيسية: منافذ/كائنات نقل بيانات MediatR (`CleanArchitecture.UseCases`)، SharedKernel عبر NuGet، بنية EF Core 7 (SQLite افتراضياً، بذور مشتركة)، واجهة FastEndpoints API، واجهات MVC/Console/WPF مرتبطة جيداً بحالات الاستخدام، إدارة مركزية للحزم (Directory.Build/Packages).
+- عدد الالتزامات: 10 (2018-2024)
+- آخر تحديث: *2024-10-21 - Ardalis Clean Architecture .NET 8* (ترقية النموذج إلى v9.3.0 مع مسارات FastEndpoints لتفاصيل الفواتير، وأحداث نطاق تربط MailKit أو التسجيل، وتحديث للبنية التحتية والوثائق).
+- النقاط البارزة: حالات استخدام MediatR (CleanArchitecture.UseCases) الموسعة بوحدة FactureLignes، أحداث نطاق عبر Ardalis.SharedKernel (مرسل بريد MailKit أو مرسل سجلات)، بنية EF Core 8 موحدة عبر AddInfrastructure (خيارات البريد، Serilog، SMTP/logging)، واستعمال FastEndpoints مع تطبيقات MVC/Console/WPF لتغطية CRUD التفصيلي، إلى جانب إدارة مركزية للحزم (Directory.Build/Packages).
 - السجل الحديث:
+  - 2024-10-21 | Ardalis Clean Architecture .NET 8 (نموذج v9.3.0، مسارات /api/factures/{id}/lignes، أحداث نطاق + MailKit/Logging، بنية موحدة، تحديث الوثائق والملف التعريفي)
   - 2023-09-18 | Ardalis Clean Architecture لـ .NET 7 (القالب v8، FastEndpoints، حالات الاستخدام، EF Core 7 مع بذور SQLite، إدارة حزم مركزية)
   - 2022-09-12 | Ardalis Clean Architecture .NET 6 (استضافة minimal، /api/dashboard, تحسينات وحدة التحكم/WPF، تحديث الوثائق)
   - 2021-11-25 | Ardalis Clean Architecture .NET 5 (AddBillingInfrastructure، EF Core 5، Serilog، واجهات REST/MVC/Console/WPF، seed FacturationSeed)
