@@ -1,4 +1,4 @@
-﻿# Index des depots
+# Index des depots
 
 Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant leur historique recent.
 
@@ -334,10 +334,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## python
 - Lien : [python](https://github.com/AbdelKarimCI/python)
-- Commits : 4 (2021-2023)
-- Dernier commit : *2023-10-04 - Suite multi-applications Python 3.12* (PEP 695, Typer 0.9, FastAPI 0.103, Flask 2.3, analytics desktop).
-- Points clés : domaine analytique (revenus produits, totaux par devise, PEP 695), recherche Typer 0.9, API FastAPI 0.103/Pydantic 2, page web Analyses, onglet Analytics Tkinter.
+- Commits : 5 (2021-2024)
+- Dernier commit : *2024-10-31 - Suite multi-applications Python 3.13* (BillingSnapshot, Typer 0.12, FastAPI 0.115, Flask 3.0, analytics snapshot).
+- Points cles : BillingSnapshot (snapshots typing.ReadOnly/TypeIs), commande Typer analytics snapshot, API FastAPI 0.115 lifecycle, tableau Flask 3.0 base sur le snapshot, onglet Tkinter mis a jour.
 - Historique recent :
+  - 2024-10-31 | Migration Python 3.13, BillingSnapshot et endpoint snapshot (Typer 0.12, FastAPI 0.115, Flask 3.0, Tkinter).
   - 2023-10-04 | Migration Python 3.12 + analytics (PEP 695, Pydantic 2, recherche Typer, page Analyses Flask, onglet Analytics Tkinter)
   - 2022-10-25 | Migration Python 3.11 + nouvelles UX (enum devises, edition facture/ligne, commandes Typer)
   - 2021-10-21 | Passage a Python 3.10 avec couverture CRUD complete et UI modernisee

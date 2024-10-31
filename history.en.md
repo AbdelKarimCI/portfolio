@@ -1,4 +1,4 @@
-﻿# Repository Index
+# Repository Index
 
 This portfolio lists every active repository and highlights recent activity.
 
@@ -328,10 +328,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## python
 - Link: [python](https://github.com/AbdelKarimCI/python)
-- Commits: 4 (2021-2023)
-- Last commit: *2023-10-04 - Python 3.12 multi-application refresh* (PEP 695, Typer 0.9, FastAPI 0.103, Flask 2.3, desktop analytics).
-- Highlights: analytics-ready shared domain (PEP 695 generics, revenue and currency totals), Typer 0.9 search/analytics commands, FastAPI 0.103/Pydantic 2 endpoints, Flask analytics page, Tkinter analytics tab.
+- Commits: 5 (2021-2024)
+- Last commit: *2024-10-31 - Python 3.13 multi-application refresh* (BillingSnapshot, Typer 0.12, FastAPI 0.115, Flask 3.0, snapshot analytics).
+- Highlights: BillingSnapshot snapshots (typing.ReadOnly/TypeIs), Typer 0.12 analytics snapshot command, FastAPI 0.115 lifespan/dependency injection, Flask 3.0 snapshot dashboard, refreshed Tkinter analytics tab.
 - Recent history:
+  - 2024-10-31 | Python 3.13 migration with BillingSnapshot, analytics snapshot endpoints (Typer 0.12, FastAPI 0.115, Flask 3.0, Tkinter).
   - 2023-10-04 | Python 3.12 migration with analytics (PEP 695, Pydantic 2, Typer search, Flask analytics dashboard, Tkinter analytics tab)
   - 2022-10-25 | Python 3.11 migration with currency enum, Typer updates and new UI dialogs
   - 2021-10-21 | Python 3.10 upgrade with complete CRUD coverage across all front-ends

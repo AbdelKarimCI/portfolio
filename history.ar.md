@@ -1,4 +1,4 @@
-﻿# فهرس المستودعات
+# فهرس المستودعات
 
 يعرض هذا الملف جميع المستودعات النشطة (بها التزام واحد على الأقل) ويسلط الضوء على أحدث التغييرات.
 
@@ -335,14 +335,15 @@
 
 ## python
 - الرابط: [python](https://github.com/AbdelKarimCI/python)
-- عدد الالتزامات: 4 (2021-2023)
-- آخر تحديث: *2023-10-04 - بايثون 3.12 متعددة الواجهات* (PEP 695، Typer 0.9، FastAPI 0.103، Flask 2.3، تحليلات سطح المكتب).
-- أبرز النقاط: نطاق تحليلي مشترك (generics PEP 695، إجماليات العملات، أرباح المنتجات)، أوامر Typer 0.9 للبحث/analytics، واجهات FastAPI 0.103/Pydantic 2، صفحة ويب Analyses، تبويب Analytics في Tkinter.
-- السجل الحديث:
-  - 2023-10-04 | ترقية Python 3.12 مع التحليلات (PEP 695، Pydantic 2، أوامر Typer للبحث، صفحة Flask Analyses، تبويب Tkinter Analytics)
-  - 2022-10-25 | ترقية بايثون 3.11 مع تعداد العملات وحوارات التحرير و أوامر Typer الجديدة
-  - 2021-10-21 | ترقية Python 3.10 مع تغطية CRUD كاملة لكل الواجهات
-  - 2021-07-28 | الإصدار الأول متعدد الواجهات (سطر أوامر Typer، واجهة FastAPI، تطبيق ويب Flask، سطح مكتب Tkinter)
+- عدد الالتزامات: 5 (2021-2024)
+- آخر تحديث: *2024-10-31 - ترقية Python 3.13 متعددة الواجهات* (BillingSnapshot، Typer 0.12، FastAPI 0.115، Flask 3.0، تحليلات snapshot).
+- أبرز النقاط: BillingSnapshot (typing.ReadOnly/TypeIs)، أمر Typer analytics snapshot، دورة حياة FastAPI 0.115، لوحة Flask 3.0 المعتمدة على snapshot، تبويب Tkinter المحدّث.
+- السجل الأخير:
+  - 2024-10-31 | ترقية Python 3.13 مع BillingSnapshot ومسارات snapshot (Typer 0.12، FastAPI 0.115، Flask 3.0، Tkinter).
+  - 2023-10-04 | ترقية Python 3.12 مع التحليلات (PEP 695، Pydantic 2، أوامر Typer، لوحة Flask Analyses، تبويب Tkinter Analytics).
+  - 2022-10-25 | ترقية Python 3.11 مع تعداد العملات، حوارات التعديل، تحديث أوامر Typer.
+  - 2021-10-21 | ترقية Python 3.10 مع تغطية CRUD كاملة عبر الواجهات.
+  - 2021-07-28 | الإطلاق الأول متعدد الواجهات (Typer console، FastAPI API، Flask web، Tkinter desktop).
 - المستندات / API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/python#readme)
 
 ## r
