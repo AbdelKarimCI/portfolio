@@ -1,4 +1,4 @@
-# Repository Index
+﻿# Repository Index
 
 This portfolio lists every active repository and highlights recent activity.
 
@@ -297,9 +297,10 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## nodejs
 - Link: [nodejs](https://github.com/AbdelKarimCI/nodejs)
-- Scope: Node.js 22 billing suite (TypeScript 5.4, Express 4.19, React 18/Vite 5, Commander 11 CLI with analytics, Electron 30 desktop).
-- Highlights: shared `@billing/domain` package (Zod 3.22, `crypto.randomUUID`, `buildAnalyticsSummary`), `/analytics/summary` endpoint, analytics-focused React/Vite dashboard, `billing` CLI (`reports` command), Electron bridge `domain:analytics:summary`.
+- Scope: Node.js 23 billing suite (TypeScript 5.6, Express 4.19, React 18/Vite 5.4, Commander 11 CLI with audit/watch commands, Electron 32 desktop).
+- Key points: audit log + event bus (`listAuditLog`, `subscribe`), REST endpoints for search/audit/SSE, React tabs **Audit** and **Real-time Events**, CLI audit/watch commands streaming live, Electron bridge covering search/audit/events, refreshed documentation.
 - Recent history:
+  - 2024-11-19 | Node.js 23 upgrade (unified audit, SSE, CLI watch, Electron search/audit/events bridge)
   - 2024-05-21 | Node.js 22 migration with real-time analytics, Vite 5, Electron 30
   - 2024-05-03 | Upgraded to Node.js 20, TypeScript 5, React 18/Vite 4, full CRUD (clients/products/invoices/lines), CLI and IPC desktop updates
   - 2021-07-25 | Multi-application release (TypeScript domain, Express API, React/Vite UI, Commander CLI, Electron client)
@@ -425,4 +426,3 @@ This portfolio lists every active repository and highlights recent activity.
   - 2016-11-15 | Migration to Vue 2
   - 2015-12-03 | Vue.js app for WebApiApp
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-

@@ -303,9 +303,10 @@
 
 ## nodejs
 - الرابط: [nodejs](https://github.com/AbdelKarimCI/nodejs)
-- النطاق: جناح فوترة Node.js 22 (TypeScript 5.4، Express 4.19، React 18/Vite 5، سطر أوامر Commander 11 مع تحليلات، تطبيق سطح مكتب Electron 30).
-- أبرز النقاط: الحزمة المشتركة `@billing/domain` (Zod 3.22، `crypto.randomUUID`، خدمة `buildAnalyticsSummary`)، مسار `/analytics/summary`، لوحة React/Vite التحليلية، أمر CLI `billing reports`، جسر Electron `domain:analytics:summary`.
-- التاريخ الحديث:
+- نطاق التغطية: حزمة فوترة Node.js 23 (TypeScript 5.6، Express 4.19، React 18/Vite 5.4، واجهة CLI Commander 11 بأوامر audit/watch، تطبيق سطح مكتب Electron 32).
+- أبرز النقاط: سجل تدقيق + حافلة أحداث ( `listAuditLog`, `subscribe`)، نقاط نهاية REST للبحث/التدقيق/SSE، علامات تبويب React **Audit** و**الأحداث المباشرة**، أوامر CLI audit/watch تبث مباشرة، جسر Electron يغطي البحث/التدقيق/الأحداث، وثائق محدّثة. 
+- السجل الأخير:
+  - 2024-11-19 | ترقية Node.js 23 (تدقيق موحّد، SSE، CLI watch، جسر Electron للبحث/التدقيق/الأحداث)
   - 2024-05-21 | ترقية Node.js 22 مع تحليلات فورية، Vite 5، Electron 30
   - 2024-05-03 | الترقية إلى Node.js 20 وTypeScript 5 وReact 18/Vite 4، تنفيذ CRUD كامل (العملاء/المنتجات/الفواتير/الأسطر)، تحديثات CLI وسطح المكتب عبر IPC
   - 2021-07-25 | إطلاق متعدد التطبيقات (طبقة نطاق TypeScript، واجهة Express، واجهة React/Vite، سطر أوامر Commander، عميل Electron)

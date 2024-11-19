@@ -1,4 +1,4 @@
-﻿# Index des depots
+# Index des depots
 
 Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant leur historique recent.
 
@@ -305,11 +305,13 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## nodejs
 - Lien : [nodejs](https://github.com/AbdelKarimCI/nodejs)
-- Périmètre : suite Node.js 22 (TypeScript 5.4, Express 4.19, React 18/Vite 5, CLI Commander 11 avec analytics, Electron 30).
-- Points clés : package partagé `@billing/domain` (Zod 3.22, `crypto.randomUUID`, service `buildAnalyticsSummary`), API `/analytics/summary`, UI React/Vite tableau de bord analytics, CLI `billing` (commande `reports`), client Electron `domain:analytics:summary`.
+- Périmètre : suite Node.js 23 (TypeScript 5.6, Express 4.19, React 18/Vite 5.4, CLI Commander 11 avec commandes audit/watch, bureau Electron 32).
+- Points clés : journal d'audit + bus d'événements (`listAuditLog`, `subscribe`), endpoints REST de recherche/d'audit/SSE, onglets React **Audit** et **Événements temps réel**, commandes CLI audit/watch diffusant en direct, pont Electron recherche/audit/événements, documentation actualisée.
 - Historique récent :
+  - 2024-11-19 | Mise à niveau Node.js 23 (audit unifié, SSE, CLI watch, pont Electron recherche/audit/événements)
   - 2024-05-21 | Migration Node.js 22, analytics temps réel, Vite 5, Electron 30
-  - 2021-07-25 | Publication multi-applications (domaine TypeScript, API Express, UI React/Vite, CLI Commander, client Electron).
+  - 2024-05-03 | Migration Node.js 20, TypeScript 5, React 18/Vite 4, CRUD complet (clients/produits/factures/lignes), mises à jour CLI et IPC desktop
+  - 2021-07-25 | Publication multi-applications (domaine TypeScript, API Express, UI React/Vite, CLI Commander, client Electron)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/nodejs#readme)
 ## objective-c
 - Lien : [objective-c](https://github.com/AbdelKarimCI/objective-c)
