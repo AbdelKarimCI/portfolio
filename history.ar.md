@@ -293,13 +293,18 @@
   - 2022-11-08 | ترقية .NET 7 مع تطبيقات API/Blazor/console/WPF ومستودع مشترك.
   - 2022-06-02 | إطلاق MAUI 6 (CRUD كامل، بيانات SQLite، لوحة معلومات).
 - التوثيق / API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/maui#readme) 
+
 ## nextjs
 - الرابط: [nextjs](https://github.com/AbdelKarimCI/nextjs)
-- النطاق: منصة Next.js 14 (app router مع route handlers، React 18، TypeScript 5.2) تغطي الويب، واجهة REST، الـ CLI، وسطح المكتب Electron 25 لمسارات العميل/المنتج/الفاتورة/تفاصيل الفاتورة.
-- أهم النقاط: server actions موحدة ( `app/actions/billing.ts`)، route handlers `app/api/*`، لوحة تحكم ببث مباشر، تحديث CLI و Electron 25، وسكربت العرض `npm run demo`. 
-- أحدث المستجدات:
-  - 2022-11-07 | ترقية Next.js 13 (React 18، TypeScript 4.8)، صفحات app directory، مسارات `/api/details`، CLI موسع، Electron 21.
-  - 2021-07-21 | إنشاء الواجهة والـ API والبيانات التجريبية مع إضافة الـCLI وغلاف Electron.
+- عدد الالتزامات: 4 (2021-2024)
+- آخر تحديث: *2024-11-21 - منصة Next.js 15 متعددة القنوات* (Next.js 15.0.4، React 19.2، TypeScript 5.9، cache tags، `/api/reports`، CLI `reports summary`، Electron 29).
+- أبرز المزايا: منصة Next.js 15 (React 19 `use()` على الخادم، cache tags عبر `unstable_cache`، صفحة `/insights`، مسار `GET /api/reports`، أمر CLI `reports summary`، سيناريو demo، وتطبيق سطح المكتب Electron 29).
+- السجل الحديث:
+  - 2024-11-21 | منصة Next.js 15 متعددة القنوات (cache tags، `/insights`، `/api/reports`، تقارير CLI، Electron 29)
+  - 2023-11-02 | منصة Next.js 14 (app router + route handlers، React 18، TypeScript 5.2، server actions، Electron 25)
+  - 2022-11-07 | منصة Next.js 13 (app directory، بث `Suspense`، CLI و route handlers محدّثة)
+  - 2021-07-21 | الانطلاقة بـ Next.js 11 (مسارات pages، واجهة REST، CLI ts-node، Electron)
+- المستندات/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/nextjs#readme)
 
 ## nodejs
 - الرابط: [nodejs](https://github.com/AbdelKarimCI/nodejs)

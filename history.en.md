@@ -1,4 +1,4 @@
-﻿# Repository Index
+# Repository Index
 
 This portfolio lists every active repository and highlights recent activity.
 
@@ -306,6 +306,19 @@ This portfolio lists every active repository and highlights recent activity.
   - 2021-07-25 | Multi-application release (TypeScript domain, Express API, React/Vite UI, Commander CLI, Electron client)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/nodejs#readme)
 
+
+## nextjs
+- Link: [nextjs](https://github.com/AbdelKarimCI/nextjs)
+- Commits: 4 (2021-2024)
+- Latest commit: *2024-11-21 - Next.js 15 multi-channel suite* (Next.js 15.0.4, React 19.2, TypeScript 5.9, cache tags, `/api/reports`, CLI `reports summary`, Electron 29).
+- Highlights: Next.js 15 suite (React 19 `use()` on the server, cache tags via `unstable_cache`, `/insights` dashboard, `GET /api/reports`, CLI `reports summary`, demo script, Electron 29 desktop).
+- Recent history:
+  - 2024-11-21 | Next.js 15 multi-channel suite (cache tags, `/insights`, `/api/reports`, CLI reports, Electron 29)
+  - 2023-11-02 | Next.js 14 suite (app router + route handlers, React 18, TypeScript 5.2, server actions, Electron 25)
+  - 2022-11-07 | Next.js 13 suite (app directory, streaming `Suspense`, refreshed CLI + route handlers)
+  - 2021-07-21 | Initial Next.js 11 foundation (pages router, REST API, ts-node CLI, Electron shell)
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/nextjs#readme)
+
 ## objective-c
 - Link: [objective-c](https://github.com/AbdelKarimCI/objective-c)
 - Commits: 2 (2015-2020)
@@ -426,3 +439,5 @@ This portfolio lists every active repository and highlights recent activity.
   - 2016-11-15 | Migration to Vue 2
   - 2015-12-03 | Vue.js app for WebApiApp
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+## nextjs

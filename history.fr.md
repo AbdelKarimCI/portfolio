@@ -313,6 +313,19 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2024-05-03 | Migration Node.js 20, TypeScript 5, React 18/Vite 4, CRUD complet (clients/produits/factures/lignes), mises à jour CLI et IPC desktop
   - 2021-07-25 | Publication multi-applications (domaine TypeScript, API Express, UI React/Vite, CLI Commander, client Electron)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/nodejs#readme)
+
+## nextjs
+- Lien : [nextjs](https://github.com/AbdelKarimCI/nextjs)
+- Commits : 4 (2021-2024)
+- Dernier commit : *2024-11-21 - Suite Next.js 15 multi-canaux* (Next.js 15.0.4, React 19.2, TypeScript 5.9, cache tags, `/api/reports`, CLI `reports summary`, Electron 29).
+- Points cles : suite Next.js 15 (React 19 `use()` sur serveur, cache tags via `unstable_cache`, page `/insights`, endpoint `/api/reports`, CLI `reports summary`, script demo, desktop Electron 29).
+- Historique recent :
+  - 2024-11-21 | Suite Next.js 15 multi-canaux (cache tags, `/insights`, `/api/reports`, CLI reports, Electron 29)
+  - 2023-11-02 | Suite Next.js 14 (app router + route handlers, React 18, TypeScript 5.2, server actions, Electron 25)
+  - 2022-11-07 | Suite Next.js 13 (app directory, streaming `Suspense`, CLI et route handlers modernises)
+  - 2021-07-21 | Initialisation Next.js 11 (pages legacy, API REST, CLI ts-node, Electron)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/nextjs#readme)
+
 ## objective-c
 - Lien : [objective-c](https://github.com/AbdelKarimCI/objective-c)
 - Commits : 2 (2015-2020)
