@@ -259,8 +259,9 @@
 ## kotlin
 - الرابط: [kotlin](https://github.com/AbdelKarimCI/kotlin)
 - الالتزامات: 10 (2016-2024)
-- أحدث التزام: *2024-07-25 - حزمة الفوترة Kotlin 2.0* (Kotlin 2.0.0، Java 17، Gradle 8.7/AGP 8.5، عمليات تحقق مشتركة لـ BillingResult عبر Ktor API وتطبيق الويب SPA وسطر الأوامر وواجهة Swing لسطح المكتب ونظام Android).
+- أحدث التزام: *2024-11-30 - حزمة Kotlin 2.1* (Kotlin 2.1.0، Java 17، Gradle 8.10/AGP 8.7.2، مسار PATCH لتحديث الحالة، اختبارات BillingResult، توافق الويب/سطح المكتب/Android).
 - السجل الحديث:
+  - 2024-11-30 | حزمة Kotlin 2.1 (Kotlin 2.1.0، مسار PATCH لتحديث الحالة، توافق CLI/Swing/web/Android، SPA Kotlin/JS IR، اختبارات الحالة)
     - 2024-07-25 | مجموعة الفوترة Kotlin 2.0 (Kotlin 2.0.0، عمليات التحقق من صحة BillingResult، Ktor 2.3.7 + Swagger/OpenAPI، Kotlin/JS 0.11.0 SPA، تحديثات CLI/Swing/Android)
   - 2023-08-28 | حزمة Kotlin 1.9 متعددة التطبيقات (Kotlin 1.9.10، Java 17، تكامل Swagger مع Ktor 2.3.3، SPA Kotlin/JS 0.9.1، تحديثات CLI/سطح المكتب/Android)
   - 2023-01-30 | حزمة Kotlin 1.8 متعددة التطبيقات
