@@ -104,12 +104,13 @@
 
 ## c
 - الرابط: [c](https://github.com/AbdelKarimCI/c)
-- عدد الالتزامات: 1 (2021)
-- آخر تحديث: *2021-06-13 - مجموعة فوترة C17 متعددة التطبيقات* (تطبيق سطر أوامر، واجهة سطح مكتب Win32، خادم HTTP مع API JSON).
-- أبرز الميزات: نواة مشتركة `billing-core` (محاذاة للذاكرة، بيانات تجريبية)، استعراض قدرات C17 (`static_assert`, `alignas`)، أمثلة Console / Win32 / خادم HTTP).
+- عدد الالتزامات: 2 (2021-2024)
+- آخر التزام: *2024-11-30 - حزمة فوترة C23 متعددة التطبيقات* (واجهة طرفية CRUD، سطح مكتب Win32 تفاعلي عبر لوحة المفاتيح، خادم REST كامل، نواة `billing-core` ديناميكية).
+- أبرز النقاط: ترقية C23 (خصائص [[nodiscard]] و nullptr و typeof_unqual)، مصفوفات ديناميكية في `billing-core`، واجهة طرفية CRUD، سطح مكتب عبر لوحة المفاتيح، خادم REST يدعم POST/PUT/DELETE.
 - السجل الحديث:
-  - 2021-06-13 | الإصدار الأول (تطبيق Console، سطح مكتب Win32، خادم HTTP + API JSON)
-- المستندات / الدلائل: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/c#readme)
+  - 2024-11-30 | ترقية C23 (واجهة طرفية CRUD، سطح مكتب Win32 تفاعلي، خادم REST مع POST/PUT/DELETE، نواة ديناميكية)
+  - 2021-06-13 | الإصدار الأول (واجهة طرفية، سطح مكتب Win32، خادم HTTP مع API JSON)
+- التوثيق: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/c#readme)
 
 ## cpp
 - الرابط: [cpp](https://github.com/AbdelKarimCI/cpp)

@@ -104,10 +104,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## c
 - Lien : [c](https://github.com/AbdelKarimCI/c)
-- Commits : 1 (2021)
-- Dernier commit : *2021-06-13 - Suite C17 multi-applications* (console interactive, bureau Win32, serveur HTTP + API JSON, noyau partage `billing-core`).
-- Points cles : mise en avant de C17 (static_assert, alignas, allocation alignee), partage du module `billing-core`, donnees de demonstration clients/produits/factures, exemples console/Win32/serveur HTTP.
+- Commits : 2 (2021-2024)
+- Dernier commit : *2024-11-30 - Suite C23 multi-applications* (console CRUD, desktop Win32 clavier, serveur REST complet, coeur `billing-core` dynamique).
+- Points cles : migration C23 (attributes, nullptr, `typeof_unqual`), listes dynamiques `billing-core`, console CRUD, desktop clavier, API REST POST/PUT/DELETE.
 - Historique recent :
+  - 2024-11-30 | Migration C23 (console CRUD, desktop Win32 interactif, serveur REST POST/PUT/DELETE, coeur dynamique)
   - 2021-06-13 | Premiere version C17 (console, desktop Win32, serveur HTTP + API JSON)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/c#readme)
 

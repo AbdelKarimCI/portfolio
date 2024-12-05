@@ -1,4 +1,4 @@
-# Repository Index
+﻿# Repository Index
 
 This portfolio lists every active repository and highlights recent activity.
 
@@ -96,10 +96,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## c
 - Link: [c](https://github.com/AbdelKarimCI/c)
-- Commits: 1 (2021)
-- Latest commit: *2021-06-13 - C17 multi-application billing suite* (console app, Win32 desktop UI, HTTP server + JSON API, shared core).
-- Highlights: shared `billing-core` module (aligned allocations, demo data), portable C17 helpers, Win32 desktop rendering, sockets-based web/API demo.
+- Commits: 2 (2021-2024)
+- Latest commit: *2024-11-30 - C23 multi-app billing suite* (CRUD console, keyboard Win32 desktop, full REST server, dynamic `billing-core`).
+- Highlights: C23 migration (`[[nodiscard]]`, `nullptr`, `typeof_unqual`), dynamic repositories, CRUD console, keyboard desktop, REST API with POST/PUT/DELETE.
 - Recent history:
+  - 2024-11-30 | C23 migration (CRUD console, interactive Win32 desktop, REST POST/PUT/DELETE, dynamic core)
   - 2021-06-13 | First release (console, Win32 desktop, HTTP server + JSON API)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/c#readme)
 
