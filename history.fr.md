@@ -163,9 +163,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## dotnet core
 - Lien : [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
-- Commits : 9 (2016-2023)
-- Dernier commit : *2023-11-15 - Migration vers .NET 8 LTS* (C# 12, collections `[]`, EF Core 8, API REST + minimal API typée /api/summary).
+- Commits : 10 (2016-2024)
+- Dernier commit : *2024-12-12 - Migration .NET 9 STS et analytique partagee* (C# 13, EF Core 9 GroupBy, OpenAPI natif, resume console / onglet Synthese WPF).
 - Historique recent :
+  - 2024-12-12 | Migration vers .Net 9.0 (records C# 13, EF Core 9 GroupBy, endpoints summary rafraichis, dashboard MVC/WPF, commande resume CLI)
   - 2023-11-15 | Migration vers .Net 8.0 (records C# 12, EF Core 8 ExecuteUpdate/Delete, minimal API `TypedResults`, MVC/WPF/CLI .NET 8)
   - 2022-11-16 | Migration vers .Net 7.0 (records immuables, DateOnly, EF Core 7, Swagger, endpoints minimal API)
   - 2021-11-12 | Migration vers .Net 6.0 (hosting minimal, EF Core 6, MVC Razor, client WPF, console C# 10)
