@@ -279,10 +279,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## maui
 - Link: [maui](https://github.com/AbdelKarimCI/maui)
-- Commits: 4 (2023)
-- Latest commit: *2023-11-23 - BillingSuite .NET 8 refresh (MAUI 8.0.3, Minimal API health checks, TimeProvider worker, Blazor Server, .NET 8 console, WPF desktop).*
-- Highlights: upgrade to .NET 8/MAUI 8.0.3, CommunityToolkit.Maui 6.0.0, added background worker (TimeProvider), `/health` endpoint, refreshed documentation/portfolio.
+- Commits: 5 (2022-2024)
+- Latest commit: *2024-12-19 - BillingSuite .NET 9 full stack (MAUI 9.0, Minimal API .NET 9, Blazor Server, .NET 9 console, WPF desktop, worker).*
+- Highlights: upgrade to .NET 9/MAUI 9.0 with CommunityToolkit.Maui 9.0.0, aligned web/API/desktop/console/worker apps on the shared `BillingSuite.Domain` net9 core, refreshed multilingual docs and portfolio spotlight.
 - Recent history:
+  - 2024-12-19 | .NET 9 upgrade (MAUI 9.0, toolkit alignment, cross-app CRUD verification, docs/portfolio refresh).
   - 2023-11-23 | .NET 8 upgrade (MAUI 8.0.3, health check endpoint, TimeProvider worker, docs refresh).
   - 2023-10-11 | MAUI 7.0.96 upgrade with typed Minimal API, cache/RateLimiter, invoice detail CRUD, docs update.
   - 2022-11-08 | .NET 7 upgrade plus new API/Blazor/console/WPF apps and in-memory repository.

@@ -287,10 +287,11 @@
 
 ## maui
 - الرابط: [maui](https://github.com/AbdelKarimCI/maui)
-- عدد الالتزامات: 4 (2023)
-- آخر تحديث: *2023-11-23 - ترقية BillingSuite .NET 8 (MAUI 8.0.3، واجهة Minimal API مع HealthCheck، عامل خلفي TimeProvider، Blazor Server، وحدة تحكم .NET 8، تطبيق WPF).*
-- أبرز النقاط: الانتقال إلى .NET 8/MAUI 8.0.3، CommunityToolkit.Maui 6.0.0، إضافة خدمة خلفية تعتمد على TimeProvider، مسار `/health`، تحديث الوثائق والمحفظة.
+- عدد الالتزامات: 5 (2022-2024)
+- آخر تحديث: *2024-12-19 - ترقية BillingSuite .NET 9 كاملة (MAUI 9.0، Minimal API .NET 9، Blazor Server، وحدة تحكم .NET 9، تطبيق WPF، عامل خلفي).*
+- أبرز النقاط: الانتقال إلى .NET 9/MAUI 9.0 مع CommunityToolkit.Maui 9.0.0، توحيد تطبيقات الويب/API/سطح المكتب/وحدة التحكم/العامل حول النواة المشتركة `BillingSuite.Domain` net9، تحديث الوثائق متعددة اللغات والمحفظة.
 - السجل الحديث:
+  - 2024-12-19 | ترقية .NET 9 (MAUI 9.0، توافق الأدوات، التحقق من مسارات CRUD على جميع التطبيقات، تحديث الوثائق والمحفظة).
   - 2023-11-23 | ترقية .NET 8 (MAUI 8.0.3، HealthCheck، عامل TimeProvider، تحديث الوثائق).
   - 2023-10-11 | ترقية MAUI 7.0.96 مع Minimal API وسياسات التخزين المؤقت، CRUD لتفاصيل الفواتير.
   - 2022-11-08 | ترقية .NET 7 مع تطبيقات API/Blazor/console/WPF ومستودع مشترك.
