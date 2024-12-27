@@ -1,4 +1,4 @@
-﻿# فهرس المستودعات
+# فهرس المستودعات
 
 يعرض هذا الملف جميع المستودعات النشطة (بها التزام واحد على الأقل) ويسلط الضوء على أحدث التغييرات.
 
@@ -205,13 +205,14 @@
 - مستندات / واجهة برمجة التطبيقات: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
 
 ## fsharp
-- الرابط : [fsharp](https://github.com/AbdelKarimCI/fsharp)
-- عدد الالتزامات: 4 (2021-2023)
-- آخر التزام: *2023-11-28 - ترقية .NET 8 / F# 8 مع TimeProvider ولوحات معلومات مُجددة* (TimeProvider قابل للتهيئة، واجهات API لأسطر الفاتورة، شارة الساعة).
-- أبرز المزايا: BillingStore مشترك مع TimeProvider قابل للحقن، أدوات listInvoiceLines/tryFindInvoiceLine، نقاط نهاية `GET /api/invoices/{id}/lines`، قائمة ساعة في وحدة التحكم، شارة ساعة للأعمال على الويب، شريط WPF متزامن.
-- التاريخ الحديث:
-  - 2023-11-28 | ترحيل .NET 8 / F# 8، TimeProvider، واجهة أسطر الفاتورة API، لوحات معلومات
-  - 2022-12-08 | الانتقال إلى .NET 7 / F# 7، وحدة Reporting، لوحة تحكم موحدة للكونسول/الويب/API/WPF
+- الرابط: [fsharp](https://github.com/AbdelKarimCI/fsharp)
+- عدد الالتزامات: 5 (2021-2024)
+- أحدث التزام: *2024-12-26 - ترقية .NET 9 / F# 9 مع البث المباشر وخدمات جديدة* (تدفق  `summaries`، بروتوكول SSE، واجهة API مصغرة، عامل خلفي). 
+- أبرز النقاط: BillingStore تنشر  `SummaryChanged` و`summaries`، نقطة REST SSE عند `/api/reports/summary/stream`، مشروع Billing.MinimalApi، خدمة الخلفية Billing.Worker، تحديث تلقائي للملخص بعد كل تغيير. 
+- السجل الأخير:
+  - 2024-12-26 | ترحيل إلى .NET 9 / F# 9 مع بث  `summaries`، بروتوكول SSE، واجهة API مصغرة وعامل خلفي 
+  - 2023-11-28 | ترقية .NET 8 / F# 8 (دعم TimeProvider، نقاط نهاية لخطوط الفواتير، لوحات معلومات موسعة)
+  - 2022-12-08 | الانتقال إلى .NET 7 / F# 7 (وحدة التقارير، لوحات تحكم وحدة التحكم/الويب/API/WPF)
   - 2021-11-16 | ترقية .NET 6، نماذج MVC، توسيع REST، تحسين واجهة WPF
   - 2021-07-03 | إنشاء الأساس (Billing.Core، تطبيقات Console / MVC / REST / WPF)
 - الوثائق / الواجهة : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/fsharp#readme)
@@ -239,6 +240,7 @@
   - 2022-10-04 | ترقية iOS 16 (FacturationKit، CLI، SwiftNIO API، موقع HTML، تطبيق macOS)
   - 2020-09-19 | اطلاق SwiftUI 2 (AppStorage، SceneStorage، LazyVGrid، ColorPicker، Combine)
 - الوثائق: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ios#readme)
+
 ## java
 - الرابط: [java](https://github.com/AbdelKarimCI/java)
 - عدد الالتزامات: 11 (2014-2024)

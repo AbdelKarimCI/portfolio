@@ -198,15 +198,17 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## fsharp
 - Link: [fsharp](https://github.com/AbdelKarimCI/fsharp)
-- Commits: 4 (2021-2023)
-- Latest commit: *2023-11-28 - .NET 8 / F# 8 upgrade with TimeProvider and refreshed dashboards* (configurable TimeProvider, invoice line APIs, clock badge).
-- Highlights: shared BillingStore with injectable TimeProvider, listInvoiceLines/tryFindInvoiceLine helpers, GET /api/invoices/{id}/lines endpoints, console clock menu, web business clock badge, WPF synchronized banner.
+- Commits: 5 (2021-2024)
+- Last commit: *2024-12-26 - .NET 9 / F# 9 upgrade, live streaming and new services* (streaming  `summaries`, SSE, minimal API, background worker). 
+- Highlights: BillingStore publishes  `SummaryChanged` + `summaries`, REST SSE `/api/reports/summary/stream`, Billing.MinimalApi project, Billing.Worker background service, automatic summary refresh after every change. 
 - Recent history:
-  - 2023-11-28 | .NET 8 / F# 8 migration, TimeProvider, invoice lines API, dashboards
-  - 2022-12-08 | .NET 7 / F# 7 upgrade, Reporting module, console/web/API/WPF dashboards
+  - 2024-12-26 | .NET 9 / F# 9 migration,  `summaries` streaming, SSE, minimal API + worker 
+  - 2023-11-28 | .NET 8 / F# 8 migration, TimeProvider, invoice line endpoints, dashboards
+  - 2022-12-08 | .NET 7 / F# 7 migration, Reporting module, console/web/API/WPF dashboard
   - 2021-11-16 | .NET 6 migration, new MVC forms, expanded API, interactive WPF
-  - 2021-07-03 | Initial platform (Billing.Core, Console, Web MVC, REST API, Desktop WPF)
+  - 2021-07-03 | Initial foundation (Billing.Core, Console, Web MVC, REST API, Desktop WPF)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/fsharp#readme)
+
 ## go
 - Link: [go](https://github.com/AbdelKarimCI/go)
 - Commits: 5 (2021-2024)

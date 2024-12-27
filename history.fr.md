@@ -1,4 +1,4 @@
-﻿# Index des depots
+# Index des depots
 
 Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant leur historique recent.
 
@@ -204,11 +204,12 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
 
 ## fsharp
-- Lien : [fsharp](https:/- Commits : 4 (2021-2023)
-- Commits : 4 (2021-2023)
-- Dernier commit : *2023-11-28 - Migration .NET 8 / F# 8, TimeProvider et dashboards modernises* (TimeProvider configurable, API lignes, badge horloge).
-- Points cles : domaine partage BillingStore avec TimeProvider injecte, fonctions listInvoiceLines/tryFindInvoiceLine, API GET /api/invoices/{id}/lines, console menu horloge, web badge Horloge metier, WPF bandeau synchronise.
-- Historique recent :
+- Lien : [fsharp](https://github.com/AbdelKarimCI/fsharp)
+- Commits : 5 (2021-2024)
+- Dernier commit : *2024-12-26 - Migration .NET 9 / F# 9, diffusion en direct et nouveaux services* (`summaries` en streaming, SSE, API minimale, worker en arrière-plan).
+- Points clés : BillingStore publie `SummaryChanged` + `summaries`, point de terminaison REST SSE `/api/reports/summary/stream`, projet Billing.MinimalApi, service d’arrière-plan Billing.Worker, rafraîchissement automatique du résumé après chaque modification.
+- Historique récent :
+  - 2024-12-26 | Migration .NET 9 / F# 9, streaming `summaries`, SSE, API minimale + worker
   - 2023-11-28 | Migration .NET 8 / F# 8, TimeProvider, API lignes, dashboards
   - 2022-12-08 | Passage .NET 7 / F# 7, module Reporting, dashboard console/web/API/WPF
   - 2021-11-16 | Migration .NET 6, nouveaux formulaires MVC, API élargie, WPF interactif
