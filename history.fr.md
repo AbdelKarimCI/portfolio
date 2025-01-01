@@ -1,4 +1,4 @@
-# Index des depots
+﻿# Index des depots
 
 Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant leur historique recent.
 
@@ -389,10 +389,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## react-native
 - Lien : [react-native](https://github.com/AbdelKarimCI/react-native)
-- Commits : 0 (2024)
-- Dernière mise à jour : *2024-09-10 - Suite React Native 0.75 multi-applications* (monorepo Yarn workspaces, packages `@billing/core` et `@billing/ui`, seed partagé).
-- Points clés : application mobile iOS/Android (Fabric, Navigation 6, formulaires modaux, Reanimated 3), interface web Vite + React Native Web + React Query, shell desktop Electron 29 (pont sécurisé), API REST Express 5 + SSE + server actions, CLI Node Commander/Inquirer, store Zustand/Immer partagé, scripts de seed et dataset `data/seed.json`.
+- Commits : 2 (2024)
+- Dernière mise à jour : *2024-12-31 - Suite React Native 0.76.5 multi-applications* (React Native 0.76.5, Metro 0.83, CRUD détaillé des lignes)
+- Points clés : application mobile iOS/Android (FormDialog, SegmentedButtons, gestion complète des lignes avec Snackbar  `Intl`), interface web Vite 5 + React Native Web alignée, shell desktop Electron 29, API REST Express 5 avec endpoints `POST/PATCH/DELETE /invoices/:id/details` et SSE dédiés, CLI Node Commander couvrant toutes les entités, seed enrichi + tests Jest ciblés 
 - Historique récent :
+  - 2024-12-31 | Mise à niveau React Native 0.76.5 (Metro 0.83, CRUD lignes, CLI enrichie, documentation multilingue actualisée)
   - 2024-09-10 | Initialisation de la suite React Native 0.75 (mobile/web/desktop/API/CLI, seed, analytics, documentation multilingue)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react-native#readme)
 

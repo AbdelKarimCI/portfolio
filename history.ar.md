@@ -1,4 +1,4 @@
-# فهرس المستودعات
+﻿# فهرس المستودعات
 
 يعرض هذا الملف جميع المستودعات النشطة (بها التزام واحد على الأقل) ويسلط الضوء على أحدث التغييرات.
 
@@ -377,10 +377,10 @@
 
 ## react-native
 - الرابط: [react-native](https://github.com/AbdelKarimCI/react-native)
-- عدد الالتزامات: 0 (2024)
-- آخر تحديث: *2024-09-10 – جناح فوترة React Native 0.75 متعدد التطبيقات* (مستودع Yarn Workspaces، حزمتا `@billing/core` و`@billing/ui`، بيانات seed مشتركة).
-- أبرز المزايا: تطبيق Android/iOS مع Fabric وتبويبات ولوحات KPI متحركة عبر Reanimated، واجهة ويب Vite + React Native Web + React Query، غلاف سطح مكتب Electron 29 بجسر آمن، واجهة REST Express 5 مع بث SSE ونقطة server actions، سطر أوامر Commander/Inquirer، مخزن Zustand/Immer مشترك، سكربتات Seed وملف `data/seed.json`.
-- السجل الحديث:
+- عدد الالتزامات: 2 (2024)
+- آخر تحديث: *2024-12-31 - جناح React Native 0.76.5 متعدد التطبيقات* (React Native 0.76.5، Metro 0.83، CRUD كامل لسطور الفاتورة)
+- أبرز النقاط: تطبيق Android/iOS مع إدارة كاملة لسطور الفاتورة (نماذج FormDialog، أزرار SegmentedButtons، تنبيهات Snackbar بـ  `Intl`)، بوابة ويب Vite 5 + React Native Web، غلاف سطح مكتب Electron 29، واجهة Express 5 مع مسارات `POST/PATCH/DELETE /invoices/:id/details` وبث SSE مخصص، واجهة أوامر Commander تغطي كل الكيانات، بيانات seed موسعة واختبارات Jest مركزة 
+  - 2024-12-31 | تطوير React Native 0.76.5 (Metro 0.83، CRUD كامل للسطور، CLI موسعة، تحديث الوثائق متعددة اللغات)
   - 2024-09-10 | الإطلاق الأولي لمجموعة React Native 0.75 (تطبيقات الجوال/الويب/سطح المكتب/API/CLI، تحليلات، توثيق متعدد اللغات)
 - التوثيق/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react-native#readme)
 

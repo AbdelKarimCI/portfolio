@@ -378,10 +378,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## react-native
 - Link: [react-native](https://github.com/AbdelKarimCI/react-native)
-- Commits: 0 (2024)
-- Last update: *2024-09-10 – React Native 0.75 multi-app billing suite* (Yarn workspaces monorepo, shared `@billing/core` and `@billing/ui`, seeded dataset).
-- Highlights: Android/iOS Fabric app with tabbed navigation, modal CRUD forms and Reanimated KPIs, Vite + React Native Web + React Query front-end, Electron 29 desktop shell with secure bridge, Express 5 REST API with SSE + server actions endpoint, Commander/Inquirer CLI, Zustand/Immer shared store, seeding scripts and `data/seed.json`.
+- Commits: 2 (2024)
+- Last update: *2024-12-31 - React Native 0.76.5 multi-app billing suite* (React Native 0.76.5, Metro 0.83, end-to-end line CRUD)
+- Highlights: Android/iOS app with full invoice-line management (FormDialog, SegmentedButtons, Snackbar  `Intl`), web portal on Vite 5 + React Native Web, Electron 29 desktop shell, Express 5 REST API with `POST/PATCH/DELETE /invoices/:id/details` and dedicated SSE events, Commander/Inquirer CLI covering every entity, richer seed data and targeted Jest tests 
 - Recent timeline:
+  - 2024-12-31 | Upgrade to React Native 0.76.5 (Metro 0.83, line CRUD parity, enhanced CLI, refreshed multilingual docs)
   - 2024-09-10 | Initial multi-platform React Native 0.75 delivery (mobile/web/desktop/API/CLI, analytics, multilingual docs)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react-native#readme)
 
