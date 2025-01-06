@@ -1,4 +1,4 @@
-﻿# فهرس المستودعات
+# فهرس المستودعات
 
 يعرض هذا الملف جميع المستودعات النشطة (بها التزام واحد على الأقل) ويسلط الضوء على أحدث التغييرات.
 
@@ -39,10 +39,11 @@
 
 ## angular
 - الرابط: [angular](https://github.com/AbdelKarimCI/angular)
-- عدد الالتزامات: 17 (2014-2024)
-- أحدث التزام: *2024-08-13 - حزمة Angular 18 متعددة المنصات* (CLI 18، TypeScript 5.4، نماذج مدفوعة بالإشارات باستخدام `effect`، انتقالات العرض، Electron 29).
-- أبرز النقاط: تطبيق SPA مستقل بـ Angular 18 (مخزن signal/computed/effect، قوالب كتل `@if/@switch/@for/@defer`، منشئ `application`، انتقالات العرض، الإقلاع عبر `ApplicationConfig` مع `provideZoneChangeDetection` و`provideHttpClient(withFetch())` و`provideAnimationsAsync` و`provideServiceWorker`)، واجهة برمجة تطبيقات Node/Express 4.18 مع تحليلات وCRUD للتفاصيل، سطر أوامر TypeScript (`tools/console` – CRUD كامل + تحليلات)، غلاف Electron 29، نماذج ومخزن بيانات مشترك (`shared/`) متزامن عبر جميع الواجهات.
+- عدد الالتزامات: 18 (2014-2025)
+- آخر تحديث: *2025-01-05 - حزمة Angular 19 متعددة المنصات* (CLI 19، TypeScript 5.6، تحليلات وبيانات وصفية لحظية عبر الإشارات، مسار `/api/meta`، أمر وحدة التحكم `billing meta`، Electron 31 يعرض `getMetadata()`).
+- أبرز النقاط: تطبيق Angular 19 مستقل (مخزن signals/computed لتحليلات ولوحة بيانات وصفية، قوالب `@if/@switch/@for/@defer`, `provideClientHydration(withEventReplay())`, مجمع `application`)، واجهة Node/Express 4.18 مع التحليلات والبيانات الوصفية (`/api/meta`)، وحدة أوامر TypeScript `billing meta`، غلاف Electron 31 يشارك `BillingDataStore` والنماذج المشتركة (`shared/`).
 - السجل الأخير:
+    - 2025-01-05 | Angular 19 (تحليلات وبيانات وصفية معتمدة على الإشارات، مسار `/api/meta`، أمر `billing meta`، Electron 31 يعرض `getMetadata()`)
   - 2024-08-13 | Angular 18 (نماذج مدفوعة بالإشارات مع `effect`، انتقالات العرض، منشئ `application`، Electron 29)
   - 2023-11-14 | Angular 17 (مخزن signals، تدفق تحكم جديد، `@defer`, ApplicationConfig، Electron 25)
   - 2023-05-04 | Angular 16 (الإشارات، `takeUntilDestroyed`, CRUD لتفاصيل الفاتورة، أوامر CLI `factures details *`)

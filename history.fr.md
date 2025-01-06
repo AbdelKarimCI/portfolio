@@ -1,4 +1,4 @@
-﻿# Index des depots
+# Index des depots
 
 Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant leur historique recent.
 
@@ -38,10 +38,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## angular
 - Lien : [angular](https://github.com/AbdelKarimCI/angular)
-- Commits : 17 (2014-2024)
-- Dernier commit : *2024-08-13 - Suite Angular 18 multi-plateforme* (CLI 18, TypeScript 5.4, formulaires pilotés par signaux avec `effect`, transitions de vues, Electron 29).
-- Points clés : SPA Angular 18 autonome (magasin signal/computed/effect, gabarits de blocs `@if/@switch/@for/@defer`, builder `application`, transitions de vues, bootstrap via `ApplicationConfig` + `provideZoneChangeDetection`, `provideHttpClient(withFetch())`, `provideAnimationsAsync`, `provideServiceWorker`), API Node/Express 4.18 avec analytics et CRUD détaillé, CLI TypeScript (`tools/console` – CRUD complet + analytics), shell Electron 29, modèles et magasin de données partagés (`shared/`) synchronisés sur toutes les surfaces.
+- Commits : 18 (2014-2025)
+- Dernier commit : *2025-01-05 - Suite Angular 19 multi-plateforme* (CLI 19, TypeScript 5.6, analytics et metadonnees en temps reel via signaux, endpoint `/api/meta`, commande console `billing meta`, Electron 31 exposant `getMetadata()`).
+- Points cles : SPA Angular 19 autonome (signals/computed pour analytics + bandeau metadonnees, gabarits `@if/@switch/@for/@defer`, `provideClientHydration(withEventReplay())`, builder `application`), API Node/Express 4.18 avec analytics et metadonnees (`/api/meta`), CLI TypeScript `billing meta`, shell Electron 31 partageant `BillingDataStore`, modeles et magasin communs (`shared/`).
 - Historique récent :
+  - 2025-01-05 | Angular 19 (analytics + metadonnees par signaux, endpoint `/api/meta`, console `billing meta`, Electron 31 expose `getMetadata()`)
   - 2024-08-13 | Angular 18 (formulaires pilotés par signaux avec effect, transitions de vues, builder application, Electron 29)
   - 2023-11-14 | Angular 17 (magasin de signaux, nouveau contrôle de flux, `@defer`, ApplicationConfig, Electron 25)
   - 2023-05-04 | Angular 16 (signaux, takeUntilDestroyed, CRUD détails, CLI `factures details *`)

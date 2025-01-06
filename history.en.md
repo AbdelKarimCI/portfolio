@@ -1,4 +1,4 @@
-﻿# Repository Index
+# Repository Index
 
 This portfolio lists every active repository and highlights recent activity.
 
@@ -30,10 +30,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## angular
 - Link: [angular](https://github.com/AbdelKarimCI/angular)
-- Commits: 17 (2014-2024)
-- Last commit: *2024-08-13 - Angular 18 multi-platform suite* (CLI 18, TypeScript 5.4, signal-driven forms with `effect`, view transitions, Electron 29).
-- Key points: Angular 18 standalone SPA (signal/computed/effect store, block templates `@if/@switch/@for/@defer`, builder `application`, view transitions, bootstrap via `ApplicationConfig` + `provideZoneChangeDetection`, `provideHttpClient(withFetch())`, `provideAnimationsAsync`, `provideServiceWorker`), Node/Express 4.18 API with analytics + detail CRUD, TypeScript CLI (`tools/console` – full CRUD + analytics), Electron 29 shell, shared models/data store (`shared/`) synchronised across surfaces.
+- Commits: 18 (2014-2025)
+- Last commit: *2025-01-05 - Angular 19 multi-platform suite* (CLI 19, TypeScript 5.6, signal-powered analytics & metadata, `/api/meta` endpoint, `billing meta` console command, Electron 31 exposing `getMetadata()`).
+- Key points: Angular 19 standalone SPA (signal/computed store for analytics + metadata banner, block templates `@if/@switch/@for/@defer`, `provideClientHydration(withEventReplay())`, `application` builder), Node/Express 4.18 API with analytics + metadata (`/api/meta`), TypeScript CLI `billing meta`, Electron 31 shell sharing `BillingDataStore`, shared models/store (`shared/`).
 - Recent history:
+    - 2025-01-05 | Angular 19 (signal-driven analytics & metadata, `/api/meta`, `billing meta`, Electron 31 exposing `getMetadata()`)
   - 2024-08-13 | Angular 18 (signal-driven forms with effect, view transitions, builder application, Electron 29)
   - 2023-11-14 | Angular 17 (signal store, new control flow, `@defer`, ApplicationConfig, Electron 25)
   - 2023-05-04 | Angular 16 (signals, takeUntilDestroyed, invoice detail CRUD, CLI `factures details *`)
