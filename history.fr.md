@@ -1,4 +1,4 @@
-# Index des depots
+﻿# Index des depots
 
 Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant leur historique recent.
 
@@ -339,9 +339,10 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## php
 - Lien : [php](https://github.com/AbdelKarimCI/php)
-- Commits : 14 (2015-2024)
-- Dernier commit : *2024-04-24 - Laravel 11.0 / PHP 8.3* (service FactureService mutualisé, Vite 5 + Bootstrap 5.3, commandes billing:interactive & billing:crud, endpoint /health, tests étendus).
+- Commits : 15 (2015-2025)
+- Dernier commit : *2025-02-12 - Laravel 11 / PHP 8.4* (API Sanctum avec tokens personnels, onglet Rapports Vue, commande billing:report, services FactureService/BillingReportService, value object Money PHP 8.4).
 - Historique récent :
+  - 2025-02-12 | Laravel 11 / PHP 8.4 (Sanctum tokens, rapport CLI, onglet Rapports Vue, Money property hooks)
   - 2024-04-24 | Laravel 11.0 + PHP 8.3 (FactureService unifié, Vite 5, commandes billing:interactive/crud, santé JSON)
   - 2023-04-18 | Laravel 10.0 + PHP 8.2 (Vite + Bootstrap 5, console artisan étendue, test API bout-en-bout)
   - 2022-03-14 | Laravel 9.0 + PHP 8.1 (enum FactureStatus, SPA bureau Vue, artisan interactif)

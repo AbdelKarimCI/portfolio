@@ -1,4 +1,4 @@
-# Repository Index
+﻿# Repository Index
 
 This portfolio lists every active repository and highlights recent activity.
 
@@ -333,9 +333,10 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## php
 - Link: [php](https://github.com/AbdelKarimCI/php)
-- Commits: 14 (2015-2024)
-- Latest commit: *2024-04-24 - Laravel 11.0 / PHP 8.3* (shared FactureService, Vite 5 + Bootstrap 5.3, artisan billing:interactive & billing:crud, /health endpoint, expanded tests).
+- Commits: 15 (2015-2025)
+- Latest commit: *2025-02-12 - Laravel 11 / PHP 8.4* (Sanctum token endpoints, desktop reports tab, billing:report CLI, shared BillingReportService, Money value object with property hooks).
 - Recent history:
+  - 2025-02-12 | Laravel 11 / PHP 8.4 (Sanctum tokens, reports tab, billing:report CLI, Money property hooks)
   - 2024-04-24 | Laravel 11.0 + PHP 8.3 (FactureService service, Vite 5, billing:interactive/crud commands, JSON health)
   - 2023-04-18 | Laravel 10.0 + PHP 8.2 (Vite + Bootstrap 5, extended artisan console, end-to-end API test)
   - 2022-03-14 | Laravel 9.0 + PHP 8.1 (FactureStatus enum, Vue desktop SPA, interactive artisan CLI)

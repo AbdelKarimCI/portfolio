@@ -332,10 +332,10 @@
 
 ## php
 - الرابط: [php](https://github.com/AbdelKarimCI/php)
-- عدد الالتزامات: 14 (2015-2024)
-- أحدث التغييرات: *2024-04-24 - Laravel 11.0 / PHP 8.3* (خدمة FactureService موحدة، Vite 5 وBootstrap 5.3، billing:interactive وbilling:crud، مسار /health، اختبارات موسعة).
+- عدد الالتزامات: 15 (2015-2025)
+- اخر تحديث: *2025-02-12 - Laravel 11 / PHP 8.4* (واجهات Sanctum للتوثيق، تبويب تقارير Vue، امر CLI billing:report، خدمات FactureService وBillingReportService، كائن Money بخاصية property hooks).
 - أحدث السجل:
-  - 2024-04-24 | Laravel 11.0 + PHP 8.3 (خدمة FactureService، Vite 5، billing:interactive/billing:crud، صحة JSON)
+  - 2025-02-12 | Laravel 11 / PHP 8.4 (رموز Sanctum، تقارير سطح المكتب، امر billing:report، كائن Money)
   - 2023-04-18 | Laravel 10.0 + PHP 8.2 (Vite + Bootstrap 5، كونسول artisan محسّن، اختبار API متكامل)
   - 2022-03-14 | Laravel 9.0 + PHP 8.1 (تعداد FactureStatus، تطبيق سطح مكتب Vue، أمر artisan تفاعلي)
   - 2020-09-15 | Laravel 8.0 + PHP >= 7.3
