@@ -1,4 +1,4 @@
-# فهرس المستودعات
+﻿# فهرس المستودعات
 
 يعرض هذا الملف جميع المستودعات النشطة (بها التزام واحد على الأقل) ويسلط الضوء على أحدث التغييرات.
 
@@ -371,10 +371,17 @@
 
 ## react
 - الرابط: [react](https://github.com/AbdelKarimCI/react)
-- عدد الالتزامات: 5 (2015-2020)
-- أحدث التزام: *2022-05-11 - منصة React 18 متعددة التطبيقات* (React Router DOM 6.3، createRoot، واجهة Express 4.18، سطر أوامر Ink 3.2، تطبيق Electron 18، مخزن JSON مشترك).
-- أحدث الأنشطة: 2022-05-11 | 2020-10-28 | 2018-08-22 | 2017-10-13 | 2016-06-27.
-- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- عدد الالتزامات: 7 (2015-2025)
+- أحدث التزام: *2025-02-20 - ترقية React 19 مع إعادة تصميم متعددة التطبيقات* (Suspense `use`، نماذج `useActionState`/`useOptimistic`، واجهة API Express 4.19، واجهة CLI Ink 4 بخيار `--format=json`، تطبيق سطح مكتب Electron 30، عميل `fetch` محدّث).
+- أبرز النقاط: إصدار React 19 يعتمد على Suspense للبث المؤجل، نماذج متفائلة عبر `useActionState`/`useOptimistic`، واجهة Express 4.19 مشتركة عبر الويب وCLI وسطح المكتب، تحديث عميل `fetch` لدعم Web Streams، تحسينات في توطين fr/en/ar.
+- السجل الأخير:
+  - 2025-02-20 | React 19 (Suspense `use`، `useActionState`/`useOptimistic`، Express 4.19، Ink 4، Electron 30)
+  - 2022-05-11 | React 18 (React Router v6، واجهة Express 4.18، CLI Ink 3.2، تطبيق Electron 18)
+  - 2020-10-28 | الترقية إلى React 17.0.1
+  - 2018-08-22 | الترقية إلى React 16.5
+  - 2017-10-13 | الترقية إلى React 16.0
+  - 2016-06-27 | الترقية إلى React 15.0
+- التوثيق/واجهات البرمجة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## react-native
 - الرابط: [react-native](https://github.com/AbdelKarimCI/react-native)
@@ -446,3 +453,4 @@
 - الوثائق / الواجهات:
 [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+

@@ -379,15 +379,16 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## react
 - Lien : [react](https://github.com/AbdelKarimCI/react)
-- Commits : 6 (2015-2022)
-- Dernier commit : *2022-05-11 - Plateforme React 18 multi-applications* (React Router DOM 6.3, createRoot, API Express 4.18, CLI Ink 3.2, desktop Electron 18, magasin JSON partage).
+- Commits : 7 (2015-2025)
+- Dernier commit : *2025-02-20 - Migration React 19 & refonte multi-applications* (Suspense `use`, formulaires `useActionState`/`useOptimistic`, API Express 4.19, CLI Ink 4 `--format=json`, desktop Electron 30, client `fetch` modernisé).
 - Historique recent :
+  - 2025-02-20 | React 19 (Suspense `use`, useActionState/useOptimistic, Express 4.19, Ink 4, Electron 30)
   - 2022-05-11 | React 18 (Routes v6, API Express 4.18, CLI Ink 3.2, desktop Electron 18)
   - 2020-10-28 | Passage a React 17.0.1
   - 2018-08-22 | Passage a React 16.5
   - 2017-10-13 | Passage a React 16.0
   - 2016-06-27 | Passage a React 15.0
-- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## react-native
 - Lien : [react-native](https://github.com/AbdelKarimCI/react-native)

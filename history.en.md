@@ -373,10 +373,16 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## react
 - Link: [react](https://github.com/AbdelKarimCI/react)
-- Commits: 6 (2015-2022)
-- Latest commit: *2022-05-11 - React 18 multi-application platform* (React Router DOM 6.3, createRoot, Express 4.18 API, Ink 3.2 CLI, Electron 18 desktop, shared JSON store).
-- Recent history: 2022-05-11 | 2020-10-28 | 2018-08-22 | 2017-10-13 | 2016-06-27.
-- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- Commits: 7 (2015-2025)
+- Latest commit: *2025-02-20 - React 19 migration and multi-application refresh* (Suspense `use`, `useActionState`/`useOptimistic` forms, Express 4.19 API, Ink 4 CLI `--format=json`, Electron 30 desktop, modernized `fetch` client).
+- Recent history:
+  - 2025-02-20 | React 19 (Suspense `use`, `useActionState`/`useOptimistic`, Express 4.19, Ink 4, Electron 30)
+  - 2022-05-11 | React 18 (React Router v6, Express 4.18 API, Ink 3.2 CLI, Electron 18 desktop)
+  - 2020-10-28 | Upgrade to React 17.0.1
+  - 2018-08-22 | Upgrade to React 16.5
+  - 2017-10-13 | Upgrade to React 16.0
+  - 2016-06-27 | Upgrade to React 15.0
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## react-native
 - Link: [react-native](https://github.com/AbdelKarimCI/react-native)
