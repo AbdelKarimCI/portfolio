@@ -1,4 +1,4 @@
-﻿# فهرس المستودعات
+# فهرس المستودعات
 
 يعرض هذا الملف جميع المستودعات النشطة (بها التزام واحد على الأقل) ويسلط الضوء على أحدث التغييرات.
 
@@ -392,15 +392,15 @@
   - 2024-09-10 | الإطلاق الأولي لمجموعة React Native 0.75 (تطبيقات الجوال/الويب/سطح المكتب/API/CLI، تحليلات، توثيق متعدد اللغات)
 - التوثيق/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react-native#readme)
 
-## ruby
 - الرابط: [ruby](https://github.com/AbdelKarimCI/ruby)
-- عدد الالتزامات: 2 (2021-2024)
-- آخر تحديث: *2024-02-06 - ترقية Ruby 3.3 وتغطية CRUD كاملة* (خدمات موحدة، نماذج Sinatra محسّنة، واجهة Roda REST، تحليلات أوسع، تطبيق Tk مطوّر).
-- أهم النقاط: حزمة Ruby 3.3 مع خدمات  `Billing::Services` ونتيجة `Billing::Result` (Data)، تغطية CRUD كاملة في كل قناة (tty-prompt CLI، تطبيق ويب Sinatra/Puma، واجهة Roda REST، تطبيق Tk)، تحليلات جديدة لحالات الفواتير والإيرادات الشهرية وأفضل المنتجات، واستمرار عرض Async/Ractors/RBS. 
-- أحدث السجل:
-  - 2024-02-06 | ترقية Ruby 3.3، إضافة الخدمات، تغطية CRUD كاملة وتحليلات موسعة.
-  - 2021-08-04 | الإصدار الأولي (ويب Sinatra، API Roda، سطح مكتب Tk، CLI tty-prompt، Async/Ractors)
-- الوثائق/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ruby#readme)
+- عدد الالتزامات: 3 (2021-2025)
+- أحدث التزام: *2025-03-03 - ترقية Ruby 3.4 مع توحيد التصفية* (خدمة بحث مشتركة متعددة المعايير، فلاتر موحدة في CLI/الويب/سطح المكتب، نقاط نهاية تفاصيل جديدة في Roda).
+- أبرز النقاط: حزمة فوترة Ruby 3.4 مع  `Billing::Services::Invoices.search` (الحالة، العميل، نطاقات الإصدار، المتأخرات)، فلاتر متزامنة في CLI tty-prompt وتطبيق Sinatra وتطبيق Tk، API Roda موسعة (`GET /invoices/:id/details`, `GET /invoices/:id/details/:detail_id`)، تحليلات مع Async/Ractors/RBS. 
+- السجل الأخير:
+  - 2025-03-03 | ترقية Ruby 3.4، فلاتر موحدة، نقاط نهاية  `GET /invoices/:id/details`. 
+  - 2024-02-06 | ترقية Ruby 3.3 (خدمات CRUD موسعة، تحسينات تصفية وتفاصيل).
+  - 2021-08-04 | الإصدار الأولي (Sinatra، Roda API، Tk، CLI tty-prompt، Async/Ractors).
+- الوثائق/API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ruby#readme) 
 
 ## rust
 - الرابط: [rust](https://github.com/AbdelKarimCI/rust)

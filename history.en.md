@@ -396,10 +396,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## ruby
 - Link: [ruby](https://github.com/AbdelKarimCI/ruby)
-- Commits: 2 (2021-2024)
-- Last commit: *2024-02-06 - Ruby 3.3 upgrade and full CRUD rollout* (unified services, Sinatra forms, RESTful Roda API, richer analytics, enhanced Tk desktop).
-- Highlights: Ruby 3.3 billing suite with `Billing::Services` and `Billing::Result` (Data), complete CRUD in every channel (tty-prompt CLI, Sinatra web app, Roda REST API, Tk desktop), new analytics (status overview, monthly revenue, top products), Async/Ractors/RBS still showcased.
+- Commits: 3 (2021-2025)
+- Last commit: *2025-03-03 - Ruby 3.4 upgrade with unified filtering* (shared multi-criteria search service, aligned CLI/web/desktop filters, new Roda details endpoints).
+- Highlights: Ruby 3.4 billing suite with `Billing::Services::Invoices.search` (status, client, emission windows, overdue), synchronized filters in the tty-prompt CLI, Sinatra web app and Tk desktop, enriched Roda API (`GET /invoices/:id/details`, `GET /invoices/:id/details/:detail_id`), analytics plus Async/Ractors/RBS.
 - Recent history:
+  - 2025-03-03 | Ruby 3.4 upgrade, unified filters, `GET /invoices/:id/details` endpoints.
   - 2024-02-06 | Ruby 3.3 upgrade, services layer, full CRUD coverage, new analytics and docs refresh.
   - 2021-08-04 | Initial release (Sinatra web app, Roda API, Tk desktop, tty-prompt CLI, Async/Ractors)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ruby#readme)

@@ -402,10 +402,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## ruby
 - Lien : [ruby](https://github.com/AbdelKarimCI/ruby)
-- Commits : 2 (2021-2024)
-- Dernier commit : *2024-02-06 - Migration Ruby 3.3 et CRUD complet* (services unifiés, formulaires Sinatra, API Roda REST, desktop Tk enrichi, analytics supplémentaires).
-- Points clés : dépôt Ruby 3.3 avec services `Billing::Services`, objet `Billing::Result` (Data), CRUD total sur chaque interface (CLI tty-prompt, web Sinatra/Puma, API Roda, desktop Tk), nouvelles analyses (statuts, revenus mensuels, top produits), Async/Ractors/RBS.
+- Commits : 3 (2021-2025)
+- Dernier commit : *2025-03-03 - Mise à niveau Ruby 3.4 et filtrage unifié* (service de recherche multi-critères partagé, filtres CLI/web/desktop alignés, nouveaux endpoints Roda de détails).
+- Points clés : suite de facturation Ruby 3.4 avec `Billing::Services::Invoices.search` (statut, client, fenêtres d’émission, retards), filtres synchronisés dans le CLI tty-prompt, l’application web Sinatra et le bureau Tk, API Roda enrichie (`GET /invoices/:id/details`, `GET /invoices/:id/details/:detail_id`), analytics avec Async/Ractors/RBS.
 - Historique récent :
+  - 2025-03-03 | Migration Ruby 3.4, filtrage unifié, endpoints `GET /invoices/:id/details`.
   - 2024-02-06 | Migration Ruby 3.3, ajout des services, CRUD complet, nouvelles analyses et docs.
   - 2021-08-04 | Version initiale (Sinatra web, Roda API, Tk desktop, CLI tty-prompt, Async/Ractors)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ruby#readme)
