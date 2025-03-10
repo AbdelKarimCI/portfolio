@@ -212,10 +212,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## go
 - Link: [go](https://github.com/AbdelKarimCI/go)
-- Commits: 5 (2021-2024)
-- Latest commit: *2024-09-01 - Go 1.23 platform + receivables analytics* (aging horizon 14 days, `/api/reports/invoices/aging`, console `report-aging`, dashboards HT/VAT/TTC + aging).
-- Highlights: iterator-driven `billing` service with `SummarizeInvoices` (status + 14-day aging buckets), console `report-aging`, REST endpoint `/api/reports/invoices/aging`, web/desktop dashboards with aging card, refreshed docs/tests.
+- Commits: 6 (2021-2025)
+- Latest commit: *2025-03-10 - Go 1.24 platform + client/product leaderboards* (`ClientSummaries`/`ProductSummaries`, endpoints `/api/reports/invoices/clients` & `/api/reports/invoices/products`, console `report-clients`/`report-products`, dashboards highlighting top clients/products).
+- Highlights: iterator-driven `billing` service with `SummarizeInvoices`/`ClientSummaries`/`ProductSummaries` (status, 14-day aging, leaderboards), console `report-status`/`report-aging`/`report-clients`/`report-products`, ServeMux REST endpoints for status/aging/clients/products, web/desktop dashboards with aging and top clients/products, refreshed multilingual docs/tests.
 - Recent history:
+  - 2025-03-10 | Go 1.24 upgrade (ClientSummaries/ProductSummaries, `/api/reports/invoices/clients` & `/api/reports/invoices/products`, console `report-clients`/`report-products`, top client/product dashboards)
   - 2024-09-01 | Go 1.23 upgrade (aging buckets, `/api/reports/invoices/aging`, console `report-aging`, dashboards updated)
   - 2024-03-12 | Go 1.22 upgrade (iter.Seq iterators, ServeMux patterns, invoice summary)
   - 2023-08-22 | Go 1.21 upgrade, invoice-line CRUD, interactive console, docs refreshed

@@ -1,4 +1,4 @@
-# فهرس المستودعات
+﻿# فهرس المستودعات
 
 يعرض هذا الملف جميع المستودعات النشطة (بها التزام واحد على الأقل) ويسلط الضوء على أحدث التغييرات.
 
@@ -220,10 +220,11 @@
 
 ## go
 - الرابط: [go](https://github.com/AbdelKarimCI/go)
-- عدد الالتزامات: 5 (2021-2024)
-- أحدث التزام: *2024-09-01 - منصة Go 1.23 وتحليلات الذمم المدينة* (أفق تقادم 14 يومًا، `/api/reports/invoices/aging`، أمر `report-aging` في وحدة التحكم، لوحات معلومات HT/VAT/TTC مع بطاقات التقادم).
-- أبرز النقاط: خدمة `billing` قائمة على المكررات مع `SummarizeInvoices` (الحالة + فئات تقادم كل 14 يومًا)، أمر وحدة التحكم `report-aging`، نقطة النهاية REST `/api/reports/invoices/aging`، لوحات معلومات للويب وسطح المكتب مع بطاقة تقادم، تحديث الوثائق/الاختبارات.
+- عدد الإصدارات: 6 (2021-2025)
+- آخر تحديث: *2025-03-10 - منصة Go 1.24 مع قوائم أفضل العملاء/المنتجات* (`ClientSummaries` و`ProductSummaries`، المساران `/api/reports/invoices/clients` و`/api/reports/invoices/products`، أوامر `report-clients`/`report-products`، لوحات تعرض أفضل العملاء/المنتجات).
+- أبرز النقاط: خدمة `billing` تعتمد على المكررات وتقارير `SummarizeInvoices`/`ClientSummaries`/`ProductSummaries` (حالات، أعمار 14 يوماً، قوائم أفضل العملاء/المنتجات)، أوامر `report-status`/`report-aging`/`report-clients`/`report-products`، واجهة ServeMux لمسارات status/aging/clients/products، لوحات الويب وسطح المكتب بالأعمار وأفضل العملاء/المنتجات، وثائق/اختبارات محدثة.
 - السجل الأخير:
+  - 2025-03-10 | ترقية Go 1.24 (تقارير `ClientSummaries` و`ProductSummaries`، `/api/reports/invoices/clients` و`/api/reports/invoices/products`، أوامر `report-clients`/`report-products`، لوحات أفضل العملاء/المنتجات)
   - 2024-09-01 | ترقية Go 1.23 (فئات التقادم، `/api/reports/invoices/aging`، أمر `report-aging` في وحدة التحكم، تحديث اللوحات)
   - 2024-03-12 | Go 1.22 المكررات, ServeMux, SummarizeInvoices
   - 2023-08-22 | Go 1.21 خطوط CRUD للخطوط
