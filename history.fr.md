@@ -1,4 +1,4 @@
-﻿# Index des depots
+# Index des depots
 
 Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant leur historique recent.
 
@@ -414,13 +414,14 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## rust
 - Lien : [rust](https://github.com/AbdelKarimCI/rust)
-- Commits : 2 (2021)
-- Dernier commit : *2021-11-04 - Edition 2021 + CRUD complet* (coeur partage, CLI Clap 2 create/update/delete, API Actix-Web 3 POST/PUT/DELETE, formulaires Rocket 0.4, bureau GTK 3 actions).
-- Points cles : service en memoire RwLock, modeles serde reutilisables, donnees d'amorcage Clients/Produits/Factures, flux create/update/delete unifies.
-- Historique recent :
-  - 2021-11-04 | Edition 2021 + CRUD complet (CLI, API REST, web Rocket, bureau GTK)
+- Commits : 3 (2021-2025)
+- Dernier commit : *2025-03-31 - Migration édition 2024 & refonte multi-canaux* (service mutualisé, CLI Clap 4, API Actix-Web 4, Rocket 0.5, GTK4).
+- Points clés : service en mémoire sérialisable (BillingSnapshot), validations renforcées, CLI Clap 4 avec persistance JSON, API Actix-Web 4 avec CORS, interface Rocket 0.5, application bureau GTK4.
+- Historique récent :
+  - 2025-03-31 | Migration édition 2024 & refonte multi-canaux (service, CLI Clap 4, Actix 4, Rocket 0.5, GTK4)
+  - 2021-11-04 | Édition 2021 + CRUD complet (CLI, API REST, web Rocket, bureau GTK)
   - 2021-08-08 | Initialisation du workspace (console, API REST, web Rocket, bureau GTK)
-  - Docs : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/rust#readme)
+- Docs : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/rust#readme)
 
 ## swift
 - Lien : [swift](https://github.com/AbdelKarimCI/swift)

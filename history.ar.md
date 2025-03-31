@@ -405,13 +405,14 @@
 
 ## rust
 - الرابط: [rust](https://github.com/AbdelKarimCI/rust)
-- عدد الالتزامات: 2 (2021)
-- آخر التزام: *2021-11-04 - ترقية Rust 2021 وتغطية CRUD كاملة* (نواة مشتركة، أوامر CLI بـ Clap 2 للإنشاء/التحديث/الحذف، واجهات REST Actix-Web 3 POST/PUT/DELETE، نماذج Rocket 0.4، تطبيق GTK 3 لتغيير الحالة والحذف).
-- أبرز المزايا: خدمة في الذاكرة مع RwLock، نماذج serde قابلة لإعادة الاستخدام، بيانات تمهيدية للعملاء والمنتجات والفواتير، تدفقات CRUD موحدة عبر CLI/API/الويب/سطح المكتب.
-- أحدث التغييرات:
+- عدد الالتزامات: 3 (2021-2025)
+- أحدث التزام: *2025-03-31 - تحديث شامل لإصدار Rust 2024* (خدمة مشتركة، واجهة سطر أوامر Clap 4، واجهة Actix-Web 4، لوحة Rocket 0.5، تطبيق سطح مكتب GTK4).
+- أبرز النقاط: ملف BillingSnapshot قابل للتصدير، قواعد تحقق أكثر صرامة، CLI Clap 4 مع تخزين JSON، واجهة Actix-Web 4 مع دعم CORS، لوحة تحكم Rocket 0.5، تجربة سطح مكتب GTK4.
+- السجل الأخير:
+  - 2025-03-31 | تحديث إصدار Rust 2024 (خدمة مشتركة، CLI Clap 4، Actix 4، Rocket 0.5، GTK4)
   - 2021-11-04 | ترقية Rust 2021 وإتاحة CRUD كامل (CLI، API REST، Rocket، GTK)
   - 2021-08-08 | إنشاء مساحة العمل الأولى (وحدة سطر الأوامر، REST، Rocket، GTK)
-  - التوثيق: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/rust#readme)
+- التوثيق: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/rust#readme)
 
 ## swift
 - الرابط: [swift](https://github.com/AbdelKarimCI/swift)

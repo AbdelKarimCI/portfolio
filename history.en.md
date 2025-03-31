@@ -408,13 +408,14 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## rust
 - Link: [rust](https://github.com/AbdelKarimCI/rust)
-- Commits: 2 (2021)
-- Last commit: *2021-11-04 - Rust 2021 upgrade + full CRUD* (shared core, Clap 2 create/update/delete CLI, Actix-Web 3 POST/PUT/DELETE API, Rocket 0.4 forms, GTK 3 status/delete actions).
-- Highlights: in-memory RwLock service, reusable serde models, seeded clients/products/invoices, unified create/update/delete flows across CLI/API/web/desktop.
+- Commits: 3 (2021-2025)
+- Last commit: *2025-03-31 - Rust 2024 edition overhaul* (shared service, Clap 4 CLI, Actix-Web 4 API, Rocket 0.5 UI, GTK4 desktop).
+- Highlights: exportable BillingSnapshot, stricter validation rules, Clap 4 CLI with JSON storage, Actix-Web 4 + CORS, Rocket 0.5 dashboard, GTK4 desktop experience.
 - Recent history:
+  - 2025-03-31 | Rust 2024 edition overhaul (service, CLI Clap 4, Actix 4, Rocket 0.5, GTK4)
   - 2021-11-04 | Rust 2021 edition + full CRUD coverage
   - 2021-08-08 | Workspace bootstrap (console, REST API, Rocket web, GTK desktop)
-  - Docs: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/rust#readme)
+- Docs: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/rust#readme)
 
 ## swift
 - Link: [swift](https://github.com/AbdelKarimCI/swift)
