@@ -419,9 +419,10 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## swift
 - Link: [swift](https://github.com/AbdelKarimCI/swift)
-- Commits: 16 (2015-2024)
-- Last commit: *2024-10-04 - Swift 6.0 billing suite* (typed `throws(BillingError)`, `clients/produits` search, CLI `factures for-client` & `reports stream`, API `GET /api/reports/stream`, SwiftUI + Charts dashboard, `--stream-metrics` worker, swift-testing specs).
-- Recent history: 2024-10-04 | 2024-03-19 | 2023-09-22 | 2023-01-11 | 2022-03-15 | 2021-10-04 | 2021-05-05 | 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27.
+- Commits: 17 (2015-2025)
+- Last commit: *2025-04-11 - Swift 6.1 billing suite* (JSON snapshots across channels, CLI `snapshots export/import`, Vapor `GET/POST /api/snapshots`, Leaf `/snapshots`, worker `--import-snapshot`/`--export-snapshot`, snapshot idempotency tests).
+- Recent history: 2025-04-11 | 2024-10-04 | 2024-03-19 | 2023-09-22 | 2023-01-11 | 2022-03-15 | 2021-10-04 | 2021-05-05 | 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27.
+  - 2025-04-11 | Swift 6.1 billing suite (shared JSON snapshots, CLI `snapshots export/import`, Vapor `/api/snapshots`, Leaf `/snapshots`, worker `--import-snapshot`/`--export-snapshot`, snapshot testing)
   - 2024-10-04 | Swift 6.0 billing suite (typed `throws(BillingError)`, `searchClients`/`searchProduits`, `metricsStream`, CLI `reports stream`, SwiftUI + Charts analytics, worker `--stream-metrics`)
   - 2024-03-19 | Swift 5.10 billing suite (FactureTotals, CLI `factures totals --tva`, API totals endpoint, SwiftUI TVA slider, worker `--tva`, invalid line tests)
   - 2023-09-22 | Swift 5.9 billing suite (CLI `clients details`, `produits details`, `factures show`, Vapor 4.74 API `AsyncStream.makeStream`, Observation desktop app, worker `withThrowingDiscardingTaskGroup`)

@@ -1,4 +1,4 @@
-﻿# فهرس المستودعات
+# فهرس المستودعات
 
 يعرض هذا الملف جميع المستودعات النشطة (بها التزام واحد على الأقل) ويسلط الضوء على أحدث التغييرات.
 
@@ -416,9 +416,10 @@
 
 ## swift
 - الرابط: [swift](https://github.com/AbdelKarimCI/swift)
-- عدد الالتزامات: 16 (2015-2024)
-- آخر التزام: *2024-10-04 - حزمة Swift 6.0* (بحث `clients/produits`, أوامر `factures for-client` و `reports stream`, واجهة `GET /api/reports/stream`, لوحة SwiftUI + Charts، عامل `--stream-metrics`, اختبارات swift-testing).
-- التاريخ الحديث: 2024-10-04 | 2024-03-19 | 2023-09-22 | 2023-01-11 | 2022-03-15 | 2021-10-04 | 2021-05-05 | 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27.
+- عدد الالتزامات: 17 (2015-2025)
+- آخر التحديث: *2025-04-11 - جناح Swift 6.1* (لقطات JSON متعددة القنوات، أوامر CLI  `snapshots export/import`, واجهة Vapor `GET/POST /api/snapshots`, صفحة Leaf `/snapshots`, عامل `--import-snapshot`/`--export-snapshot`, اختبارات اللقطات). 
+- السجل الحديث: 2025-04-11 | 2024-10-04 | 2024-03-19 | 2023-09-22 | 2023-01-11 | 2022-03-15 | 2021-10-04 | 2021-05-05 | 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27.
+  - 2025-04-11 | جناح Swift 6.1 (لقطات JSON مشتركة، أوامر CLI  `snapshots export/import`, واجهة Vapor `/api/snapshots`, صفحة Leaf `/snapshots`, عامل `--import-snapshot`/`--export-snapshot`, اختبارات اللقطات) 
   - 2024-10-04 | حزمة Swift 6.0 (أخطاء `throws(BillingError)`، بحث `searchClients`/`searchProduits`، تدفق `metricsStream`، أوامر CLI `reports stream`، لوحة SwiftUI + Charts، عامل `--stream-metrics`)
   - 2024-03-19 | حزمة فوترة Swift 5.10 (FactureTotals، واجهة CLI  `factures totals --tva`, نقطة نهاية API totals، منزلق TVA في SwiftUI، عامل `--tva`, اختبارات للأسطر غير الصالحة) 
   - 2023-09-22 | مجموعة الفوترة Swift 5.9 (واجهة CLI `clients details`, `produits details`, `factures show`, واجهة Vapor 4.74 مع `AsyncStream.makeStream`, تطبيق Observation لسطح المكتب، عامل `withThrowingDiscardingTaskGroup`)
@@ -435,7 +436,6 @@
   - 2016-09-14 | الترقية إلى Swift 3.0
   - 2015-10-27 | الترقية إلى Swift 2.0
   - 2015-07-29 | عميل WebApiApp في Swift 1.2
-- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/swift#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## vue
 - المستودع: [vue](https://github.com/AbdelKarimCI/vue)
