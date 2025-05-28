@@ -370,10 +370,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## r
 - Lien : [r](https://github.com/AbdelKarimCI/r)
-- Commits : 2 (2021-2024)
-- Dernier commit : *2024-06-27 - Migration R 4.4.0 et CRUD complet multi-canaux* (socle `scripts/billing_store.R`, CLI CRUD, Shiny enrichi, API plumber, bureau tcltk).
-- Points cles : persistence CSV unifiee, generation d identifiants via pipe `_`, CLI CRUD (clients/produits/factures/lignes), dashboard Shiny + analytics, API REST et bureau tcltk.
+- Commits : 3 (2021-2025)
+- Dernier commit : *2025-05-28 - Migration R 4.5 et hub analytique complet* (upgrade R 4.5, namespace CLI analytics, endpoints plumber `/reports`, onglet Shiny Insights, popup tcltk, rapport R Markdown).
+- Points cles : analytics unifies sur le socle commun, commandes CLI analytics, suite REST `/reports`, onglet Shiny Insights, popup tcltk, rapport R Markdown.
 - Historique recent :
+  - 2025-05-28 | Migration R 4.5 avec analytics consolides (namespace console, endpoints plumber `/reports`, onglet Shiny Insights, popup tcltk, rapport R Markdown).
   - 2024-06-27 | Migration R 4.4.0, store commun, refonte console/API/Shiny/tcltk en CRUD complet.
   - 2021-07-31 | Version initiale (scripts console et R6, dashboard Shiny, API plumber, tcltk, R Markdown)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/r#readme)

@@ -364,10 +364,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## r
 - Link: [r](https://github.com/AbdelKarimCI/r)
-- Commits: 2 (2021-2024)
-- Last commit: *2024-06-27 - R 4.4.0 upgrade with unified store and full CRUD* (`scripts/billing_store.R`, CRUD CLI, richer Shiny dashboard, expanded plumber API, tcltk workspace).
-- Highlights: shared CSV store with `_` pipeline helpers, CRUD coverage (clients/products/invoices/lines), Shiny analytics, REST API, desktop tooling.
+- Commits: 3 (2021-2025)
+- Last commit: *2025-05-28 - R 4.5 analytics expansion across every channel* (R 4.5 upgrade, analytics CLI namespace, `/reports/*` plumber endpoints, Shiny Insights tab, tcltk dashboard popup, R Markdown highlights).
+- Highlights: shared store powering analytics, CLI `analytics` commands, REST `/reports` suite, Shiny Insights hub, tcltk dashboard popup, R Markdown insights.
 - Recent history:
+  - 2025-05-28 | R 4.5 upgrade with consolidated analytics (console namespace, plumber `/reports`, Shiny Insights, tcltk dashboard, R Markdown updates).
   - 2024-06-27 | R 4.4.0 migration, shared store, console/API/Shiny/tcltk rewritten for full CRUD.
   - 2021-07-31 | Initial release (console utility, R6 models, Shiny dashboard, plumber API, tcltk desktop, R Markdown report)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/r#readme)

@@ -362,13 +362,14 @@
 
 ## r
 - الرابط: [r](https://github.com/AbdelKarimCI/r)
-- عدد الالتزامات: 2 (2021-2024)
-- آخر التزام: *2024-06-27 - ترقية R 4.4.0 وتوحيد التخزين مع CRUD كامل* (`scripts/billing_store.R`، واجهة أوامر CRUD، لوحة Shiny موسعة، واجهة plumber أوسع، تطبيق tcltk متعدد النوافذ).
-- أبرز النقاط: مخزن CSV موحد مع دعم `_` في خطوط الأنابيب، تغطية كاملة لعمليات CRUD (العملاء/المنتجات/الفواتير/تفاصيل الفاتورة)، تحليلات Shiny، واجهة REST، تطبيق سطح مكتب.
+- عدد الالتزامات: 3 (2021-2025)
+- آخر تحديث: *2025-05-28 - ترقية R 4.5 مع توسعة تحليلات شاملة* (ترقية R 4.5، مساحة أوامر CLI analytics، مسارات plumber /reports، تبويب Shiny Insights، نافذة tcltk للوحة المعلومات، تحديثات تقرير R Markdown).
+- أبرز النقاط: مخزن موحد يدعم التحليلات، أوامر CLI analytics، مجموعة REST /reports، تبويب Shiny Insights، نافذة tcltk التحليلية، تقرير R Markdown محدث.
 - السجل الحديث:
+  - 2025-05-28 | ترقية R 4.5 مع تحليلات موحدة (مساحة console analytics، مسارات plumber /reports، تبويب Shiny Insights، نافذة tcltk للوحة المعلومات، تحديثات R Markdown).
   - 2024-06-27 | ترقية R 4.4.0 مع مخزن مشترك وإعادة بناء console/API/Shiny/tcltk لدعم CRUD كامل.
   - 2021-07-31 | الإصدار الأول (أداة سطر أوامر، نماذج R6، لوحة Shiny، واجهة plumber، تطبيق tcltk، تقرير R Markdown)
-- التوثيق / API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/r#readme) 
+- التوثيق / API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/r#readme)
 
 ## react
 - الرابط: [react](https://github.com/AbdelKarimCI/react)
@@ -455,4 +456,3 @@
 - الوثائق / الواجهات:
 [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
