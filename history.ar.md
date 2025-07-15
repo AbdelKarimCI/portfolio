@@ -1,4 +1,4 @@
-# فهرس المستودعات
+﻿# فهرس المستودعات
 
 يعرض هذا الملف جميع المستودعات النشطة (بها التزام واحد على الأقل) ويسلط الضوء على أحدث التغييرات.
 
@@ -39,17 +39,18 @@
 
 ## angular
 - الرابط: [angular](https://github.com/AbdelKarimCI/angular)
-- عدد الالتزامات: 18 (2014-2025)
-- آخر تحديث: *2025-01-05 - حزمة Angular 19 متعددة المنصات* (CLI 19، TypeScript 5.6، تحليلات وبيانات وصفية لحظية عبر الإشارات، مسار `/api/meta`، أمر وحدة التحكم `billing meta`، Electron 31 يعرض `getMetadata()`).
-- أبرز النقاط: تطبيق Angular 19 مستقل (مخزن signals/computed لتحليلات ولوحة بيانات وصفية، قوالب `@if/@switch/@for/@defer`, `provideClientHydration(withEventReplay())`, مجمع `application`)، واجهة Node/Express 4.18 مع التحليلات والبيانات الوصفية (`/api/meta`)، وحدة أوامر TypeScript `billing meta`، غلاف Electron 31 يشارك `BillingDataStore` والنماذج المشتركة (`shared/`).
-- السجل الأخير:
-    - 2025-01-05 | Angular 19 (تحليلات وبيانات وصفية معتمدة على الإشارات، مسار `/api/meta`، أمر `billing meta`، Electron 31 يعرض `getMetadata()`)
-  - 2024-08-13 | Angular 18 (نماذج مدفوعة بالإشارات مع `effect`، انتقالات العرض، منشئ `application`، Electron 29)
-  - 2023-11-14 | Angular 17 (مخزن signals، تدفق تحكم جديد، `@defer`, ApplicationConfig، Electron 25)
-  - 2023-05-04 | Angular 16 (الإشارات، `takeUntilDestroyed`, CRUD لتفاصيل الفاتورة، أوامر CLI `factures details *`)
-  - 2022-12-12 | حزمة Angular 15 متعددة المنصات (مكونات مستقلة، واجهة تحليلات، CLI أغنى)
-  - 2022-06-09 | حزمة Angular 14 متعددة المنصات (نماذج معنونة، `inject()`، Express 4.18)
-  - 2021-11-08 | حزمة Angular 13 متعددة المنصات (ويب/API/CLI/سطح مكتب)
+- عدد الالتزامات: 19 (2014-2025)
+- آخر التزام: *2025-02-15 - حزمة Angular 20 متعددة المنصات* (CLI 20، TypeScript 5.7، RxJS 7.9، جسر billingDesktop تلقائي، حقل source في بيانات التعريف، شارة runtime في الواجهة ووحدة التحكم).
+- نقاط رئيسية: تطبيق Angular 20 مستقل (signals/computed، قوالب @if/@switch/@for/@defer، provideViewTransitions()، provideClientHydration(withEventReplay())، شارة runtime)، واجهة Node/Express 4.18 مع تحليلات وبيانات تعريف source، وحدة التحكم billing meta تعرض Source runtime، غلاف Electron 31 يصدّر billingDesktop، مجال مشترك shared/.
+- السجل الحديث:
+  - 2025-02-15 | Angular 20 (جسر billingDesktop، بيانات تعريف source، شارة runtime، TypeScript 5.7، RxJS 7.9)
+  - 2025-01-05 | Angular 19 (تحليلات وبيانات تعريف تعتمد على signals، نهاية /api/meta، أمر billing meta، Electron 31 يصدّر getMetadata())
+  - 2024-08-13 | Angular 18 (نماذج signals مع effect، انتقالات الواجهة، builder application، Electron 29)
+  - 2023-11-14 | Angular 17 (مخزن signals، تدفق قوالب جديد، @defer، ApplicationConfig، Electron 25)
+  - 2023-05-04 | Angular 16 (signals، 	akeUntilDestroyed، CRUD لتفاصيل الفاتورة، CLI factures details *)
+  - 2022-12-12 | Angular 15 متعددة المنصات (standalone، واجهة تحليلات، CLI موسعة)
+  - 2022-06-09 | Angular 14 متعددة المنصات (نماذج typed، inject()، Express 4.18)
+  - 2021-11-08 | Angular 13 متعددة المنصات (ويب/API/وحدة تحكم/سطح مكتب)
   - 2021-06-07 | الترقية إلى Angular 12
   - 2020-11-26 | الترقية إلى Angular 11
   - 2020-08-07 | الترقية إلى Angular 10
@@ -58,10 +59,9 @@
   - 2018-10-25 | الترقية إلى Angular 7
   - 2018-05-30 | الترقية إلى Angular 6
   - 2017-11-28 | الترقية إلى Angular 5 (HttpClient، CLI 1.5، RxJS 5.5)
-  - 2017-04-05 | الترقية إلى Angular 4 واعتماد Angular CLI
+  - 2017-04-05 | الترقية إلى Angular 4 واستخدام Angular CLI
   - 2016-09-30 | الترقية إلى Angular 2
-- الوثائق/واجهة البرمجة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
+- المستندات/واجهات البرمجة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 ## arcgis
 - الرابط: [arcgis](https://github.com/AbdelKarimCI/arcgis)
 - آخر تحديث: 2024-01-15 - معرض متعدد المنصات (React/Angular/Vue، Android Java/Kotlin، JavaFX، SwiftUI، WPF، GeoBlazor، MAUI، لوحة ArcGIS JS).
@@ -456,3 +456,4 @@
 - الوثائق / الواجهات:
 [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+

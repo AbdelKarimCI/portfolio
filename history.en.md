@@ -30,16 +30,17 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## angular
 - Link: [angular](https://github.com/AbdelKarimCI/angular)
-- Commits: 18 (2014-2025)
-- Last commit: *2025-01-05 - Angular 19 multi-platform suite* (CLI 19, TypeScript 5.6, signal-powered analytics & metadata, `/api/meta` endpoint, `billing meta` console command, Electron 31 exposing `getMetadata()`).
-- Key points: Angular 19 standalone SPA (signal/computed store for analytics + metadata banner, block templates `@if/@switch/@for/@defer`, `provideClientHydration(withEventReplay())`, `application` builder), Node/Express 4.18 API with analytics + metadata (`/api/meta`), TypeScript CLI `billing meta`, Electron 31 shell sharing `BillingDataStore`, shared models/store (`shared/`).
+- Commits: 19 (2014-2025)
+- Last commit: *2025-02-15 - Angular 20 multi-platform suite* (CLI 20, TypeScript 5.7, RxJS 7.9, automatic billingDesktop bridge, metadata source, runtime badge in SPA and console).
+- Key points: Angular 20 standalone SPA (signal/computed store, block templates @if/@switch/@for/@defer, provideViewTransitions(), provideClientHydration(withEventReplay()), runtime badge), Node/Express 4.18 API with analytics and metadata source, TypeScript CLI billing meta (prints Source runtime), Electron 31 shell exposing billingDesktop, shared domain/store (shared/).
 - Recent history:
-    - 2025-01-05 | Angular 19 (signal-driven analytics & metadata, `/api/meta`, `billing meta`, Electron 31 exposing `getMetadata()`)
+  - 2025-02-15 | Angular 20 (desktop billingDesktop bridge, metadata source, runtime badge, TypeScript 5.7, RxJS 7.9)
+  - 2025-01-05 | Angular 19 (signal-driven analytics & metadata, /api/meta, billing meta, Electron 31 exposing getMetadata())
   - 2024-08-13 | Angular 18 (signal-driven forms with effect, view transitions, builder application, Electron 29)
-  - 2023-11-14 | Angular 17 (signal store, new control flow, `@defer`, ApplicationConfig, Electron 25)
-  - 2023-05-04 | Angular 16 (signals, takeUntilDestroyed, invoice detail CRUD, CLI `factures details *`)
+  - 2023-11-14 | Angular 17 (signal store, new control flow, @defer, ApplicationConfig, Electron 25)
+  - 2023-05-04 | Angular 16 (signals, takeUntilDestroyed, invoice detail CRUD, CLI factures details *)
   - 2022-12-12 | Angular 15 multi-platform suite (standalone, analytics API, richer CLI)
-  - 2022-06-09 | Angular 14 multi-platform suite (typed forms, `inject()`, Express 4.18)
+  - 2022-06-09 | Angular 14 multi-platform suite (typed forms, inject(), Express 4.18)
   - 2021-11-08 | Angular 13 multi-platform billing suite (web/API/CLI/desktop)
   - 2021-06-07 | Upgrade to Angular 12
   - 2020-11-26 | Upgrade to Angular 11
@@ -52,7 +53,6 @@ This portfolio lists every active repository and highlights recent activity.
   - 2017-04-05 | Upgrade to Angular 4 and Angular CLI
   - 2016-09-30 | Upgrade to Angular 2
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
 ## arcgis
 - Link: [arcgis](https://github.com/AbdelKarimCI/arcgis)
 - Last update: 2024-01-15 - cross-platform gallery (React/Angular/Vue, Android Java/Kotlin, JavaFX, SwiftUI, WPF, GeoBlazor, MAUI, ArcGIS JS dashboard).
@@ -460,3 +460,4 @@ This portfolio lists every active repository and highlights recent activity.
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## nextjs
+

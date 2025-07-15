@@ -1,4 +1,4 @@
-# Index des depots
+﻿# Index des depots
 
 Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant leur historique recent.
 
@@ -38,16 +38,17 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## angular
 - Lien : [angular](https://github.com/AbdelKarimCI/angular)
-- Commits : 18 (2014-2025)
-- Dernier commit : *2025-01-05 - Suite Angular 19 multi-plateforme* (CLI 19, TypeScript 5.6, analytics et metadonnees en temps reel via signaux, endpoint `/api/meta`, commande console `billing meta`, Electron 31 exposant `getMetadata()`).
-- Points cles : SPA Angular 19 autonome (signals/computed pour analytics + bandeau metadonnees, gabarits `@if/@switch/@for/@defer`, `provideClientHydration(withEventReplay())`, builder `application`), API Node/Express 4.18 avec analytics et metadonnees (`/api/meta`), CLI TypeScript `billing meta`, shell Electron 31 partageant `BillingDataStore`, modeles et magasin communs (`shared/`).
-- Historique récent :
-  - 2025-01-05 | Angular 19 (analytics + metadonnees par signaux, endpoint `/api/meta`, console `billing meta`, Electron 31 expose `getMetadata()`)
-  - 2024-08-13 | Angular 18 (formulaires pilotés par signaux avec effect, transitions de vues, builder application, Electron 29)
-  - 2023-11-14 | Angular 17 (magasin de signaux, nouveau contrôle de flux, `@defer`, ApplicationConfig, Electron 25)
-  - 2023-05-04 | Angular 16 (signaux, takeUntilDestroyed, CRUD détails, CLI `factures details *`)
+- Commits : 19 (2014-2025)
+- Dernier commit : *2025-02-15 - Suite Angular 20 multi-plateforme* (CLI 20, TypeScript 5.7, RxJS 7.9, pont desktop billingDesktop auto, metadonnees source, badge runtime dans la SPA et la console).
+- Points cles : SPA Angular 20 autonome (signals/computed, gabarits @if/@switch/@for/@defer, provideViewTransitions(), provideClientHydration(withEventReplay()), badge runtime), API Node/Express 4.18 avec analytics et metadonnees source, CLI TypeScript billing meta (affiche Source runtime), shell Electron 31 exposant billingDesktop, domaine commun shared/.
+- Historique recent :
+  - 2025-02-15 | Angular 20 (pont desktop billingDesktop, metadonnees source, badge runtime, TypeScript 5.7, RxJS 7.9)
+  - 2025-01-05 | Angular 19 (analytics + metadonnees par signaux, endpoint /api/meta, console billing meta, Electron 31 expose getMetadata())
+  - 2024-08-13 | Angular 18 (formulaires pilotes par signaux avec effect, transitions de vues, builder application, Electron 29)
+  - 2023-11-14 | Angular 17 (magasin de signaux, nouveau controle de flux, @defer, ApplicationConfig, Electron 25)
+  - 2023-05-04 | Angular 16 (signaux, takeUntilDestroyed, CRUD details, CLI factures details *)
   - 2022-12-12 | Suite Angular 15 multi-plateforme (standalone, analytics API, CLI enrichie)
-  - 2022-06-09 | Suite Angular 14 multi-plateforme (formulaires typés, API `inject`, Express 4.18)
+  - 2022-06-09 | Suite Angular 14 multi-plateforme (formulaires types, API inject, Express 4.18)
   - 2021-11-08 | Suite Angular 13 multi-plateforme (web/API/console/desktop)
   - 2021-06-07 | Migration vers Angular 12
   - 2020-11-26 | Migration vers Angular 11
@@ -60,7 +61,6 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2017-04-05 | Migration vers Angular 4 et utilisation du Angular CLI
   - 2016-09-30 | Migration Angular 2
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
 ## arcgis
 - Lien : [arcgis](https://github.com/AbdelKarimCI/arcgis)
 - Derniere mise a jour : 2024-01-15 - galerie multi-technologies (React/Angular/Vue, Android Java/Kotlin, JavaFX, SwiftUI, WPF, GeoBlazor, MAUI, dashboard ArcGIS JS).
