@@ -146,10 +146,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## clean architecture
 - Lien : [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
-- Commits : 10 (2018-2024)
-- Dernier commit : *2024-10-21 - Ardalis Clean Architecture .NET 8* (template v9.3.0, endpoints FastEndpoints pour les lignes de facture, événements de domaine MailKit/Logging, infrastructure unifiée et documentation mise à jour).
-- Points clés : use cases MediatR (CleanArchitecture.UseCases) enrichis du module FactureLignes, événements de domaine via Ardalis.SharedKernel (MailKit ou journal), infrastructure EF Core 8 centralisée dans AddInfrastructure (options Email, Serilog, SMTP/logging), API FastEndpoints + MVC/Console/WPF couvrant le CRUD des lignes, centralisation des packages (Directory.Build/Packages).
+- Commits : 11 (2018-2025)
+- Dernier commit : *2025-08-14 - Ardalis Clean Architecture .NET 9* (template v10.1.1, FastEndpoints 6.2 + Aspire AppHost, suppression d Autofac, AddInfrastructure DI natif + MediatR 12.5, EF Core 9 SQLite, docs/portfolio ajoutes)
+- Points cles : use cases MediatR (CleanArchitecture.UseCases + module FactureLignes), pipeline Ardalis.SharedKernel 3.x (MailKit ou logging), AddInfrastructure DI natif (EF Core 9, EmailOptions, seeding), FastEndpoints 6.2 + Aspire AppHost, MVC/Console/WPF alignes.
 - Historique récent :
+  - 2025-08-14 | Ardalis Clean Architecture .NET 9 (template v10.1.1, FastEndpoints 6.2 + Aspire AppHost, AddInfrastructure DI natif + MediatR 12.5, EF Core 9 SQLite, docs/portfolio ajoutes)
   - 2024-10-21 | Ardalis Clean Architecture .NET 8 (template v9.3.0, FastEndpoints /api/factures/{id}/lignes, événements de domaine + MailKit/Logging, infrastructure unifiée, docs/portfolio mis à jour)
   - 2023-09-18 | Ardalis Clean Architecture .NET 7 (template v8, FastEndpoints, use cases, EF Core 7 SQLite seed, central package management)
   - 2022-09-12 | Ardalis Clean Architecture .NET 6 (Minimal hosting, `/api/dashboard`, console/WPF enrichis, docs mises à jour)

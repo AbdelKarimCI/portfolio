@@ -138,10 +138,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## clean architecture
 - Link : [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
-- Commits: 10 (2018-2024)
-- Last commit: *2024-10-21 - Ardalis Clean Architecture .NET 8* (template v9.3.0 migration, FastEndpoints invoice-line routes, domain events with MailKit/Logging email, unified infrastructure and documentation refresh).
-- Key points: MediatR use cases (CleanArchitecture.UseCases) extended with the FactureLignes module, Ardalis.SharedKernel domain events (MailKit or logging sender), EF Core 8 infrastructure centralized via AddInfrastructure (Email options, Serilog, SMTP/logging), FastEndpoints API plus MVC/Console/WPF clients covering line-level CRUD, centralized package governance (Directory.Build/Packages).
+- Commits: 11 (2018-2025)
+- Last commit: *2025-08-14 - Ardalis Clean Architecture .NET 9* (template v10.1.1, FastEndpoints 6.2 + Aspire AppHost, built-in DI AddInfrastructure + MediatR 12.5, EF Core 9 SQLite, docs/portfolio refresh).
+- Key points: MediatR use cases (CleanArchitecture.UseCases + FactureLignes) with Ardalis.SharedKernel 3.x domain events (MailKit or logging), AddInfrastructure on native DI (EF Core 9, EmailOptions, seeding), FastEndpoints 6.2 + Aspire AppHost orchestration, MVC/Console/WPF clients kept in sync.
 - Recent history:
+  - 2025-08-14 | Ardalis Clean Architecture .NET 9 (template v10.1.1, FastEndpoints 6.2 + Aspire AppHost, built-in DI AddInfrastructure + MediatR 12.5, EF Core 9 SQLite, docs/portfolio refresh)
   - 2024-10-21 | Ardalis Clean Architecture .NET 8 (template v9.3.0, FastEndpoints /api/factures/{id}/lignes, domain events + MailKit/Logging email, unified infrastructure, docs/portfolio refresh)
   - 2023-09-18 | Ardalis Clean Architecture .NET 7 (template v8, FastEndpoints, use cases, EF Core 7 SQLite seed, central package management)
   - 2022-09-12 | Ardalis Clean Architecture on .NET 6 (minimal hosting, `/api/dashboard`, refreshed console/WPF, documentation updates)

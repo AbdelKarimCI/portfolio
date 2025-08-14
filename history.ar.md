@@ -146,10 +146,11 @@
 
 ## clean architecture
 - الرابط: [clean architecture](https://github.com/AbdelKarimCI/clean-architecture)
-- عدد الالتزامات: 10 (2018-2024)
-- آخر تحديث: *2024-10-21 - Ardalis Clean Architecture .NET 8* (ترقية النموذج إلى v9.3.0 مع مسارات FastEndpoints لتفاصيل الفواتير، وأحداث نطاق تربط MailKit أو التسجيل، وتحديث للبنية التحتية والوثائق).
-- النقاط البارزة: حالات استخدام MediatR (CleanArchitecture.UseCases) الموسعة بوحدة FactureLignes، أحداث نطاق عبر Ardalis.SharedKernel (مرسل بريد MailKit أو مرسل سجلات)، بنية EF Core 8 موحدة عبر AddInfrastructure (خيارات البريد، Serilog، SMTP/logging)، واستعمال FastEndpoints مع تطبيقات MVC/Console/WPF لتغطية CRUD التفصيلي، إلى جانب إدارة مركزية للحزم (Directory.Build/Packages).
+- عدد الالتزامات: 11 (2018-2025)
+- آخر التحديث: *2025-08-14 - Ardalis Clean Architecture .NET 9* (قالب v10.1.1، FastEndpoints 6.2 مع Aspire AppHost، AddInfrastructure بحاوية .NET المدمجة + MediatR 12.5، EF Core 9 SQLite، تحديث التوثيق/الملف التعريفي).
+- أبرز النقاط: حالات الاستخدام MediatR (CleanArchitecture.UseCases + FactureLignes) مع Ardalis.SharedKernel 3.x (MailKit أو التسجيل)، AddInfrastructure على DI المدمجة (EF Core 9، EmailOptions، seeding)، FastEndpoints 6.2 + Aspire AppHost، عملاء MVC/Console/WPF متزامنون.
 - السجل الحديث:
+  - 2025-08-14 | Ardalis Clean Architecture .NET 9 (قالب v10.1.1، FastEndpoints 6.2 + Aspire AppHost، AddInfrastructure بحاوية .NET المدمجة + MediatR 12.5، EF Core 9 SQLite، تحديث التوثيق/الملف التعريفي)
   - 2024-10-21 | Ardalis Clean Architecture .NET 8 (نموذج v9.3.0، مسارات /api/factures/{id}/lignes، أحداث نطاق + MailKit/Logging، بنية موحدة، تحديث الوثائق والملف التعريفي)
   - 2023-09-18 | Ardalis Clean Architecture لـ .NET 7 (القالب v8، FastEndpoints، حالات الاستخدام، EF Core 7 مع بذور SQLite، إدارة حزم مركزية)
   - 2022-09-12 | Ardalis Clean Architecture .NET 6 (استضافة minimal، /api/dashboard, تحسينات وحدة التحكم/WPF، تحديث الوثائق)
