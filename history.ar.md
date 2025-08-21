@@ -4,10 +4,11 @@
 
 ## abp
 - الرابط: [abp](https://github.com/AbdelKarimCI/abp)
-- عدد الالتزامات: 10 (2019-2024)
-- أحدث التزام: *2024-09-16 - ترحيل حل الفوترة ABP 8.3* (.NET 8، Angular 17، لوحة معلومات تحليلية مشتركة، واجهات وحدة التحكم وWPF محدّثة).
-- أبرز النقاط: منصة ABP 8.3 (Domain/Contracts/Application/EF/HttpApi/Web)، واجهة REST + MVC + تطبيق Angular 17 SPA، عروض توضيحية بوحدة تحكم .NET 8 وWPF مع تحليلات، تخزين SQL Blob، دعم لغوي fr/en/ar.
+- عدد الالتزامات: 11 (2019-2025)
+- أحدث التزام: *2025-08-21 - ترقية حل الفوترة ABP 9.3* (Angular 18، تطبيق Blazor WebApp بمكتبة MudBlazor، عامل إرسال تلقائي، مرونة عبر Polly).
+- أبرز النقاط: منصة ABP 9.3 (طبقات Domain/Contracts/Application/EF/HttpApi/Web/Blazor/Worker)، واجهات REST + MVC + SPA بـ Angular 18، تطبيق Blazor WebApp باستخدام MudBlazor، عامل خلفي .NET 8، تحليلات عبر سطر الأوامر وWPF، تخزين Blob على SQL، دعم لغوي fr/en/ar.
 - السجل الأخير:
+  - 2025-08-21 | ABP 9.3 (Angular 18، Blazor WebApp، عامل إرسال تلقائي، مرونة Polly)
   - 2024-09-16 | ABP 8.3 (.NET 8، Angular 17، لوحة معلومات تحليلية مشتركة، وحدة تحكم وWPF محدّثتان)
   - 2023-10-26 | ABP 7.4 (.NET 7، Angular 16، CRUD كامل متعدد التطبيقات، خدمة Detail)
   - 2023-10-10 | ترقية إلى ABP 8.4.0، .NET 7، لوحة موحدة عبر MVC/Angular/واجهة سطر الأوامر/WPF
@@ -457,4 +458,5 @@
 - الوثائق / الواجهات:
 [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
 

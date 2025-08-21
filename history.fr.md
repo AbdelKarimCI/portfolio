@@ -4,10 +4,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## abp
 - Lien : [abp](https://github.com/AbdelKarimCI/abp)
-- Commits : 10 (2019-2024)
-- Dernier commit : *2024-09-16 - Migration Facturation ABP 8.3* (.NET 8, Angular 17, tableau de bord analytique partagé, console & WPF modernisés).
-- Points clés : plateforme ABP 8.3 (Domain/Contracts/Application/EF/HttpApi/Web), API REST + MVC + SPA Angular 17, démonstrateurs console .NET 8 et WPF avec analytics, stockage Blob SQL, localisation fr/en/ar.
+- Commits : 11 (2019-2025)
+- Dernier commit : *2025-08-21 - Migration Facturation ABP 9.3* (Angular 18, Blazor WebApp MudBlazor, worker d’envoi auto, résilience Polly).
+- Points clés : plateforme ABP 9.3 (Domain/Contracts/Application/EF/HttpApi/Web/Blazor/Worker), API REST + MVC + SPA Angular 18, Blazor WebApp MudBlazor, worker .NET 8, console/WPF analytics, stockage Blob SQL, localisation fr/en/ar.
 - Historique récent :
+  - 2025-08-21 | ABP 9.3 (Angular 18, Blazor WebApp, worker auto, résilience Polly)
   - 2024-09-16 | ABP 8.3 (.NET 8, Angular 17, dashboard analytique partagé, console & WPF revisités)
   - 2023-10-26 | ABP 7.4 (.NET 7, Angular 16, CRUD multi-app, DetailFacture service)
   - 2022-10-16 | ABP 6.0 (.NET 6, Angular 14, console + WPF enrichies)
@@ -465,3 +466,4 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2016-11-15 | Migration vers Vue 2
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+

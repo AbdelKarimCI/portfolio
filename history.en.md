@@ -4,10 +4,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## abp
 - Link: [abp](https://github.com/AbdelKarimCI/abp)
-- Commits: 10 (2019-2024)
-- Last commit: *2024-09-16 - Billing upgrade to ABP 8.3* (.NET 8, Angular 17, shared analytics dashboard, refreshed console/WPF clients).
-- Highlights: ABP 8.3 modular stack (Domain/Contracts/Application/EF/HttpApi/Web), REST API + MVC + Angular 17 SPA, .NET 8 console analytics scenario and WPF dashboard, SQL Blob storage, fr/en/ar localisation.
+- Commits: 11 (2019-2025)
+- Latest commit: *2025-08-21 - ABP 9.3 billing migration* (Angular 18, MudBlazor Blazor WebApp, automated delivery worker, Polly resilience).
+- Highlights: ABP 9.3 platform (Domain/Contracts/Application/EF/HttpApi/Web/Blazor/Worker), REST API + MVC + Angular 18 SPA, MudBlazor-powered Blazor WebApp, .NET 8 worker, console/WPF analytics, SQL Blob storage, fr/en/ar localisation.
 - Recent history:
+  - 2025-08-21 | ABP 9.3 (Angular 18, Blazor WebApp, automated worker, Polly resilience)
   - 2024-09-16 | ABP 8.3 (.NET 8, Angular 17, shared analytics dashboard, refreshed console & WPF)
   - 2023-10-26 | ABP 7.4 (.NET 7, Angular 16, multi-app CRUD, Detail service)
   - 2022-10-16 | ABP 6.0 (.NET 6, Angular 14, console + WPF enhancements)
