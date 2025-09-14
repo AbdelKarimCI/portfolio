@@ -74,10 +74,11 @@
 
 ## aspnetboilerplate
 - الرابط: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
-- عدد الالتزامات: 6 (2018-2024)
-- أحدث التزام: *2024-11-12 - الترقية إلى ASP.NET Boilerplate 9.4.2 / .NET 8 مع وحدات تحكم REST وSwagger وAngular 18.*
-- أبرز النقاط: ABP 9.4.2 عبر الطبقات الأساسية/التطبيق/EF/web، وحدات تحكم REST جديدة تحت `api/billing/**` مع Swagger وملفات `.http` تجريبية، عميل HTTP مشترك على net8 لكل من Angular 18 ووحدات التحكم/تطبيقات WPF على net8.
-- الخط الزمني الحديث:
+- عدد الالتزامات: 7 (2018-2025)
+- أحدث التزام: *2025-09-14 - تحديث الفوترة ABP 10.3 / .NET 9* (واجهات REST مدركة للثقافة، مساواة تدقيق LastModifier، توثيق باللغات fr/en/ar).
+- أبرز النقاط: منصة ABP 10.3 على .NET 9 (EF Core 9.0.8، C# 13) تغطي طبقات Domain/Application/EF/Web، نقطة الثقافة `api/billing/localization/context` مع دعم ترويسة `X-Abp-Culture`، عميل HTTP مشترك على net9 يغذي MVC وAngular 18 وسطر الأوامر وWPF والعامل وخدمات `.http`.
+- السجل الأخير:
+  - 2025-09-14 | ABP 10.3، .NET 9، نقطة سياق الثقافة، تدفق `X-Abp-Culture`، تدقيق LastModifierUserId، تحديث الوثائق.
   - 2024-11-12 | ترقية إلى ABP 9.4.2 و.NET 8، وحدات تحكم REST جديدة، Swagger، Angular 18، عملاء net8.
   - 2022-10-24 | ترقية ABP 7.4.0، EF Core 6.0.10، Angular 14، دعم حالة المنتج، تحسينات MVC/WPF/Console
   - 2022-02-08 | ترقية إلى ABP 6.6.1 و .NET 6 و Angular 13 مع إضافة عملاء وحدة التحكم وWPF
@@ -458,5 +459,3 @@
 - الوثائق / الواجهات:
 [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
 - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-

@@ -65,10 +65,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## aspnetboilerplate
 - Link: [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
-- Commits: 6 (2018-2024)
-- Last commit: *2024-11-12 - Upgrade to ASP.NET Boilerplate 9.4.2 / .NET 8 with REST controllers & Swagger, Angular 18.*
-- Highlights: ABP 9.4.2 across core/app/EF/web, new `api/billing/**` REST controllers with Swagger and `.http` samples, shared net8 HTTP client with Angular 18 and net8 console/WPF.
+- Commits: 7 (2018-2025)
+- Last commit: *2025-09-14 - ABP 10.3 / .NET 9 billing refresh* (culture-aware REST, LastModifier audit parity, docs in fr/en/ar).
+- Highlights: ABP 10.3 on .NET 9 (EF Core 9.0.8, C# 13) spanning Domain/Application/EF/Web, culture endpoint `api/billing/localization/context` with `X-Abp-Culture` support, shared net9 HTTP client powering MVC, Angular 18, console, WPF, worker and `.http` samples.
 - Recent timeline:
+  - 2025-09-14 | ABP 10.3, .NET 9, culture context endpoint, `X-Abp-Culture` flow, LastModifierUserId audits, docs refresh.
   - 2024-11-12 | Upgrade to ABP 9.4.2, .NET 8, new REST controllers, Swagger, Angular 18, net8 clients.
   - 2023-10-10 | Upgrade to ABP 8.4.0, .NET 7, unified dashboard across MVC/Angular/console/WPF
   - 2022-10-24 | Upgrade to ABP 7.4.0, EF Core 6.0.10, Angular 14, product active flag, MVC/WPF/console improvements

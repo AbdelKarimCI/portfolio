@@ -73,10 +73,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## aspnetboilerplate
 - Lien : [aspnetboilerplate](https://github.com/AbdelKarimCI/aspnetboilerplate)
-- Commits : 6 (2018-2024)
-- Dernier commit : *2024-11-12 - Migration ASP.NET Boilerplate 9.4.2 / .NET 8, nouveaux controleurs REST et Swagger, Angular 18.*
-- Points cles : upgrade ABP 9.4.2 (Core/Application/EF/Web), API REST `api/billing/**` + Swagger + samples, client HTTP net8 partage + Angular 18 + console/WPF net8.
+- Commits : 7 (2018-2025)
+- Dernier commit : *2025-09-14 - Migration ASP.NET Boilerplate 10.3 / .NET 9, flux culturels unifies et audits LastModifier.*
+- Points cles : ABP 10.3 sur .NET 9 (EF Core 9.0.8, C# 13) couvrant Domain/Application/EF/Web, endpoint `api/billing/localization/context` avec prise en charge de `X-Abp-Culture`, client HTTP net9 partage pour MVC, Angular 18, console, WPF, worker et scenarios `.http`.
 - Historique recent :
+  - 2025-09-14 | ABP 10.3, .NET 9, endpoint contexte culture, flux `X-Abp-Culture`, audits LastModifierUserId, docs fr/en/ar.
   - 2024-11-12 | Migration vers ABP 9.4.2, .NET 8, nouveaux controleurs REST, Swagger, Angular 18 et clients net8.
   - 2023-10-10 | Upgrade ABP 8.4.0, .NET 7, tableau de bord unifie MVC/Angular/console/WPF
   - 2022-10-24 | Upgrade ABP 7.4.0, EF Core 6.0.10, Angular 14, statut produit actif, ameliorations MVC/WPF/console
