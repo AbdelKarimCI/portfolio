@@ -1,4 +1,4 @@
-﻿# Index des depots
+# Index des depots
 
 Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant leur historique recent.
 
@@ -293,10 +293,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## maui
 - Lien : [maui](https://github.com/AbdelKarimCI/maui)
-- Commits : 5 (2022-2024)
-- Dernier commit : *2024-12-19 - Suite BillingSuite .NET 9 full stack (MAUI 9.0, Minimal API .NET 9, Blazor Server, console .NET 9, WPF, worker).*
-- Points cles : migration .NET 9/MAUI 9.0 avec CommunityToolkit.Maui 9.0.0, alignement web/API/desktop/console/worker sur `BillingSuite.Domain` net9, documentation multilingue et portfolio synchronises.
+- Commits : 6 (2022-2025)
+- Dernier commit : *2025-10-21 - BillingSuite .NET 9 SR12 (MAUI 9.0.120, tableau de bord partage, console & WPF enrichis).*
+- Points cles : passage a .NET MAUI 9.0.120 SR12 sur Android/iOS/MacCatalyst/Windows, resume `BillingSummary` + endpoint `/api/dashboard` partage entre API/Blazor/console/WPF/worker, worker InvoiceReminder qui journalise la synthese globale.
 - Historique recent :
+  - 2025-10-21 | MAUI 9.0.120 SR12, resume BillingSummary, endpoint /api/dashboard, dashboards MAUI/console/Blazor/WPF et worker loggue.
   - 2024-12-19 | Passage .NET 9 (MAUI 9.0, toolkits alignes, verification CRUD multi-apps, docs/portfolio actualises).
   - 2023-11-23 | Passage .NET 8 (MAUI 8.0.3, HealthCheck API, worker TimeProvider, docs/portfolio alignes).
   - 2023-10-11 | Upgrade MAUI 7.0.96, Minimal API typed + cache/RateLimiter, CRUD detail facture, docs mises a jour.

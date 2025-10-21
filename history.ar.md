@@ -294,10 +294,11 @@
 
 ## maui
 - الرابط: [maui](https://github.com/AbdelKarimCI/maui)
-- عدد الالتزامات: 5 (2022-2024)
-- آخر تحديث: *2024-12-19 - ترقية BillingSuite .NET 9 كاملة (MAUI 9.0، Minimal API .NET 9، Blazor Server، وحدة تحكم .NET 9، تطبيق WPF، عامل خلفي).*
-- أبرز النقاط: الانتقال إلى .NET 9/MAUI 9.0 مع CommunityToolkit.Maui 9.0.0، توحيد تطبيقات الويب/API/سطح المكتب/وحدة التحكم/العامل حول النواة المشتركة `BillingSuite.Domain` net9، تحديث الوثائق متعددة اللغات والمحفظة.
-- السجل الحديث:
+- عدد الالتزامات: 6 (2022-2025)
+- أحدث التزام: *2025-10-21 - تحديث BillingSuite .NET 9 SR12* (MAUI 9.0.120، لوحة مشتركة، تحديثات لوحدات التحكم وWPF).
+- أبرز النقاط: ترقية إلى .NET MAUI 9.0.120 SR12 عبر Android/iOS/MacCatalyst/Windows، تجميع  `BillingSummary` جديد مع نقطة النهاية `/api/dashboard` المستخدمة في API وBlazor وسطر الأوامر وWPF والعامل، عامل InvoiceReminder يسجل الملخص العام. 
+- السجل الأخير:
+  - 2025-10-21 | MAUI 9.0.120 SR12، تجميع BillingSummary، نقطة  `/api/dashboard`، توسيع لوحات MAUI/الكونسول/Blazor/WPF وعامل مسجل. 
   - 2024-12-19 | ترقية .NET 9 (MAUI 9.0، توافق الأدوات، التحقق من مسارات CRUD على جميع التطبيقات، تحديث الوثائق والمحفظة).
   - 2023-11-23 | ترقية .NET 8 (MAUI 8.0.3، HealthCheck، عامل TimeProvider، تحديث الوثائق).
   - 2023-10-11 | ترقية MAUI 7.0.96 مع Minimal API وسياسات التخزين المؤقت، CRUD لتفاصيل الفواتير.
