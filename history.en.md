@@ -1,4 +1,4 @@
-# Repository Index
+﻿# Repository Index
 
 This portfolio lists every active repository and highlights recent activity.
 
@@ -392,10 +392,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## react-native
 - Link: [react-native](https://github.com/AbdelKarimCI/react-native)
-- Commits: 2 (2024)
-- Last update: *2024-12-31 - React Native 0.76.5 multi-app billing suite* (React Native 0.76.5, Metro 0.83, end-to-end line CRUD)
+- Commits: 3 (2024-2025)
+- Last update: *2025-10-25 - React Native 0.82.1 sync-focused billing suite* (React Native 0.82.1, Metro 0.91, audit-ready sync, CLI `billing-cli audit`)
 - Highlights: Android/iOS app with full invoice-line management (FormDialog, SegmentedButtons, Snackbar  `Intl`), web portal on Vite 5 + React Native Web, Electron 29 desktop shell, Express 5 REST API with `POST/PATCH/DELETE /invoices/:id/details` and dedicated SSE events, Commander/Inquirer CLI covering every entity, richer seed data and targeted Jest tests 
 - Recent timeline:
+  - 2025-10-25 | React Native 0.82.1 sync-focused upgrade (Metro 0.91, audit surfaces, CLI `billing-cli audit`, refreshed docs)
   - 2024-12-31 | Upgrade to React Native 0.76.5 (Metro 0.83, line CRUD parity, enhanced CLI, refreshed multilingual docs)
   - 2024-09-10 | Initial multi-platform React Native 0.75 delivery (mobile/web/desktop/API/CLI, analytics, multilingual docs)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react-native#readme)

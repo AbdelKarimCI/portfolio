@@ -391,13 +391,13 @@
 
 ## react-native
 - الرابط: [react-native](https://github.com/AbdelKarimCI/react-native)
-- عدد الالتزامات: 2 (2024)
-- آخر تحديث: *2024-12-31 - جناح React Native 0.76.5 متعدد التطبيقات* (React Native 0.76.5، Metro 0.83، CRUD كامل لسطور الفاتورة)
-- أبرز النقاط: تطبيق Android/iOS مع إدارة كاملة لسطور الفاتورة (نماذج FormDialog، أزرار SegmentedButtons، تنبيهات Snackbar بـ  `Intl`)، بوابة ويب Vite 5 + React Native Web، غلاف سطح مكتب Electron 29، واجهة Express 5 مع مسارات `POST/PATCH/DELETE /invoices/:id/details` وبث SSE مخصص، واجهة أوامر Commander تغطي كل الكيانات، بيانات seed موسعة واختبارات Jest مركزة 
-  - 2024-12-31 | تطوير React Native 0.76.5 (Metro 0.83، CRUD كامل للسطور، CLI موسعة، تحديث الوثائق متعددة اللغات)
-  - 2024-09-10 | الإطلاق الأولي لمجموعة React Native 0.75 (تطبيقات الجوال/الويب/سطح المكتب/API/CLI، تحليلات، توثيق متعدد اللغات)
-- التوثيق/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react-native#readme)
-
+- عدد الالتزامات: 3 (2024-2025)
+- آخر تحديث: *2025-10-25 - جناح React Native 0.82.1 متعدد التطبيقات* (React Native 0.82.1، Metro 0.91، مزامنة تدقيق مباشرة، CLI `billing-cli audit`)
+- أبرز المزايا: تطبيق Android/iOS مع تبويب Historique ومزامنة `startBillingSync`، بوابة ويب Vite 5 + React Native Web، غلاف سطح مكتب Electron 29، واجهة Express 5 بمسار `/audit` وSSE، سطر أوامر Commander بأمر `billing-cli audit`، seed محدث واختبارات Jest.
+  - 2025-10-25 | ترقية React Native 0.82.1 (Metro 0.91، مزامنة التدقيق، أمر `billing-cli audit`, تحديث الوثائق)
+  - 2024-12-31 | ترقية React Native 0.76.5 (Metro 0.83، CRUD سطور كامل، CLI مطور، توثيق محدث)
+  - 2024-09-10 | إطلاق React Native 0.75 (تطبيقات mobile/web/desktop/API/CLI، seed، تحليلات، توثيق متعدد اللغات)
+- التوثيق / API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react-native#readme)
 - الرابط: [ruby](https://github.com/AbdelKarimCI/ruby)
 - عدد الالتزامات: 3 (2021-2025)
 - أحدث التزام: *2025-03-03 - ترقية Ruby 3.4 مع توحيد التصفية* (خدمة بحث مشتركة متعددة المعايير، فلاتر موحدة في CLI/الويب/سطح المكتب، نقاط نهاية تفاصيل جديدة في Roda).
