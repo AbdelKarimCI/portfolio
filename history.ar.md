@@ -48,7 +48,7 @@
   - 2025-01-05 | Angular 19 (تحليلات وبيانات تعريف تعتمد على signals، نهاية /api/meta، أمر billing meta، Electron 31 يصدّر getMetadata())
   - 2024-08-13 | Angular 18 (نماذج signals مع effect، انتقالات الواجهة، builder application، Electron 29)
   - 2023-11-14 | Angular 17 (مخزن signals، تدفق قوالب جديد، @defer، ApplicationConfig، Electron 25)
-  - 2023-05-04 | Angular 16 (signals، 	akeUntilDestroyed، CRUD لتفاصيل الفاتورة، CLI factures details *)
+  - 2023-05-04 | Angular 16 (signals، *akeUntilDestroyed، CRUD لتفاصيل الفاتورة، CLI factures details*)
   - 2022-12-12 | Angular 15 متعددة المنصات (standalone، واجهة تحليلات، CLI موسعة)
   - 2022-06-09 | Angular 14 متعددة المنصات (نماذج typed، inject()، Express 4.18)
   - 2021-11-08 | Angular 13 متعددة المنصات (ويب/API/وحدة تحكم/سطح مكتب)
@@ -63,10 +63,11 @@
   - 2017-04-05 | الترقية إلى Angular 4 واستخدام Angular CLI
   - 2016-09-30 | الترقية إلى Angular 2
 - المستندات/واجهات البرمجة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
 ## arcgis
 - الرابط: [arcgis](https://github.com/AbdelKarimCI/arcgis)
 - آخر تحديث: 2024-01-15 - معرض متعدد المنصات (React/Angular/Vue، Android Java/Kotlin، JavaFX، SwiftUI، WPF، GeoBlazor، MAUI، لوحة ArcGIS JS).
-- أبرز المزايا: CRUD مشترك، تحسين مسار ArcGIS، بث SignalR، أمثلة  `samples/` تغطي الويب والهواتف وسطح المكتب. 
+- أبرز المزايا: CRUD مشترك، تحسين مسار ArcGIS، بث SignalR، أمثلة  `samples/` تغطي الويب والهواتف وسطح المكتب.
 - السجل الحديث:
   - 2024-01-15 | توسعة متعددة المنصات وتحديث التوثيق.
   - 2023-12-21 | تهيئة متعددة المنصات + توثيق FR/EN/AR (API، وحدة تحكم، WPF، GeoBlazor، MAUI، لوحة ArcGIS JS).
@@ -88,9 +89,12 @@
 
 ## aws
 - الرابط: [aws](https://github.com/AbdelKarimCI/aws)
-- عدد الالتزامات: 1 (2018)
-- آخر التزام: *2018-10-31 - منصة فوترة AWS* (S3/SQS/SNS، تدقيق DynamoDB، CloudSearch، Secrets Manager، Docker/Helm، EKS، CodePipeline/CodeBuild).
-- أبرز الملامح: مشاريع Domain/Data/Infrastructure/Api/Worker، إعداد AWS (Secrets Manager، Cognito، ElastiCache، CloudSearch)، نشر عبر CodePipeline + Helm.
+- عدد الالتزامات: 2 (2018-2025)
+- آخر التزام: *2025-11-04 - تحديث .NET 8 + GitHub Actions* (.NET 8، EF Core 8، حزم AWSSDK 3.7، مهام GitHub Actions، قوالب CloudFormation و Terraform، صور Docker 8.0).
+- أبرز الملامح: طبقات Domain/Data/Infrastructure/Api/Worker، تكاملات AWS (S3/SQS/SNS/DynamoDB/CloudSearch/Secrets Manager)، Docker/Helm، خط CI/CD بواسطة GitHub Actions وبنية تحتية ككود مشتركة.
+- السجل الحديث:
+  - 2025-11-04 | تحديث .NET 8 + GitHub Actions (حزم AWS SDK 3.7، CloudFormation & Terraform)
+  - 2018-10-31 | الانتقال إلى AWS (S3/SQS/SNS، DynamoDB، CloudSearch، CodePipeline/CodeBuild)
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aws#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## azure
@@ -162,8 +166,8 @@
   - 2019-08-28 | Ardalis Clean Architecture .NET Core 2.2 (إعادة تسمية ApplicationCore، EF Core 2.2.6، نقطة /health)
   - 2018-12-04 | Ardalis Clean Architecture (دمج Core/Infrastructure/Web، حقن تبعية موحد)
   - 2018-11-27 | Clean Architecture .NET Core 2.1 (حل CleanArchitecture.sln, فصل Entities/UseCases/InterfaceAdapters/Frameworks، تحديث README/History)
-  - 2018-11-11 | بنية سداسية على .NET Core 2.1 (Ports & Adapters، EF Core InMemory/SQL Server، ASP.NET Core  `[ApiController]`) 
-- المستندات / الواجهات البرمجية: [ ![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme) 
+  - 2018-11-11 | بنية سداسية على .NET Core 2.1 (Ports & Adapters، EF Core InMemory/SQL Server، ASP.NET Core  `[ApiController]`)
+- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io-badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/clean-architecture#readme)
 
 ## dotnet core
 - الرابط: [dotnet core](https://github.com/AbdelKarimCI/dotnet-core)
@@ -206,15 +210,15 @@
   - 2022-05-23 | ترقية Flutter 3.0 (Material 3، تنقل متكيف، CRUD كامل، تكرار/حالات)
   - 2021-04-26 | ترقية Flutter 2.0 (null safety، تحسين ColorScheme، نموذج حديث)
   - 2019-01-04 | إطلاق حل الفوترة Flutter (واجهة تبويبات للهواتف)
-- مستندات / واجهة برمجة التطبيقات: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
+- مستندات / واجهة برمجة التطبيقات: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/flutter#readme)
 
 ## fsharp
 - الرابط: [fsharp](https://github.com/AbdelKarimCI/fsharp)
 - عدد الالتزامات: 5 (2021-2024)
-- أحدث التزام: *2024-12-26 - ترقية .NET 9 / F# 9 مع البث المباشر وخدمات جديدة* (تدفق  `summaries`، بروتوكول SSE، واجهة API مصغرة، عامل خلفي). 
-- أبرز النقاط: BillingStore تنشر  `SummaryChanged` و`summaries`، نقطة REST SSE عند `/api/reports/summary/stream`، مشروع Billing.MinimalApi، خدمة الخلفية Billing.Worker، تحديث تلقائي للملخص بعد كل تغيير. 
+- أحدث التزام: *2024-12-26 - ترقية .NET 9 / F# 9 مع البث المباشر وخدمات جديدة* (تدفق  `summaries`، بروتوكول SSE، واجهة API مصغرة، عامل خلفي).
+- أبرز النقاط: BillingStore تنشر  `SummaryChanged` و`summaries`، نقطة REST SSE عند `/api/reports/summary/stream`، مشروع Billing.MinimalApi، خدمة الخلفية Billing.Worker، تحديث تلقائي للملخص بعد كل تغيير.
 - السجل الأخير:
-  - 2024-12-26 | ترحيل إلى .NET 9 / F# 9 مع بث  `summaries`، بروتوكول SSE، واجهة API مصغرة وعامل خلفي 
+  - 2024-12-26 | ترحيل إلى .NET 9 / F# 9 مع بث  `summaries`، بروتوكول SSE، واجهة API مصغرة وعامل خلفي
   - 2023-11-28 | ترقية .NET 8 / F# 8 (دعم TimeProvider، نقاط نهاية لخطوط الفواتير، لوحات معلومات موسعة)
   - 2022-12-08 | الانتقال إلى .NET 7 / F# 7 (وحدة التقارير، لوحات تحكم وحدة التحكم/الويب/API/WPF)
   - 2021-11-16 | ترقية .NET 6، نماذج MVC، توسيع REST، تحسين واجهة WPF
@@ -263,7 +267,7 @@
   - 2018-10-18 | الترقية إلى Java 11 (var، List.copyOf)
   - 2018-04-30 | الترقية إلى Java 10 (var، List.copyOf)
   - 2017-09-26 | الترقية إلى Java 9 (List.of، Optional.ifPresentOrElse)
-- المستندات / الواجهات البرمجية: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## kotlin
 - الرابط: [kotlin](https://github.com/AbdelKarimCI/kotlin)
@@ -296,15 +300,15 @@
 - الرابط: [maui](https://github.com/AbdelKarimCI/maui)
 - عدد الالتزامات: 6 (2022-2025)
 - أحدث التزام: *2025-10-21 - تحديث BillingSuite .NET 9 SR12* (MAUI 9.0.120، لوحة مشتركة، تحديثات لوحدات التحكم وWPF).
-- أبرز النقاط: ترقية إلى .NET MAUI 9.0.120 SR12 عبر Android/iOS/MacCatalyst/Windows، تجميع  `BillingSummary` جديد مع نقطة النهاية `/api/dashboard` المستخدمة في API وBlazor وسطر الأوامر وWPF والعامل، عامل InvoiceReminder يسجل الملخص العام. 
+- أبرز النقاط: ترقية إلى .NET MAUI 9.0.120 SR12 عبر Android/iOS/MacCatalyst/Windows، تجميع  `BillingSummary` جديد مع نقطة النهاية `/api/dashboard` المستخدمة في API وBlazor وسطر الأوامر وWPF والعامل، عامل InvoiceReminder يسجل الملخص العام.
 - السجل الأخير:
-  - 2025-10-21 | MAUI 9.0.120 SR12، تجميع BillingSummary، نقطة  `/api/dashboard`، توسيع لوحات MAUI/الكونسول/Blazor/WPF وعامل مسجل. 
+  - 2025-10-21 | MAUI 9.0.120 SR12، تجميع BillingSummary، نقطة  `/api/dashboard`، توسيع لوحات MAUI/الكونسول/Blazor/WPF وعامل مسجل.
   - 2024-12-19 | ترقية .NET 9 (MAUI 9.0، توافق الأدوات، التحقق من مسارات CRUD على جميع التطبيقات، تحديث الوثائق والمحفظة).
   - 2023-11-23 | ترقية .NET 8 (MAUI 8.0.3، HealthCheck، عامل TimeProvider، تحديث الوثائق).
   - 2023-10-11 | ترقية MAUI 7.0.96 مع Minimal API وسياسات التخزين المؤقت، CRUD لتفاصيل الفواتير.
   - 2022-11-08 | ترقية .NET 7 مع تطبيقات API/Blazor/console/WPF ومستودع مشترك.
   - 2022-06-02 | إطلاق MAUI 6 (CRUD كامل، بيانات SQLite، لوحة معلومات).
-- التوثيق / API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/maui#readme) 
+- التوثيق / API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/maui#readme)
 
 ## nextjs
 - الرابط: [nextjs](https://github.com/AbdelKarimCI/nextjs)
@@ -321,7 +325,7 @@
 ## nodejs
 - الرابط: [nodejs](https://github.com/AbdelKarimCI/nodejs)
 - نطاق التغطية: حزمة فوترة Node.js 23 (TypeScript 5.6، Express 4.19، React 18/Vite 5.4، واجهة CLI Commander 11 بأوامر audit/watch، تطبيق سطح مكتب Electron 32).
-- أبرز النقاط: سجل تدقيق + حافلة أحداث ( `listAuditLog`, `subscribe`)، نقاط نهاية REST للبحث/التدقيق/SSE، علامات تبويب React **Audit** و**الأحداث المباشرة**، أوامر CLI audit/watch تبث مباشرة، جسر Electron يغطي البحث/التدقيق/الأحداث، وثائق محدّثة. 
+- أبرز النقاط: سجل تدقيق + حافلة أحداث ( `listAuditLog`, `subscribe`)، نقاط نهاية REST للبحث/التدقيق/SSE، علامات تبويب React **Audit** و**الأحداث المباشرة**، أوامر CLI audit/watch تبث مباشرة، جسر Electron يغطي البحث/التدقيق/الأحداث، وثائق محدّثة.
 - السجل الأخير:
   - 2024-11-19 | ترقية Node.js 23 (تدقيق موحّد، SSE، CLI watch، جسر Electron للبحث/التدقيق/الأحداث)
   - 2024-05-21 | ترقية Node.js 22 مع تحليلات فورية، Vite 5، Electron 30
@@ -373,7 +377,7 @@
   - 2025-05-28 | ترقية R 4.5 مع تحليلات موحدة (مساحة console analytics، مسارات plumber /reports، تبويب Shiny Insights، نافذة tcltk للوحة المعلومات، تحديثات R Markdown).
   - 2024-06-27 | ترقية R 4.4.0 مع مخزن مشترك وإعادة بناء console/API/Shiny/tcltk لدعم CRUD كامل.
   - 2021-07-31 | الإصدار الأول (أداة سطر أوامر، نماذج R6، لوحة Shiny، واجهة plumber، تطبيق tcltk، تقرير R Markdown)
-- التوثيق / API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/r#readme)
+- التوثيق / API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/r#readme)
 
 ## react
 - الرابط: [react](https://github.com/AbdelKarimCI/react)
@@ -401,12 +405,12 @@
 - الرابط: [ruby](https://github.com/AbdelKarimCI/ruby)
 - عدد الالتزامات: 3 (2021-2025)
 - أحدث التزام: *2025-03-03 - ترقية Ruby 3.4 مع توحيد التصفية* (خدمة بحث مشتركة متعددة المعايير، فلاتر موحدة في CLI/الويب/سطح المكتب، نقاط نهاية تفاصيل جديدة في Roda).
-- أبرز النقاط: حزمة فوترة Ruby 3.4 مع  `Billing::Services::Invoices.search` (الحالة، العميل، نطاقات الإصدار، المتأخرات)، فلاتر متزامنة في CLI tty-prompt وتطبيق Sinatra وتطبيق Tk، API Roda موسعة (`GET /invoices/:id/details`, `GET /invoices/:id/details/:detail_id`)، تحليلات مع Async/Ractors/RBS. 
+- أبرز النقاط: حزمة فوترة Ruby 3.4 مع  `Billing::Services::Invoices.search` (الحالة، العميل، نطاقات الإصدار، المتأخرات)، فلاتر متزامنة في CLI tty-prompt وتطبيق Sinatra وتطبيق Tk، API Roda موسعة (`GET /invoices/:id/details`, `GET /invoices/:id/details/:detail_id`)، تحليلات مع Async/Ractors/RBS.
 - السجل الأخير:
-  - 2025-03-03 | ترقية Ruby 3.4، فلاتر موحدة، نقاط نهاية  `GET /invoices/:id/details`. 
+  - 2025-03-03 | ترقية Ruby 3.4، فلاتر موحدة، نقاط نهاية  `GET /invoices/:id/details`.
   - 2024-02-06 | ترقية Ruby 3.3 (خدمات CRUD موسعة، تحسينات تصفية وتفاصيل).
   - 2021-08-04 | الإصدار الأولي (Sinatra، Roda API، Tk، CLI tty-prompt، Async/Ractors).
-- الوثائق/API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ruby#readme) 
+- الوثائق/API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/ruby#readme)
 
 ## rust
 - الرابط: [rust](https://github.com/AbdelKarimCI/rust)
@@ -422,11 +426,11 @@
 ## swift
 - الرابط: [swift](https://github.com/AbdelKarimCI/swift)
 - عدد الالتزامات: 17 (2015-2025)
-- آخر التحديث: *2025-04-11 - جناح Swift 6.1* (لقطات JSON متعددة القنوات، أوامر CLI  `snapshots export/import`, واجهة Vapor `GET/POST /api/snapshots`, صفحة Leaf `/snapshots`, عامل `--import-snapshot`/`--export-snapshot`, اختبارات اللقطات). 
+- آخر التحديث: *2025-04-11 - جناح Swift 6.1* (لقطات JSON متعددة القنوات، أوامر CLI  `snapshots export/import`, واجهة Vapor `GET/POST /api/snapshots`, صفحة Leaf `/snapshots`, عامل `--import-snapshot`/`--export-snapshot`, اختبارات اللقطات).
 - السجل الحديث: 2025-04-11 | 2024-10-04 | 2024-03-19 | 2023-09-22 | 2023-01-11 | 2022-03-15 | 2021-10-04 | 2021-05-05 | 2020-09-17 | 2020-05-19 | 2019-09-23 | 2019-04-02 | 2018-09-24 | 2017-09-21 | 2016-09-14 | 2015-10-27.
-  - 2025-04-11 | جناح Swift 6.1 (لقطات JSON مشتركة، أوامر CLI  `snapshots export/import`, واجهة Vapor `/api/snapshots`, صفحة Leaf `/snapshots`, عامل `--import-snapshot`/`--export-snapshot`, اختبارات اللقطات) 
+  - 2025-04-11 | جناح Swift 6.1 (لقطات JSON مشتركة، أوامر CLI  `snapshots export/import`, واجهة Vapor `/api/snapshots`, صفحة Leaf `/snapshots`, عامل `--import-snapshot`/`--export-snapshot`, اختبارات اللقطات)
   - 2024-10-04 | حزمة Swift 6.0 (أخطاء `throws(BillingError)`، بحث `searchClients`/`searchProduits`، تدفق `metricsStream`، أوامر CLI `reports stream`، لوحة SwiftUI + Charts، عامل `--stream-metrics`)
-  - 2024-03-19 | حزمة فوترة Swift 5.10 (FactureTotals، واجهة CLI  `factures totals --tva`, نقطة نهاية API totals، منزلق TVA في SwiftUI، عامل `--tva`, اختبارات للأسطر غير الصالحة) 
+  - 2024-03-19 | حزمة فوترة Swift 5.10 (FactureTotals، واجهة CLI  `factures totals --tva`, نقطة نهاية API totals، منزلق TVA في SwiftUI، عامل `--tva`, اختبارات للأسطر غير الصالحة)
   - 2023-09-22 | مجموعة الفوترة Swift 5.9 (واجهة CLI `clients details`, `produits details`, `factures show`, واجهة Vapor 4.74 مع `AsyncStream.makeStream`, تطبيق Observation لسطح المكتب، عامل `withThrowingDiscardingTaskGroup`)
   - 2023-01-11 | حزمة فوترة Swift 5.8 (أمر CLI `factures details list`, واجهة Vapor 4.65 `GET /api/factures/:numero/details`, ورقة SwiftUI لإدارة السطور، عامل `ContinuousClock.sleep`)
   - 2022-03-15 | جناح Swift 5.6 (AsyncStream، CLI محدّثة، تقارير Vapor SSE، تطبيق SwiftUI بزمن حقيقي، عامل دفعات)
@@ -458,5 +462,4 @@
   - 2016-11-15 | انتقال إلى Vue 2
   - 2015-12-03 | تطبيق Vue.js لـWebApiApp
 - الوثائق / الواجهات:
-[![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme)
-- [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+[![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)

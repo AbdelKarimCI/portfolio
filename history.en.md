@@ -54,10 +54,11 @@ This portfolio lists every active repository and highlights recent activity.
   - 2017-04-05 | Upgrade to Angular 4 and Angular CLI
   - 2016-09-30 | Upgrade to Angular 2
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
 ## arcgis
 - Link: [arcgis](https://github.com/AbdelKarimCI/arcgis)
 - Last update: 2024-01-15 - cross-platform gallery (React/Angular/Vue, Android Java/Kotlin, JavaFX, SwiftUI, WPF, GeoBlazor, MAUI, ArcGIS JS dashboard).
-- Highlights: Shared REST CRUD, ArcGIS Route optimisation, SignalR telemetry, comprehensive  `samples/` coverage. 
+- Highlights: Shared REST CRUD, ArcGIS Route optimisation, SignalR telemetry, comprehensive  `samples/` coverage.
 - Recent history:
   - 2024-01-15 | Multi-platform expansion and documentation refresh.
   - 2023-12-21 | Multi-surface bootstrap with documentation (API, console, WPF, GeoBlazor, MAUI, ArcGIS JS dashboard).
@@ -80,10 +81,13 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## aws
 - Link: [aws](https://github.com/AbdelKarimCI/aws)
-- Commits: 1 (2018)
-- Latest commit: *2018-10-31 - Facturation AWS* (S3/SQS/SNS, DynamoDB audit, CloudSearch, Secrets Manager, Docker/Helm, EKS, CodePipeline/CodeBuild).
-- Highlights: Domain/Data/Infrastructure/Api/Worker projects, AWS configuration (Secrets Manager, Cognito, ElastiCache, CloudSearch), CodePipeline + Helm deployment.
-- Docs/API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aws#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp) 
+- Commits: 2 (2018-2025)
+- Latest commit: *2025-11-04 - .NET 8 & GitHub Actions refresh* (.NET 8, EF Core 8, AWS SDK 3.7, GitHub Actions workflows, CloudFormation & Terraform templates, Docker 8.0 images).
+- Highlights: Domain/Data/Infrastructure/Api/Worker stack, AWS integrations (S3/SQS/SNS/DynamoDB/CloudSearch/Secrets Manager), Docker/Helm, GitHub Actions-based CI/CD and shared IaC.
+- Recent history:
+  - 2025-11-04 | .NET 8 + GitHub Actions (AWS SDK 3.7, CloudFormation & Terraform)
+  - 2018-10-31 | AWS migration (S3/SQS/SNS, DynamoDB, CloudSearch, CodePipeline/CodeBuild)
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aws#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## azure
 - Link: [azure](https://github.com/AbdelKarimCI/azure)
@@ -203,8 +207,8 @@ This portfolio lists every active repository and highlights recent activity.
 ## fsharp
 - Link: [fsharp](https://github.com/AbdelKarimCI/fsharp)
 - Commits: 5 (2021-2024)
-- Last commit: *2024-12-26 - .NET 9 / F# 9 upgrade, live streaming and new services* (streaming  `summaries`, SSE, minimal API, background worker). 
-- Highlights: BillingStore publishes  `SummaryChanged` + `summaries`, REST SSE `/api/reports/summary/stream`, Billing.MinimalApi project, Billing.Worker background service, automatic summary refresh after every change. 
+- Last commit: *2024-12-26 - .NET 9 / F# 9 upgrade, live streaming and new services* (streaming  `summaries`, SSE, minimal API, background worker).
+- Highlights: BillingStore publishes  `SummaryChanged` + `summaries`, REST SSE `/api/reports/summary/stream`, Billing.MinimalApi project, Billing.Worker background service, automatic summary refresh after every change.
 - Recent history:
   - 2024-12-26 | .NET 9 / F# 9 migration,  `summaries` streaming, SSE, minimal API + worker 
   - 2023-11-28 | .NET 8 / F# 8 migration, TimeProvider, invoice line endpoints, dashboards
@@ -256,7 +260,7 @@ This portfolio lists every active repository and highlights recent activity.
   - 2018-10-18 | Java 11 upgrade (var, List.copyOf)
   - 2018-04-30 | Java 10 upgrade (var, List.copyOf)
   - 2017-09-26 | Java 9 upgrade (List.of, Optional.ifPresentOrElse)
-- Docs/API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp) 
+- Docs/API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## kotlin
 - Link: [kotlin](https://github.com/AbdelKarimCI/kotlin)
@@ -296,15 +300,16 @@ This portfolio lists every active repository and highlights recent activity.
   - 2023-10-11 | MAUI 7.0.96 upgrade with typed Minimal API, cache/RateLimiter, invoice detail CRUD, docs update.
   - 2022-11-08 | .NET 7 upgrade plus new API/Blazor/console/WPF apps and in-memory repository.
   - 2022-06-02 | Initial MAUI 6 release (full CRUD, SQLite seed, dashboard).
-- Docs/API: [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/maui#readme) 
+- Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/maui#readme)
 
 ## nextjs
 - Link: [nextjs](https://github.com/AbdelKarimCI/nextjs)
 - Scope: Next.js 14 suite (app router + route handlers, React 18, TypeScript 5.2) covering web, REST API, CLI and Electron 25 desktop for the Client/Product/Invoice/Detail flow.
-- Highlights: unified server actions ( `app/actions/billing.ts`), new `app/api/*` route handlers, streaming dashboard, refreshed CLI/Electron 25 shell, demo script `npm run demo`. 
+- Highlights: unified server actions ( `app/actions/billing.ts`), new `app/api/*` route handlers, streaming dashboard, refreshed CLI/Electron 25 shell, demo script `npm run demo`.
 - Recent history:
   - 2022-11-07 | Upgrade to Next.js 13 (React 18, TypeScript 4.8), app directory dashboards, `/api/details`, richer CLI, Electron 21.
   - 2021-07-21 | Initial commit with web UI, API routes, fixtures, CLI and Electron shell.
+- Docs: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/nextjs#readme)
 
 ## nodejs
 - Link: [nodejs](https://github.com/AbdelKarimCI/nodejs)
@@ -394,7 +399,7 @@ This portfolio lists every active repository and highlights recent activity.
 - Link: [react-native](https://github.com/AbdelKarimCI/react-native)
 - Commits: 3 (2024-2025)
 - Last update: *2025-10-25 - React Native 0.82.1 sync-focused billing suite* (React Native 0.82.1, Metro 0.91, audit-ready sync, CLI `billing-cli audit`)
-- Highlights: Android/iOS app with full invoice-line management (FormDialog, SegmentedButtons, Snackbar  `Intl`), web portal on Vite 5 + React Native Web, Electron 29 desktop shell, Express 5 REST API with `POST/PATCH/DELETE /invoices/:id/details` and dedicated SSE events, Commander/Inquirer CLI covering every entity, richer seed data and targeted Jest tests 
+- Highlights: Android/iOS app with full invoice-line management (FormDialog, SegmentedButtons, Snackbar  `Intl`), web portal on Vite 5 + React Native Web, Electron 29 desktop shell, Express 5 REST API with `POST/PATCH/DELETE /invoices/:id/details` and dedicated SSE events, Commander/Inquirer CLI covering every entity, richer seed data and targeted Jest tests
 - Recent timeline:
   - 2025-10-25 | React Native 0.82.1 sync-focused upgrade (Metro 0.91, audit surfaces, CLI `billing-cli audit`, refreshed docs)
   - 2024-12-31 | Upgrade to React Native 0.76.5 (Metro 0.83, line CRUD parity, enhanced CLI, refreshed multilingual docs)
@@ -463,6 +468,3 @@ This portfolio lists every active repository and highlights recent activity.
   - 2016-11-15 | Migration to Vue 2
   - 2015-12-03 | Vue.js app for WebApiApp
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-## nextjs
-

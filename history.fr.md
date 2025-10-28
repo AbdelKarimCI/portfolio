@@ -24,7 +24,7 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 ## android
 - Lien : [android](https://github.com/AbdelKarimCI/android)
 - Commits : 7 (2014-2023)
-- Dernier commit : *2023-10-05 - Suite Android 14 + démos Java 17 (AGP 8.1.1, Gradle 8.2.1, console CLI, bureau Swing 3 colonnes, portail SparkJava CRUD).* 
+- Dernier commit : *2023-10-05 - Suite Android 14 + démos Java 17 (AGP 8.1.1, Gradle 8.2.1, console CLI, bureau Swing 3 colonnes, portail SparkJava CRUD).*
 - Points clés : Client Android 14 (compileSdk 34, predictive back, Retrofit 2.9/OkHttp 4.11, selection fr/en/ar) + modules `billing-api`, `billing-web`, `billing-desktop`, `billing-console` modernisés.
 - Historique recent :
   - 2023-10-05 | Android 14, Java 17, console interactive, bureau Swing 3 colonnes
@@ -62,10 +62,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2017-04-05 | Migration vers Angular 4 et utilisation du Angular CLI
   - 2016-09-30 | Migration Angular 2
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/angular#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
 ## arcgis
 - Lien : [arcgis](https://github.com/AbdelKarimCI/arcgis)
 - Derniere mise a jour : 2024-01-15 - galerie multi-technologies (React/Angular/Vue, Android Java/Kotlin, JavaFX, SwiftUI, WPF, GeoBlazor, MAUI, dashboard ArcGIS JS).
-- Points cles : API minimale, optimisation de tournee, suivi temps reel, dossiers  `samples/` couvrant web/mobile/desktop. 
+- Points cles : API minimale, optimisation de tournee, suivi temps reel, dossiers  `samples/` couvrant web/mobile/desktop.
 - Historique recent :
   - 2024-01-15 | Extension multi-plateforme, documentation et portfolio alignes.
   - 2023-12-21 | Initialisation multi-plateforme + documentation FR/EN/AR (API, console, WPF, GeoBlazor, MAUI, dashboard ArcGIS JS).
@@ -88,10 +89,13 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## aws
 - Lien : [aws](https://github.com/AbdelKarimCI/aws)
-- Commits : 1 (2018)
-- Dernier commit : *2018-10-31 - Facturation AWS* (S3/SQS/SNS, audit DynamoDB, CloudSearch, Secrets Manager, Docker/Helm, EKS, CodePipeline/CodeBuild).
-- Points cles : couches Domain/Data/Infrastructure/Api/Worker, configuration AWS (Secrets Manager, Cognito, ElastiCache, CloudSearch) et pipeline CodePipeline + Helm.
-- Docs/API : [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aws#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp) 
+- Commits : 2 (2018-2025)
+- Dernier commit : *2025-11-04 - Migration .NET 8 + GitHub Actions* (.NET 8, EF Core 8, AWS SDK 3.7, workflows GitHub Actions, CloudFormation & Terraform, Docker 8.0).
+- Points cles : couches Domain/Data/Infrastructure/Api/Worker, intégrations AWS (S3/SQS/SNS/DynamoDB/CloudSearch/Secrets Manager), Docker/Helm, CI GitHub Actions et provisioning IaC.
+- Historique recent :
+  - 2025-11-04 | Migration .NET 8 + GitHub Actions (SDK AWS 3.7, CloudFormation & Terraform)
+  - 2018-10-31 | Migration AWS (S3/SQS/SNS, DynamoDB, CloudSearch, CodePipeline/CodeBuild)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aws#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## azure
 - Lien : [azure](https://github.com/AbdelKarimCI/azure)
@@ -263,7 +267,7 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2018-10-18 | Passage a Java 11 (var, List.copyOf)
   - 2018-04-30 | Passage a Java 10 (var, List.copyOf)
   - 2017-09-26 | Passage a Java 9 (List.of, Optional.ifPresentOrElse)
-- Docs/API : [ ![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/java#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
  
 ## kotlin
 - Lien : [kotlin](https://github.com/AbdelKarimCI/kotlin)
@@ -303,7 +307,7 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2023-10-11 | Upgrade MAUI 7.0.96, Minimal API typed + cache/RateLimiter, CRUD detail facture, docs mises a jour.
   - 2022-11-08 | Upgrade .NET 7 + nouveaux projets API/Blazor/console/WPF, depot memoire partage.
   - 2022-06-02 | Initialisation MAUI 6 (CRUD complet, SQLite seed, dashboard).
-- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/maui#readme) 
+- Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/maui#readme)
 
 ## nextjs
 - Lien : [nextjs](https://github.com/AbdelKarimCI/nextjs)
@@ -400,7 +404,7 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 - Lien : [react-native](https://github.com/AbdelKarimCI/react-native)
 - Commits : 3 (2024-2025)
 - Dernière mise à jour : *2025-10-25 - Suite React Native 0.82.1 multi-applications* (React Native 0.82.1, Metro 0.91, audit synchronisé, CLI `billing-cli audit`)
-- Points clés : application mobile iOS/Android (FormDialog, SegmentedButtons, gestion complète des lignes avec Snackbar  `Intl`), interface web Vite 5 + React Native Web alignée, shell desktop Electron 29, API REST Express 5 avec endpoints `POST/PATCH/DELETE /invoices/:id/details` et SSE dédiés, CLI Node Commander couvrant toutes les entités, seed enrichi + tests Jest ciblés 
+- Points clés : application mobile iOS/Android (FormDialog, SegmentedButtons, gestion complète des lignes avec Snackbar  `Intl`), interface web Vite 5 + React Native Web alignée, shell desktop Electron 29, API REST Express 5 avec endpoints `POST/PATCH/DELETE /invoices/:id/details` et SSE dédiés, CLI Node Commander couvrant toutes les entités, seed enrichi + tests Jest ciblés
 - Historique récent :
   - 2025-10-25 | Mise à niveau React Native 0.82.1 (Metro 0.91, sync audit, CLI `billing-cli audit`, docs actualisées)
   - 2024-12-31 | Mise à niveau React Native 0.76.5 (Metro 0.83, CRUD lignes, CLI enrichie, documentation multilingue actualisée)
@@ -469,4 +473,3 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
   - 2016-11-15 | Migration vers Vue 2
   - 2015-12-03 | Application Vue.js pour WebApiApp
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
