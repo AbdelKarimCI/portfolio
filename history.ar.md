@@ -1,4 +1,4 @@
-﻿# فهرس المستودعات
+# فهرس المستودعات
 
 يعرض هذا الملف جميع المستودعات النشطة (بها التزام واحد على الأقل) ويسلط الضوء على أحدث التغييرات.
 
@@ -90,19 +90,20 @@
 ## aws
 - الرابط: [aws](https://github.com/AbdelKarimCI/aws)
 - عدد الالتزامات: 2 (2018-2025)
-- آخر التزام: *2025-11-04 - تحديث .NET 8 + GitHub Actions* (.NET 8، EF Core 8، حزم AWSSDK 3.7، مهام GitHub Actions، قوالب CloudFormation و Terraform، صور Docker 8.0).
+- آخر التزام: *2025-10-27 - تحديث .NET 8 + GitHub Actions* (.NET 8، EF Core 8، حزم AWSSDK 3.7، مهام GitHub Actions، قوالب CloudFormation و Terraform، صور Docker 8.0).
 - أبرز الملامح: طبقات Domain/Data/Infrastructure/Api/Worker، تكاملات AWS (S3/SQS/SNS/DynamoDB/CloudSearch/Secrets Manager)، Docker/Helm، خط CI/CD بواسطة GitHub Actions وبنية تحتية ككود مشتركة.
 - السجل الحديث:
-  - 2025-11-04 | تحديث .NET 8 + GitHub Actions (حزم AWS SDK 3.7، CloudFormation & Terraform)
+  - 2025-10-27 | تحديث .NET 8 + GitHub Actions (حزم AWS SDK 3.7، CloudFormation & Terraform)
   - 2018-10-31 | الانتقال إلى AWS (S3/SQS/SNS، DynamoDB، CloudSearch، CodePipeline/CodeBuild)
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aws#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## azure
 - الرابط: [azure](https://github.com/AbdelKarimCI/azure)
-- عدد الالتزامات: 4 (2016-2020)
-- آخر التزام: *2020-02-06 - Azure Functions 3.0 (.NET Core 3.1)* (مشغل قائمة انتظار، host.json/local.settings.json، خط أنابيب .NET Core 3.1.101).
-- أهم النقاط: تطبيق Azure Functions v3 مع واجهة ASP.NET Core 2.1، تكامل Event Grid، تدقيق Cosmos، Service Bus، Docker/Helm، خط Azure DevOps بصيغة YAML.
+- عدد الالتزامات: 5 (2016-2025)
+- آخر التزام: *2025-10-28 - Azure Functions .NET 8 المعزولة* (عامل معزول، حزم Track 2 للتخزين وService Bus، IFactureProvider، اختبارات تكامل GitHub Actions).
+- أهم النقاط: تطبيق Azure Functions .NET 8 بالوضع المعزول مع واجهة ASP.NET Core 2.1، تكامل Event Grid، تدقيق Cosmos، حزم Azure Track 2، Docker/Helm، سير عمل GitHub Actions.
 - السجل الحديث:
+  - 2025-10-28 | Azure Functions .NET 8 معزولة، حزم Track 2، GitHub Actions
   - 2020-02-06 | Azure Functions 3.0 (.NET Core 3.1، خط .NET Core 3.1.101)
   - 2018-09-25 | Azure DevOps وAKS (Docker/Helm، خط YAML)
   - 2018-09-04 | .NET Core 2.1 وخدمات Azure لعام 2018

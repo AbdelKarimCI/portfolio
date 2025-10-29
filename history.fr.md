@@ -1,4 +1,4 @@
-﻿# Index des depots
+# Index des depots
 
 Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant leur historique recent.
 
@@ -90,23 +90,24 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 ## aws
 - Lien : [aws](https://github.com/AbdelKarimCI/aws)
 - Commits : 2 (2018-2025)
-- Dernier commit : *2025-11-04 - Migration .NET 8 + GitHub Actions* (.NET 8, EF Core 8, AWS SDK 3.7, workflows GitHub Actions, CloudFormation & Terraform, Docker 8.0).
+- Dernier commit : *2025-10-27 - Migration .NET 8 + GitHub Actions* (.NET 8, EF Core 8, AWS SDK 3.7, workflows GitHub Actions, CloudFormation & Terraform, Docker 8.0).
 - Points cles : couches Domain/Data/Infrastructure/Api/Worker, intégrations AWS (S3/SQS/SNS/DynamoDB/CloudSearch/Secrets Manager), Docker/Helm, CI GitHub Actions et provisioning IaC.
 - Historique recent :
-  - 2025-11-04 | Migration .NET 8 + GitHub Actions (SDK AWS 3.7, CloudFormation & Terraform)
+  - 2025-10-27 | Migration .NET 8 + GitHub Actions (SDK AWS 3.7, CloudFormation & Terraform)
   - 2018-10-31 | Migration AWS (S3/SQS/SNS, DynamoDB, CloudSearch, CodePipeline/CodeBuild)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aws#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## azure
 - Lien : [azure](https://github.com/AbdelKarimCI/azure)
-- Commits : 4 (2016-2020)
-- Dernier commit : *2020-02-06 - Azure Functions 3.0 (.NET Core 3.1)* (queue trigger, host.json/local.settings.json, pipeline .NET Core 3.1.101).
-- Points cles : Function App Azure Functions 3.0 + API ASP.NET Core 2.1, Event Grid, audit Cosmos, Service Bus, Docker/Helm, pipeline YAML Azure DevOps.
-- Historique recent :
+- Commits : 5 (2016-2025)
+- Dernier commit : *2025-10-28 - Azure Functions .NET 8 isolées* (worker isolé, SDK Track 2 Storage/Service Bus, IFactureProvider, tests d'intégration GitHub Actions).
+- Points clés : Function App Azure Functions .NET 8 isolée + API ASP.NET Core 2.1, Event Grid, audit Cosmos, SDK Azure Track 2, Docker/Helm, workflow GitHub Actions.
+- Historique récent :
+  - 2025-10-28 | Azure Functions .NET 8 isolées, SDK Track 2, GitHub Actions
   - 2020-02-06 | Azure Functions 3.0 (.NET Core 3.1, pipeline .NET Core 3.1.101)
   - 2018-09-25 | Azure DevOps / AKS (Docker/Helm, pipeline YAML)
   - 2018-09-04 | Migration .NET Core 2.1 & SDK Azure 2018
-  - 2016-12-01 | Premiere version ASP.NET Core 1.1
+  - 2016-12-01 | Première version ASP.NET Core 1.1
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/azure#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## c

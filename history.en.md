@@ -1,4 +1,4 @@
-﻿# Repository Index
+# Repository Index
 
 This portfolio lists every active repository and highlights recent activity.
 
@@ -82,19 +82,20 @@ This portfolio lists every active repository and highlights recent activity.
 ## aws
 - Link: [aws](https://github.com/AbdelKarimCI/aws)
 - Commits: 2 (2018-2025)
-- Latest commit: *2025-11-04 - .NET 8 & GitHub Actions refresh* (.NET 8, EF Core 8, AWS SDK 3.7, GitHub Actions workflows, CloudFormation & Terraform templates, Docker 8.0 images).
+- Latest commit: *2025-10-27 - .NET 8 & GitHub Actions refresh* (.NET 8, EF Core 8, AWS SDK 3.7, GitHub Actions workflows, CloudFormation & Terraform templates, Docker 8.0 images).
 - Highlights: Domain/Data/Infrastructure/Api/Worker stack, AWS integrations (S3/SQS/SNS/DynamoDB/CloudSearch/Secrets Manager), Docker/Helm, GitHub Actions-based CI/CD and shared IaC.
 - Recent history:
-  - 2025-11-04 | .NET 8 + GitHub Actions (AWS SDK 3.7, CloudFormation & Terraform)
+  - 2025-10-27 | .NET 8 + GitHub Actions (AWS SDK 3.7, CloudFormation & Terraform)
   - 2018-10-31 | AWS migration (S3/SQS/SNS, DynamoDB, CloudSearch, CodePipeline/CodeBuild)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/aws#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## azure
 - Link: [azure](https://github.com/AbdelKarimCI/azure)
-- Commits: 4 (2016-2020)
-- Last commit: *2020-02-06 - Azure Functions 3.0 (.NET Core 3.1)* (queue trigger, host.json/local.settings.json, .NET Core 3.1.101 pipeline).
-- Highlights: Azure Functions v3 app plus ASP.NET Core 2.1 API, Event Grid, Cosmos audit, Service Bus, Docker/Helm, Azure DevOps YAML pipeline.
+- Commits: 5 (2016-2025)
+- Last commit: *2025-10-28 - Azure Functions .NET 8 isolated* (isolated worker, Track 2 Storage/Service Bus SDKs, IFactureProvider, GitHub Actions integration tests).
+- Highlights: Azure Functions .NET 8 isolated app plus ASP.NET Core 2.1 API, Event Grid, Cosmos audit, Track 2 SDKs, Docker/Helm, GitHub Actions workflow.
 - Recent history:
+  - 2025-10-28 | Azure Functions .NET 8 isolated, Track 2 SDKs, GitHub Actions
   - 2020-02-06 | Azure Functions 3.0 (.NET Core 3.1, pipeline .NET Core 3.1.101)
   - 2018-09-25 | Azure DevOps & AKS (Docker/Helm, YAML pipeline)
   - 2018-09-04 | .NET Core 2.1 & 2018 Azure services
