@@ -336,8 +336,12 @@
 
 ## objective-c
 - الرابط: [objective-c](https://github.com/AbdelKarimCI/objective-c)
-- عدد الالتزامات: 2 (2015-2020)
-- آخر تغيير: *2020-09-18 - ترقية iOS 14 + WidgetKit* (Xcode 12، بيانات App Library، رسائل خصوصية iOS 14، امتداد SwiftUI يشارك التخزين المؤقت JSON).
+- عدد الالتزامات: 3 (2015-2025)
+- آخر تغيير: *2025-10-29 - تحديث iOS 18 + SwiftPM* (حزم `WebApiClientShared`/`InvoiceSummaryWidgets`، ويدجت iOS 17 تفاعلي، جسر Objective-C/Swift، توثيق Xcode 16 محدّث، اختبارات SwiftPM).
+- السجل الحديث:
+  - 2025-10-29 | iOS 18 + SwiftPM (حزم مشتركة، ويدجت AppIntents تفاعلي، جسر App Group)
+  - 2020-09-18 | ترقية iOS 14 + WidgetKit (Xcode 12، App Library، امتداد SwiftUI مع التخزين المؤقت JSON)
+  - 2015-02-04 | الإطلاق الأول Objective-C (مصادقة OAuth2، تخزين JSON، CRUD كامل)
 - المستندات / الواجهات البرمجية: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/objective-c#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## php

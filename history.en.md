@@ -338,8 +338,12 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## objective-c
 - Link: [objective-c](https://github.com/AbdelKarimCI/objective-c)
-- Commits: 2 (2015-2020)
-- Latest commit: *2020-09-18 - iOS 14 migration + WidgetKit* (Xcode 12, App Library metadata, iOS 14 privacy prompts, SwiftUI extension sharing the JSON cache).
+- Commits: 3 (2015-2025)
+- Latest commit: *2025-10-29 - iOS 18 modernisation + SwiftPM* (Swift packages `WebApiClientShared`/`InvoiceSummaryWidgets`, interactive iOS 17 widget, Objective-C/Swift bridge, refreshed Xcode 16 docs, SwiftPM tests).
+- Recent history:
+  - 2025-10-29 | iOS 18 + SwiftPM (shared packages, AppIntents widget, App Group bridge)
+  - 2020-09-18 | iOS 14 migration + WidgetKit (Xcode 12, App Library, SwiftUI cache sharing)
+  - 2015-02-04 | Initial Objective-C port (OAuth2, JSON cache, full CRUD)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/objective-c#readme) · [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## php
