@@ -122,10 +122,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## cpp
 - Lien : [cpp](https://github.com/AbdelKarimCI/cpp)
-- Commits : 1 (2021)
-- Dernier commit : *2021-06-20 - Facturation C++20 multi-plateforme* (bibliotheque `invoice_core`, console interactive, API REST Boost.Beast, serveur web HTML, client Qt Widgets, tests C++20).
-- Points cles : concepts C++20 (`invoice::repository`), `std::ranges`/`std::format`, `std::jthread`, Boost.Asio & Beast 1.74, Qt Widgets 5.12, configuration modulaire CMake.
+- Commits : 2 (2021-2025)
+- Dernier commit : *2025-10-30 - Migration C++23, Boost 2025 et CI multi-plateforme* (CMake 3.28, presets Ninja, GitHub Actions Ubuntu/Windows).
+- Points cles : C++23 (`requires`, `std::expected`, `std::format`), Boost.Asio/Beast 1.88, presets CMake (`linux-*`, `windows-*`), workflow GitHub Actions double OS, noyau `invoice_core` partagé.
 - Historique recent :
+  - 2025-10-30 | Passage C++23, Boost 1.88, presets CMake et CI GitHub Actions
   - 2021-06-20 | Initialisation C++20 (console, API REST, serveur HTML, desktop Qt, tests)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/cpp#readme)
 

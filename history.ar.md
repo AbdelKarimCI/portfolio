@@ -122,12 +122,14 @@
 
 ## cpp
 - الرابط: [cpp](https://github.com/AbdelKarimCI/cpp)
-- عدد الالتزامات: 1 (2021)
-- آخر تحديث: *2021-06-20 - حزمة فوترة C++20 متعددة المنصات* (`invoice_core`، تطبيق طرفية تفاعلي، REST Boost.Beast، لوحة ويب HTML، عميل Qt Widgets، اختبارات وحدات).
-- أبرز الميزات: مفاهيم C++20 (concepts)، `std::ranges` / `std::format` / `std::jthread`، Boost.Asio وBeast 1.74، واجهة Qt Widgets 5.12 الاختيارية، إعداد CMake معياري.
+- عدد الالتزامات: 2 (2021-2025)
+- أحدث تعديل: *2025-10-30 - ترقية ++C23، Boost 2025، وتكامل CI متعدد المنصات* (CMake 3.28، إعدادات Ninja، GitHub Actions لأوبونتو وويندوز).
+- أبرز النقاط: ++C23 (
+equires, std::expected, std::format)، Boost.Asio/Beast 1.88، إعدادات CMake (linux-*, windows-*)، مسار GitHub Actions مزدوج، نواة invoice_core المشتركة.
 - السجل الحديث:
-  - 2021-06-20 | الإصدار الأول C++20 (تطبيق طرفية، REST API، لوحة HTML، سطح مكتب Qt، اختبارات)
-- التوثيق / الواجهات: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/cpp#readme)
+  - 2025-10-30 | انتقال إلى ++C23، Boost 1.88، إعدادات CMake وCI GitHub Actions
+  - 2021-06-20 | الإصدار الأول C++20 (وحدة تحكم، REST API، خادم HTML، تطبيق Qt، اختبارات)
+- الوثائق / API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/cpp#readme)
 
 ## cobol
 - الرابط: [cobol](https://github.com/AbdelKarimCI/cobol)

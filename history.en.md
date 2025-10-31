@@ -114,10 +114,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## cpp
 - Link: [cpp](https://github.com/AbdelKarimCI/cpp)
-- Commits: 1 (2021)
-- Latest commit: *2021-06-20 - Cross-platform C++20 billing stack* (`invoice_core` library, interactive console, Boost.Beast REST API, HTML dashboard server, Qt Widgets desktop, unit tests).
-- Highlights: C++20 concepts/ranges/format/jthread, Boost.Asio & Beast 1.74 networking, modular CMake build, deterministic sample data, optional Qt 5.12 desktop UI.
+- Commits: 2 (2021-2025)
+- Latest commit: *2025-10-30 - C++23 upgrade, Boost 2025 refresh, cross-platform CI* (CMake 3.28, Ninja presets, GitHub Actions Ubuntu/Windows).
+- Highlights: C++23 (`requires`, `std::expected`, `std::format`), Boost.Asio/Beast 1.88 networking, CMake presets (`linux-*`, `windows-*`), dual-OS GitHub Actions workflow, shared `invoice_core` domain.
 - Recent history:
+  - 2025-10-30 | Shift to C++23, Boost 1.88, CMake presets and GitHub Actions CI
   - 2021-06-20 | Initial C++20 release (console, REST API, HTML dashboard, Qt desktop, tests)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/cpp#readme)
 
