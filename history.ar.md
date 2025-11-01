@@ -292,12 +292,13 @@ equires, std::expected, std::format)، Boost.Asio/Beast 1.88، إعدادات CM
 
 ## lua
 - الرابط: [lua](https://github.com/AbdelKarimCI/lua)
-- عدد الالتزامات: 1 (2021)
-- آخر التزام: *2021-07-17 - حزمة فوترة بلغة Lua متعددة التطبيقات* (Lua 5.4، وحدة تحكم، واجهة برمجة تطبيقات LuaSocket، ويب HTML، سطح مكتب IUP، JSON مستقل).
-- أبرز النقاط: خدمة أعمال مشتركة، تخزين داخل الذاكرة، مشفّر JSON مستقل، عروض توضيحية للوحدة التفاعلية/واجهة البرمجة/الويب/سطح المكتب، استخدام `<close>` في Lua 5.4.
-- أحدث السجل:
-  - 2021-07-17 | تهيئة متعددة التطبيقات (وحدة تحكم، REST API عبر LuaSocket، ويب HTML، سطح مكتب IUP، مشفّر JSON مدمج)
-- الوثائق/واجهة البرمجة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/lua#readme)
+- عدد الالتزامات: 2 (2021-2025)
+- أحدث التحديثات: *2025-10-31 - حزمة Lua للفوترة وتحديث CLI متزامن* (`billing.*`, ملف rockspec لـ LuaRocks، اختبارات Busted، CLI REST).
+- أبرز النقاط: نواة `billing.*` قابلة للتثبيت عبر LuaRocks، واجهة CLI متزامنة `billing-cli`, اختبارات وحدات Busted (النطاق/التخزين/الخدمة), عروض console/API/web/desktop, استخدام `<close>` في Lua 5.4.
+- السجل الحديث:
+  - 2025-10-31 | تنظيم `billing.*`, rockspec LuaRocks، CLI REST متزامن، اختبارات Busted (النطاق/التخزين/الخدمة).
+  - 2021-07-17 | إطلاق المجموعة متعددة التطبيقات (وحدة تحكم، REST API بـ LuaSocket، خادم HTML، تطبيق IUP، محول JSON مدمج)
+- الوثائق/واجهات البرمجة: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/lua#readme)
 
 ## maui
 - الرابط: [maui](https://github.com/AbdelKarimCI/maui)
@@ -470,3 +471,6 @@ equires, std::expected, std::format)، Boost.Asio/Beast 1.88، إعدادات CM
   - 2015-12-03 | تطبيق Vue.js لـWebApiApp
 - الوثائق / الواجهات:
 [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
+
+
+

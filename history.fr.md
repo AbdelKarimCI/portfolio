@@ -290,10 +290,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## lua
 - Lien : [lua](https://github.com/AbdelKarimCI/lua)
-- Commits : 1 (2021)
-- Dernier commit : *2021-07-17 - Suite de facturation Lua multi-applications* (Lua 5.4, console, API LuaSocket, web HTML, desktop IUP, JSON autonome).
-- Points cles : service metier partage, stockage en memoire, encodeur JSON autonome, demonstrations console/API/web/desktop, utilisation de `<close>` Lua 5.4.
+- Commits : 2 (2021-2025)
+- Dernier commit : *2025-10-31 - Suite Lua empaquetee & CLI synchrone* (`billing.*`, rockspec LuaRocks, specs Busted, CLI REST).
+- Points cles : noyau `billing.*` installable via LuaRocks, CLI REST synchrone `billing-cli`, tests unitaires Busted (domaine/persistance/service), demonstrations console/API/web/desktop, utilisation de `<close>` Lua 5.4.
 - Historique recent :
+  - 2025-10-31 | Espace de noms `billing.*`, rockspec LuaRocks, CLI REST synchrone, suites Busted (domaine/persistance/service).
   - 2021-07-17 | Initialisation multi-applications (console, API REST LuaSocket, web HTML, desktop IUP, encodeur JSON embarque)
 - Docs/API : [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/lua#readme)
 

@@ -283,10 +283,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## lua
 - Link: [lua](https://github.com/AbdelKarimCI/lua)
-- Commits: 1 (2021)
-- Latest commit: *2021-07-17 - Lua multi-application billing suite* (Lua 5.4, interactive console, LuaSocket REST API, HTML web server, IUP desktop UI, standalone JSON).
-- Highlights: shared billing service, in-memory store, standalone JSON encoder, console/API/web/desktop demos, Lua 5.4 `<close>` usage.
+- Commits: 2 (2021-2025)
+- Latest commit: *2025-10-31 - Lua billing suite packaging & CLI refresh* (`billing.*` namespace, LuaRocks rockspec, Busted specs, REST CLI).
+- Highlights: namespaced billing core with LuaRocks install, synchronous REST CLI `billing-cli`, Busted unit tests (domain/store/service), console/API/web/desktop demos, Lua 5.4 `<close>` usage.
 - Recent history:
+  - 2025-10-31 | Namespaced `billing.*` modules, LuaRocks packaging, synchronous REST CLI, Busted specs (domain/persistence/service).
   - 2021-07-17 | Initial multi-application seed (console, LuaSocket REST API, HTML web server, IUP desktop GUI, embedded JSON encoder)
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/lua#readme)
 
