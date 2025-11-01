@@ -133,10 +133,11 @@ equires, std::expected, std::format)، Boost.Asio/Beast 1.88، إعدادات CM
 
 ## cobol
 - الرابط: [cobol](https://github.com/AbdelKarimCI/cobol)
-- عدد الالتزامات: 2 (2021-2024)
-- آخر تعديل: *2024-06-30 - ترقية COBOL 2023 مع CRUD كامل وتصدير JSON شامل*.
-- أبرز النقاط: مستودع موحّد، سجل تدقيق، تحسينات للتطبيقات الطرفية/سطح المكتب/API/CGI، تفعيل `Initialize-Sample-Data` للبيانات التجريبية.
+- عدد الالتزامات: 3 (2021-2025)
+- آخر تعديل: *2025-11-01 - Enterprise COBOL 2025 مع خدمة REST مبنية على .NET واختبارات دفعية مؤتمتة*.
+- أبرز النقاط: تشغيل Enterprise COBOL 2025 (PROCESS RENT/THREAD/JSON)، مستودع CRUD موحّد، خدمة REST .NET بجسور COBOL أصلية، تقارير دفعية مع اختبارات GitHub Actions، مجموعة بيانات مشتركة data/state.json.
 - التاريخ الحديث:
+  - 2025-11-01 | Enterprise COBOL 2025، خدمة REST .NET، اختبارات دفعية مؤتمتة
   - 2024-06-30 | ترقية ISO/IEC 1989:2023، CRUD كامل، توثيق محدّث
   - 2021-06-27 | الإصدار الأولي (COBOL 2014 للتطبيقات الطرفية، SCREEN SECTION، CGI، REST، batch)
 - الوثائق: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/cobol#readme)

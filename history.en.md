@@ -124,10 +124,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## cobol
 - Link: [cobol](https://github.com/AbdelKarimCI/cobol)
-- Commits: 2 (2021-2024)
-- Last commit: *2024-06-30 - COBOL 2023 upgrade with full CRUD and JSON state export*.
-- Highlights: unified repository/service layer, audit trail, enriched console/desktop/API/CGI flows, `Initialize-Sample-Data` seeding.
+- Commits: 3 (2021-2025)
+- Last commit: *2025-11-01 - Enterprise COBOL 2025 + .NET REST microservice + batch pipeline*.
+- Highlights: Enterprise COBOL 2025 runtime (`PROCESS RENT/THREAD/JSON`), unified CRUD repository, .NET REST microservice (native COBOL bridges), batch reports with GitHub Actions regression tests, shared dataset `data/state.json`.
 - Recent history:
+  - 2025-11-01 | Enterprise COBOL 2025, .NET REST microservice, automated batch tests
   - 2024-06-30 | Upgrade to ISO/IEC 1989:2023, CRUD for clients/products/invoices/details, refreshed docs
   - 2021-06-27 | Initial release (COBOL 2014 OO console, SCREEN SECTION desktop, CGI web, REST JSON API, batch report)
 - Docs: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/cobol#readme)
