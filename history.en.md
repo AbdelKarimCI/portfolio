@@ -23,10 +23,19 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## android
 - Link: [android](https://github.com/AbdelKarimCI/android)
-- Commits: 7 (2014-2023)
-- Latest commit: *2023-10-05 - Android 14 refresh + Java 17 demos (AGP 8.1.1, Gradle 8.2.1, interactive CLI, three-pane Swing UI, SparkJava CRUD portal).*
-- Highlights: Android 14 client (compileSdk 34, predictive back, Retrofit 2.9/OkHttp 4.11) plus `billing-api`, `billing-web`, `billing-desktop`, `billing-console`.
-- Recent history: 2023-10-05 | 2022-09-21 | 2019-09-08 | 2015-06-09 | 2014-10-28 | 2014-08-28.
+- Commits: 8 (2014-2025)
+- Latest commit: *2025-11-02 - Android 15 Jetpack Compose suite (Kotlin 2.1, AGP 9, Managed Devices tests).*
+- Highlights: Adaptive Compose client targeting API 35, Kotlin 2.1/AGP 9/Gradle 8.10, Retrofit 2.11/OkHttp 4.12, Gradle Managed Devices test setup; `billing-api`, `billing-web`, `billing-desktop`, `billing-console` remain on Java 17.
+- Recent history:
+  - 2025-11-02 | Android 15 Compose, Kotlin 2.1, Managed Devices tests
+  - 2023-10-05 | Android 14, Java 17, interactive console, 3-column Swing desktop
+  - 2022-09-21 | Android 13, SplashScreen, SparkJava/console/Swing modules
+  - 2019-09-25 | GA migration (ASP.NET Core 3.0, Blazor WebAssembly preview9, docs refresh)
+  - 2019-05-13 | Solution bootstrap (shared models, Server/WebAssembly pages, fr/en/ar docs)
+  - 2019-09-08 | Android 10 migration + AndroidX
+  - 2015-06-09 | Move to Android 5.0 Lollipop
+  - 2014-10-28 | Authentication
+  - 2014-08-28 | Create/edit entities + offline cache + localisation
 - Docs/API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/android#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
 
 ## angular

@@ -23,10 +23,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## android
 - Lien : [android](https://github.com/AbdelKarimCI/android)
-- Commits : 7 (2014-2023)
-- Dernier commit : *2023-10-05 - Suite Android 14 + démos Java 17 (AGP 8.1.1, Gradle 8.2.1, console CLI, bureau Swing 3 colonnes, portail SparkJava CRUD).*
-- Points clés : Client Android 14 (compileSdk 34, predictive back, Retrofit 2.9/OkHttp 4.11, selection fr/en/ar) + modules `billing-api`, `billing-web`, `billing-desktop`, `billing-console` modernisés.
+- Commits : 8 (2014-2025)
+- Dernier commit : *2025-11-02 - Suite Android 15 Jetpack Compose (Kotlin 2.1, AGP 9, tests Managed Devices).*
+- Points cles : Client Compose adaptatif API 35, Kotlin 2.1/AGP 9/Gradle 8.10, Retrofit 2.11/OkHttp 4.12, tests Gradle Managed Devices; modules `billing-api`, `billing-web`, `billing-desktop`, `billing-console` toujours en Java 17.
 - Historique recent :
+  - 2025-11-02 | Android 15 Compose, Kotlin 2.1, Managed Devices
   - 2023-10-05 | Android 14, Java 17, console interactive, bureau Swing 3 colonnes
   - 2022-09-21 | Android 13, SplashScreen, modules SparkJava/console/Swing
   - 2019-09-25 | Migration GA (ASP.NET Core 3.0, Blazor WebAssembly preview9, docs mises a jour)

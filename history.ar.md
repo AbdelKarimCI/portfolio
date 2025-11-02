@@ -24,10 +24,11 @@
 
 ## android
 - الرابط [android](https://github.com/AbdelKarimCI/android)
-- عدد الالتزامات: 7 (2014-2023)
-- آخر التزام: *2023-10-05 - مجموعة Android 14 مع عروض Java 17* (AGP 8.1.1، Gradle 8.2.1، واجهة CLI، تطبيق Swing بواجهة ثلاثية الأعمدة، بوابة SparkJava CRUD).
-- النقاط الرئيسية: عميل Android 14 (compileSdk 34، الاسترجاع التنبؤي، Retrofit 2.9/OkHttp 4.11، اختيار fr/en/ar) إلى جانب تحديث وحدات `billing-api`، `billing-web`، `billing-desktop`، `billing-console`.
-- التاريخ الحديث:
+- عدد الالتزامات: 8 (2014-2025)
+- أحدث التزام: *2025-11-02 - حزمة Android 15 Jetpack Compose (Kotlin 2.1، AGP 9، اختبارات Managed Devices).*
+- أبرز النقاط: عميل Compose متكيف يستهدف API 35، الترقية إلى Kotlin 2.1/AGP 9/Gradle 8.10، استخدام Retrofit 2.11/OkHttp 4.12، إعداد اختبارات Gradle Managed Devices؛ بينما تظل `billing-api` و`billing-web` و`billing-desktop` و`billing-console` على Java 17.
+- السجل الحديث:
+  - 2025-11-02 | Android 15 Compose، Kotlin 2.1، اختبارات Managed Devices
   - 2023-10-05 | Android 14، Java 17، واجهة CLI تفاعلية، تطبيق Swing بثلاثة أعمدة
   - 2022-09-21 | Android 13، شاشة بدء، وحدات SparkJava/الواجهة الطرفية/Swing
   - 2019-09-25 | ترحيل GA (ASP.NET Core 3.0، Blazor WebAssembly preview9، تحديث الوثائق)
