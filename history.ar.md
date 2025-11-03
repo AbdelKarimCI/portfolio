@@ -145,10 +145,11 @@ equires, std::expected, std::format)، Boost.Asio/Beast 1.88، إعدادات CM
 
 ## blazor
 - الرابط: [blazor](https://github.com/AbdelKarimCI/blazor)
-- عدد الالتزامات: 4 (2019-2023)
-- آخر التزامات: *2023-11-18 - ترقية .NET 8 / Blazor 8 متعددة التطبيقات* (واجهة REST مصغرة مشتركة، عميل WebAssembly محدث، تطبيق سطح مكتب WPF BlazorWebView، وسيناريو وحدة تحكم).
-- أبرز النقاط: مستودع في الذاكرة آمن للخيوط، نقاط نهاية `/api/v1` مشتركة، عملاء WebAssembly/Server/سطح المكتب/وحدة التحكم متزامنون، وثائق متعددة اللغات محدثة.
+- عدد الالتزامات: 5 (2019-2025)
+- آخر التزامات: *2025-11-03 - Blazor United على .NET 9* (Blazor Web App بوضع تلقائي، مكتبة Razor مشتركة بين الويب/WebAssembly/MAUI، تغطية Playwright شاملة).
+- أبرز النقاط: مكتبة `Facturation.UI` الموحدة، نقاط REST `/api/v1` قابلة لإعادة الاستخدام، استضافة Blazor Web App التلقائية + عميل WebAssembly + MAUI هجينة + سيناريو وحدة تحكم، مستودع في الذاكرة مشترك، توثيق متعدد اللغات متناسق.
 - التسلسل الزمني الحديث:
+  - 2025-11-03 | ترقية .NET 9 Blazor United (استضافة Web App تلقائية، مكتبة مشتركة، MAUI هجينة، اختبارات Playwright)
   - 2023-11-18 | ترقية .NET 8 / Blazor 8 (واجهة REST مصغرة، عميل WebAssembly حديث، تطبيق WPF BlazorWebView، عرض وحدة تحكم)
   - 2020-06-05 | إصدار ASP.NET Core 3.1 GA + Blazor WebAssembly 3.2 GA وتحديث الوثائق
   - 2019-09-25 | إصدار ASP.NET Core 3.0 GA / Blazor WebAssembly preview9 وتحديث الوثائق

@@ -144,10 +144,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## blazor
 - Link: [blazor](https://github.com/AbdelKarimCI/blazor)
-- Commits: 4 (2019-2023)
-- Last commit: *2023-11-18 - .NET 8 / Blazor 8 multi-application upgrade* (shared minimal REST API, refreshed WebAssembly client, WPF BlazorWebView desktop app, console demo).
-- Highlights: thread-safe in-memory repository, shared `/api/v1` endpoints, WebAssembly/Server/desktop/console clients kept in sync, refreshed multilingual docs.
+- Commits: 5 (2019-2025)
+- Last commit: *2025-11-03 - Blazor United on .NET 9* (auto-mode Blazor Web App, shared Web/WebAssembly/MAUI RCL, Playwright end-to-end coverage).
+- Highlights: unified `Facturation.UI` RCL, reusable `/api/v1` minimal APIs, auto Blazor Web App + WebAssembly client + MAUI hybrid host + console demo, shared in-memory repository, multilingual docs kept aligned.
 - Recent history:
+  - 2025-11-03 | Migrated to .NET 9 Blazor United (auto Web App host, shared RCL, MAUI hybrid, Playwright tests)
   - 2023-11-18 | Upgraded to .NET 8 / Blazor 8 (minimal REST API, modern WebAssembly client, WPF BlazorWebView app, console showcase)
   - 2020-06-05 | ASP.NET Core 3.1 GA + Blazor WebAssembly 3.2 GA, docs refreshed
   - 2019-09-25 | ASP.NET Core 3.0 GA / Blazor WebAssembly preview9, docs updated
