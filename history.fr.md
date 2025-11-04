@@ -412,10 +412,11 @@ Ce portfolio recapitule les depots actifs (au moins un commit) et met en avant l
 
 ## react-native
 - Lien : [react-native](https://github.com/AbdelKarimCI/react-native)
-- Commits : 3 (2024-2025)
-- Dernière mise à jour : *2025-10-25 - Suite React Native 0.82.1 multi-applications* (React Native 0.82.1, Metro 0.91, audit synchronisé, CLI `billing-cli audit`)
-- Points clés : application mobile iOS/Android (FormDialog, SegmentedButtons, gestion complète des lignes avec Snackbar  `Intl`), interface web Vite 5 + React Native Web alignée, shell desktop Electron 29, API REST Express 5 avec endpoints `POST/PATCH/DELETE /invoices/:id/details` et SSE dédiés, CLI Node Commander couvrant toutes les entités, seed enrichi + tests Jest ciblés
+- Commits : 4 (2024-2025)
+- Derniere mise a jour : *2025-11-04 - Expo SDK 52 / React 19* (React Native 0.82.1 + React 19.2, Expo SDK 52, workspace Detox 20.45, CI matrice Node 20).
+- Points cles : application mobile iOS/Android (FormDialog, SegmentedButtons, gestion complete des lignes avec Snackbar `Intl`, Reanimated 4.1 / Gesture Handler 2.29, React 19.2 / Expo 52), interface web Vite 5 + React Native Web alignee, shell desktop Electron 29, API REST Express 5 avec endpoints `POST/PATCH/DELETE /invoices/:id/details` et SSE dedies, CLI Node Commander couvrant toutes les entites, seed enrichi + tests Jest cibles, workspace Detox 20.45 (`yarn e2e:detox*`) et `.yarnrc.yml` pour les peers Yarn 4.
 - Historique récent :
+  - 2025-11-04 | Expo SDK 52, React 19.2, workspace Detox 20.45, CI lint/unit/e2e Node 20
   - 2025-10-25 | Mise à niveau React Native 0.82.1 (Metro 0.91, sync audit, CLI `billing-cli audit`, docs actualisées)
   - 2024-12-31 | Mise à niveau React Native 0.76.5 (Metro 0.83, CRUD lignes, CLI enrichie, documentation multilingue actualisée)
   - 2024-09-10 | Initialisation de la suite React Native 0.75 (mobile/web/desktop/API/CLI, seed, analytics, documentation multilingue)

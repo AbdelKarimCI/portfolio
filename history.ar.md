@@ -406,13 +406,16 @@ equires, std::expected, std::format)، Boost.Asio/Beast 1.88، إعدادات CM
 
 ## react-native
 - الرابط: [react-native](https://github.com/AbdelKarimCI/react-native)
-- عدد الالتزامات: 3 (2024-2025)
-- آخر تحديث: *2025-10-25 - جناح React Native 0.82.1 متعدد التطبيقات* (React Native 0.82.1، Metro 0.91، مزامنة تدقيق مباشرة، CLI `billing-cli audit`)
-- أبرز المزايا: تطبيق Android/iOS مع تبويب Historique ومزامنة `startBillingSync`، بوابة ويب Vite 5 + React Native Web، غلاف سطح مكتب Electron 29، واجهة Express 5 بمسار `/audit` وSSE، سطر أوامر Commander بأمر `billing-cli audit`، seed محدث واختبارات Jest.
+- عدد الالتزامات: 4 (2024-2025)
+- احدث تحديث : *2025-11-04 - Expo SDK 52 / React 19* (React Native 0.82.1 + React 19.2، Expo SDK 52، مساحة عمل Detox 20.45، مصفوفة CI على Node 20).
+- النقاط الرئيسية : تطبيق iOS/Android (نماذج FormDialog، SegmentedButtons، إدارة كاملة لعناصر الفاتورة مع Snackbar و `Intl`، Reanimated 4.1 و Gesture Handler 2.29، React 19.2 / Expo 52)، واجهة ويب Vite 5 + React Native Web، حاوية سطح مكتب Electron 29، واجهة REST Express 5 مع المسارات `POST/PATCH/DELETE /invoices/:id/details` وبث SSE، واجهة أوامر Node Commander تغطي جميع الكيانات، بيانات seed محسّنة مع اختبارات Jest، مساحة عمل Detox 20.45 (`yarn e2e:detox*`) وملف `.yarnrc.yml` لمعالجة الاعتمادات في Yarn 4.
+  - 2025-11-04 | Expo SDK 52، React 19.2، مساحة عمل Detox 20.45، مصفوفة CI Node 20 (lint/unit/e2e)
   - 2025-10-25 | ترقية React Native 0.82.1 (Metro 0.91، مزامنة التدقيق، أمر `billing-cli audit`, تحديث الوثائق)
   - 2024-12-31 | ترقية React Native 0.76.5 (Metro 0.83، CRUD سطور كامل، CLI مطور، توثيق محدث)
   - 2024-09-10 | إطلاق React Native 0.75 (تطبيقات mobile/web/desktop/API/CLI، seed، تحليلات، توثيق متعدد اللغات)
 - التوثيق / API: [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/react-native#readme)
+
+## ruby
 - الرابط: [ruby](https://github.com/AbdelKarimCI/ruby)
 - عدد الالتزامات: 3 (2021-2025)
 - أحدث التزام: *2025-03-03 - ترقية Ruby 3.4 مع توحيد التصفية* (خدمة بحث مشتركة متعددة المعايير، فلاتر موحدة في CLI/الويب/سطح المكتب، نقاط نهاية تفاصيل جديدة في Roda).
@@ -474,6 +477,3 @@ equires, std::expected, std::format)، Boost.Asio/Beast 1.88، إعدادات CM
   - 2015-12-03 | تطبيق Vue.js لـWebApiApp
 - الوثائق / الواجهات:
 [![Docs](https://img.shields.io/badge/docs-README-blue?style=flat-square)](https://github.com/AbdelKarimCI/vue#readme) - [WebApiApp](https://github.com/AbdelKarimCI/dotnet-framework/tree/master/WebApiApp)
-
-
-

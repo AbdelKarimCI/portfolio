@@ -415,10 +415,11 @@ This portfolio lists every active repository and highlights recent activity.
 
 ## react-native
 - Link: [react-native](https://github.com/AbdelKarimCI/react-native)
-- Commits: 3 (2024-2025)
-- Last update: *2025-10-25 - React Native 0.82.1 sync-focused billing suite* (React Native 0.82.1, Metro 0.91, audit-ready sync, CLI `billing-cli audit`)
-- Highlights: Android/iOS app with full invoice-line management (FormDialog, SegmentedButtons, Snackbar  `Intl`), web portal on Vite 5 + React Native Web, Electron 29 desktop shell, Express 5 REST API with `POST/PATCH/DELETE /invoices/:id/details` and dedicated SSE events, Commander/Inquirer CLI covering every entity, richer seed data and targeted Jest tests
+- Commits: 4 (2024-2025)
+- Latest update: *2025-11-04 - Expo SDK 52 / React 19 refresh* (React Native 0.82.1 + React 19.2, Expo SDK 52 tooling, Detox workspace, Node 20 matrix CI).
+- Highlights: mobile app (FormDialog, SegmentedButtons, full invoice line management with Snackbar + `Intl`, Reanimated 4.1 / Gesture Handler 2.29, React 19.2 / Expo 52), web portal (Vite 5 + React Native Web), Electron 29 desktop shell, Express 5 REST API with `POST/PATCH/DELETE /invoices/:id/details` + SSE, Commander CLI covering every entity, enriched seed & Jest tests, Detox 20.45 workspace (`yarn e2e:detox*`) and Yarn 4 `.yarnrc.yml` peer overrides.
 - Recent timeline:
+  - 2025-11-04 | Expo SDK 52, React 19.2 alignment, Detox workspace, Node 20 lint/unit/e2e CI
   - 2025-10-25 | React Native 0.82.1 sync-focused upgrade (Metro 0.91, audit surfaces, CLI `billing-cli audit`, refreshed docs)
   - 2024-12-31 | Upgrade to React Native 0.76.5 (Metro 0.83, line CRUD parity, enhanced CLI, refreshed multilingual docs)
   - 2024-09-10 | Initial multi-platform React Native 0.75 delivery (mobile/web/desktop/API/CLI, analytics, multilingual docs)
