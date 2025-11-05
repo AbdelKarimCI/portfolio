@@ -1,5 +1,7 @@
 # Aperçu du Portfolio
 
+> 🧭 Besoin d'une vue transversale sur les langages, frameworks et patterns utilisés ? Consultez la [technology & pattern matrix](docs/technology-matrix.md).
+
 ## Français
 
 **Synthèse** : Les dépôts listés ci-dessous composent la Suite Facturation, couvrant Clients, Produits, Factures et Détails à travers des applications web, API, consoles, postes desktop ainsi que mobiles Android et iOS.
